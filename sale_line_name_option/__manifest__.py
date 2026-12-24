@@ -3,13 +3,13 @@
 {
     "name": "Sale Line Name Option",
     "summary": "Display product description without reference code on sale order lines",
-    "author": "Quartile, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "version": "19.0.1.0.1",
     "license": "AGPL-3",
     "depends": ["sale"],
     "data": ["views/res_config_settings_views.xml"],
-    "maintainers": ["yostashiro", "aungkokolin1997"],
+    "maintainers": ["yalnajjar2"],
     "installable": True,
 }

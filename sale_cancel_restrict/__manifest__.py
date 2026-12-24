@@ -4,10 +4,10 @@
 {
     "name": "Sale Cancel Restrict",
     "version": "19.0.1.0.0",
-    "author": "ForgeFlow,Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sale",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_stock"],
     "data": [
         "views/res_config_settings_views.xml",

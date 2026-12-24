@@ -11,8 +11,8 @@
         `requested_delivery_period_start` and `requested_delivery_period_end`
         to both the `sale.order` and `sale.order.line` models.
     """,
-    "author": "Camptocamp, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": ["views/sale_order.xml"],
     "installable": True,

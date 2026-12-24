@@ -4,8 +4,8 @@
 {
     "name": "Sale Order Amount to Invoice",
     "version": "19.0.1.0.0",
-    "author": "Cetmix, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "license": "AGPL-3",
     "summary": "Show total amount to invoice in quotations/sales orders ",

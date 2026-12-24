@@ -4,8 +4,8 @@
 {
     "name": "Sale Advance Payment",
     "version": "19.0.1.2.0",
-    "author": "Comunitea, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "license": "AGPL-3",
     "summary": "Allow to add advance payments on sales and then use them on invoices",

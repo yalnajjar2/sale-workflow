@@ -5,8 +5,8 @@
     "name": "Sale Invoice Blocking",
     "summary": "Allow you to block the creation of invoices from a sale order.",
     "version": "19.0.1.0.0",
-    "author": "Camptocamp, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "depends": ["sale", "sales_team"],
     "data": [

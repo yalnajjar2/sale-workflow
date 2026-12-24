@@ -5,10 +5,10 @@
     "name": "Sale Force Invoiced",
     "summary": "Allows to force the invoice status of the sales order to Invoiced",
     "version": "19.0.1.0.0",
-    "author": "ForgeFlow, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "sale",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": [
         "security/security.xml",

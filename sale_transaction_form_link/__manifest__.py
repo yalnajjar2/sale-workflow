@@ -7,9 +7,9 @@
         Allows to display a link to payment transactions on Sale Order form view.""",
     "version": "19.0.1.1.0",
     "license": "AGPL-3",
-    "author": "ACSONE SA/NV,Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
-    "maintainers": ["rousseldenis"],
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "maintainers": ["yalnajjar2"],
     "depends": [
         "payment",
         "sale",

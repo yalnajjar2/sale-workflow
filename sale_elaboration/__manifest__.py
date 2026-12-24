@@ -6,8 +6,8 @@
     "version": "19.0.1.0.3",
     "development_status": "Production/Stable",
     "category": "Sale",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": "Tecnativa, Odoo Community Association (OCA)",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "application": False,
     "installable": True,
@@ -30,5 +30,5 @@
     ],
     "demo": ["demo/sale_elaboration_demo.xml"],
     "pre_init_hook": "pre_init_hook",
-    "maintainers": ["CarlosRoca13", "rafaelbn", "sergio-teruel", "yajo"],
+    "maintainers": ["yalnajjar2"],
 }

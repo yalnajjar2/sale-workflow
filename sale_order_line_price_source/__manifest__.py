@@ -3,8 +3,8 @@
     "version": "19.0.2.0.0",
     "summary": "Track the source and provenance of sale order line prices",
     "category": "Sales",
-    "author": "Camptocamp, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale"],
     "data": [

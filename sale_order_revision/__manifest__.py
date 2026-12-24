@@ -9,14 +9,8 @@
     "summary": "Keep track of revised quotations",
     "version": "19.0.1.0.0",
     "category": "Sale Management",
-    "author": "Agile Business Group,"
-    "Dreambits,"
-    "Camptocamp,"
-    "Akretion,"
-    "Serpent Consulting Services Pvt. Ltd.,"
-    "Ecosoft,"
-    "Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["base_revision", "sale_management"],
     "data": ["view/sale_order.xml"],

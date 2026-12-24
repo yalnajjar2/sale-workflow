@@ -7,9 +7,9 @@
     "version": "19.0.1.0.0",
     "development_status": "Beta",
     "category": "Appointments",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": "Tecnativa, Odoo Community Association (OCA)",
-    "maintainers": ["Yajo"],
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",
     "depends": ["sale", "resource_booking", "web_ir_actions_act_multi"],
     "data": [

@@ -2,9 +2,9 @@
     "name": "Sale Minimum Amount",
     "version": "19.0.1.0.0",
     "category": "Sales",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Minimum sale order amount per customer",
-    "author": "Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "depends": [
         "sale_order_approval_block",

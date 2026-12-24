@@ -5,12 +5,12 @@
     "summary": "Allows defining a sales quantity multiple on products.",
     "version": "19.0.1.0.0",
     "category": "Sales",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": "Camptocamp SA, Odoo Community Association (OCA)",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "installable": True,
     "depends": ["sale"],
-    "maintainers": ["yankinmax"],
+    "maintainers": ["yalnajjar2"],
     "data": [
         # Views
         "views/product_product_view.xml",

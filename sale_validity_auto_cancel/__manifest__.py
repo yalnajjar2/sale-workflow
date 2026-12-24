@@ -10,13 +10,13 @@
     "license": "LGPL-3",
     "summary": "Automatically cancel quotations after validity period.",
     "depends": ["sale_management"],
-    "author": "ForgeFlow, OERP Canada, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "data": [
         "data/ir_cron.xml",
         "views/res_config_settings.xml",
         "views/res_partner_views.xml",
     ],
     "installable": True,
-    "maintainers": ["JordiMForgeFlow"],
+    "maintainers": ["yalnajjar2"],
 }

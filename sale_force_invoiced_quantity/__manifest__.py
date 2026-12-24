@@ -5,10 +5,10 @@
     "name": "Sale Force Invoiced Quantity",
     "summary": "Add manual invoice quantity in sales order lines",
     "version": "19.0.1.0.1",
-    "author": "Cetmix, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "sale",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_force_invoiced"],
     "data": [
         "views/sale_order.xml",

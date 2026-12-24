@@ -6,9 +6,9 @@
     "summary": "Glue Module for Sale Order Line Sequence "
     "and Stock Picking Line Sequence",
     "version": "19.0.1.0.0",
-    "author": "ForgeFlow, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sales",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": [
         "sale_stock",

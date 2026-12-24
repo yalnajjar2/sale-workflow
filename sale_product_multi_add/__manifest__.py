@@ -4,8 +4,8 @@
     "name": "Sale Product Multi Add",
     "summary": """
         Sale Product Multi Add """,
-    "author": "ACSONE SA/NV, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sale Management",
     "version": "19.0.1.0.2",
     "license": "AGPL-3",

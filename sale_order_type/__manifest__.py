@@ -10,13 +10,8 @@
     "name": "Sale Order Type",
     "version": "19.0.1.6.2",
     "category": "Sales Management",
-    "author": "Grupo Vermon,"
-    "AvanzOSC,"
-    "Tecnativa,"
-    "Agile Business Group,"
-    "Niboo,"
-    "Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale_stock", "account", "sale_management"],
     "demo": ["demo/sale_order_demo.xml"],

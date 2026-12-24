@@ -11,7 +11,7 @@
     "development_status": "Production/Stable",
     "summary": "Add shipping amounts on sale order",
     "depends": ["sale", "delivery"],
-    "author": "Akretion, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "installable": True,
 }
