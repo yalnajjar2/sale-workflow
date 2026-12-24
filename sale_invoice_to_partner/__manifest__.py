@@ -4,10 +4,10 @@
 {
     "name": "Sale Invoice To Partner",
     "version": "19.0.1.0.0",
-    "author": "ForgeFlow, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "LGPL-3",
     "category": "Sales/Sales",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Set on a customer a separate partner in charge of receiving "
     "and paying its invoices, used as the invoice address on sales orders.",
     "depends": [

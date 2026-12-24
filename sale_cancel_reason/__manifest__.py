@@ -6,11 +6,11 @@
 {
     "name": "Sale Cancel Reason",
     "version": "19.0.1.0.0",
-    "author": "Camptocamp,Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sale",
     "license": "AGPL-3",
     "complexity": "normal",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": [
         "data/sale_order_cancel_reason.xml",

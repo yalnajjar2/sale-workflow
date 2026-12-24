@@ -6,9 +6,9 @@
     "name": "Sale Order Line Sequence",
     "summary": "Propagates SO line sequence to invoices and stock picking.",
     "version": "19.0.1.1.0",
-    "author": "ForgeFlow, Serpent CS, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sales",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "data": [
         "views/sale_view.xml",

@@ -6,9 +6,9 @@
     "version": "19.0.1.0.0",
     "development_status": "Alpha",
     "category": "Sales Management",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": "Camptocamp, Odoo Community Association (OCA)",
-    "maintainers": ["grindtildeath"],
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",
     "depends": [
         "sale",

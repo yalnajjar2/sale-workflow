@@ -4,8 +4,8 @@
 {
     "name": "Sale Order Invoice Amount",
     "version": "19.0.1.0.0",
-    "author": "ForgeFlow, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "license": "LGPL-3",
     "summary": "Display the invoiced and uninvoiced total in the sale order",

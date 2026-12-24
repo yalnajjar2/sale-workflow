@@ -2,8 +2,8 @@
     "name": "Sale Order Lot Selection",
     "version": "19.0.1.0.4",
     "category": "Sales Management",
-    "author": "Odoo Community Association (OCA), Agile Business Group",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale_stock", "stock_restrict_lot"],
     "data": [
@@ -13,6 +13,6 @@
         "reports/sale_report_views.xml",
     ],
     "demo": ["demo/sale_demo.xml"],
-    "maintainers": ["bodedra"],
+    "maintainers": ["yalnajjar2"],
     "installable": True,
 }

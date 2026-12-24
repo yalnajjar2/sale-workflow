@@ -7,16 +7,16 @@
     "summary": "Add Price Category field on product and allow to apply "
     "a pricelist on this field.",
     "version": "19.0.1.0.0",
-    "author": "Camptocamp SA, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "category": "Product",
     "depends": ["sale_stock"],
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "data": [
         "security/ir.model.access.csv",
         "views/product_pricelist.xml",
         "views/product_template.xml",
     ],
-    "maintainers": ["sbejaoui"],
+    "maintainers": ["yalnajjar2"],
     "installable": True,
 }

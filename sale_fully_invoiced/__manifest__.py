@@ -4,13 +4,13 @@
 {
     "name": "Sales Fully Invoiced",
     "summary": "Useful filters in Sales to know the actual status of invoices.",
-    "author": "Forgeflow, Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "version": "19.0.1.0.0",
     "depends": ["sale"],
     "data": ["views/sale_views.xml"],
-    "maintainers": ["AaronHForgeFlow"],
+    "maintainers": ["yalnajjar2"],
     "installable": True,
 }

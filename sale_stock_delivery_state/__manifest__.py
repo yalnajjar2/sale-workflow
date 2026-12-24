@@ -8,8 +8,8 @@
     "version": "19.0.1.0.0",
     "development_status": "Alpha",
     "category": "Uncategorized",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": " Akretion,Odoo Community Association (OCA)",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "external_dependencies": {
         "python": [],

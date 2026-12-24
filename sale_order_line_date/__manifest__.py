@@ -11,13 +11,9 @@
     "version": "19.0.1.0.0",
     "summary": "Adds a commitment date to each sale order line.",
     "author": (
-        "OdooMRP team,"
-        "AvanzOSC,"
-        "Serv. Tecnol. Avanzados - Pedro M. Baeza,"
-        "Odoo Community Association (OCA)"
-        ", SprintIT Ltd."
+        "Yahya alnajjar <y.alnajjar@outlook.sa>"
     ),
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sale",
     "license": "AGPL-3",
     "depends": ["sale_stock"],

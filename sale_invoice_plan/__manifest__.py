@@ -5,9 +5,9 @@
     "name": "Sales Invoice Plan",
     "summary": "Add to sales order, ability to manage future invoice plan",
     "version": "19.0.1.0.0",
-    "author": "Ecosoft,Odoo Community Association (OCA)",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "depends": ["account", "sale_management"],
     "data": [
@@ -19,5 +19,5 @@
     ],
     "installable": True,
     "development_status": "Production/Stable",
-    "maintainers": ["kittiu"],
+    "maintainers": ["yalnajjar2"],
 }

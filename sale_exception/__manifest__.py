@@ -7,8 +7,8 @@
     "summary": "Custom exceptions on sale order",
     "version": "19.0.1.0.2",
     "category": "Generic Modules/Sale",
-    "author": "Akretion, Sodexis, Camptocamp, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale", "base_exception"],
     "license": "AGPL-3",
     "data": [

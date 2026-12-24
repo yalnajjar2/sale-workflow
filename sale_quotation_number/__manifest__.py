@@ -8,11 +8,8 @@
     "summary": "Different sequence for sale quotations",
     "version": "19.0.1.0.0",
     "category": "Sales Management",
-    "website": "https://github.com/OCA/sale-workflow",
-    "author": "Elico Corp, "
-    "Agile Business Group, "
-    "Qubiq, "
-    "Odoo Community Association (OCA)",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "application": False,
     "installable": True,

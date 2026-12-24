@@ -4,10 +4,10 @@
     "name": "Portal Sale Order Search",
     "summary": "Allow customers to set and search their own order reference in portal",
     "version": "19.0.1.0.0",
-    "author": "Tecnativa, Odoo Community Association (OCA)",
-    "maintainers": ["pilarvargas-tecnativa"],
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "maintainers": ["yalnajjar2"],
     "category": "Sale",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale", "portal"],
 }

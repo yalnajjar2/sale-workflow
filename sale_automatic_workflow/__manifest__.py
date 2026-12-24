@@ -8,8 +8,8 @@
     "version": "19.0.1.2.1",
     "category": "Sales Management",
     "license": "AGPL-3",
-    "author": "Akretion, Camptocamp, Sodexis, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": [
         "security/ir.model.access.csv",

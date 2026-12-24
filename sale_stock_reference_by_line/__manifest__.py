@@ -10,16 +10,12 @@
     ),
     "version": "19.0.1.0.3",
     "author": (
-        "Camptocamp,"
-        "ForgeFlow,"
-        "Serpent Consulting Services Pvt. Ltd.,"
-        "Odoo Community Association (OCA)"
-        ", SprintIT Ltd."
+        "Yahya alnajjar <y.alnajjar@outlook.sa>"
     ),
     "category": "Warehouse",
     "license": "AGPL-3",
     "development_status": "Production/Stable",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_stock"],
     "installable": True,
 }

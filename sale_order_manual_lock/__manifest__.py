@@ -6,9 +6,9 @@
     "version": "19.0.1.0.0",
     "category": "Sales Management",
     "license": "AGPL-3",
-    "author": "NICO SOLUTIONS - ENGINEERING & IT, Odoo Community Association (OCA)",
-    "maintainers": ["NICO-SOLUTIONS"],
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
+    "maintainers": ["yalnajjar2"],
+    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": [
         "views/sale_order_views.xml",
