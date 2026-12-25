@@ -43,3 +43,17 @@ echo "  docker compose up -d"
 echo "  # queue_job needs openupgradelib inside the container:"
 echo "  docker compose exec odoo pip install openupgradelib"
 echo "  docker compose restart odoo"
+
+# Compatibility fix: account_invoice_fixed_discount and
+# account_invoice_triple_discount exclude each other, which blocks
+# installing sale_fixed_discount together with sale_triple_discount.
+# Fixed discount takes priority over triple discount when both are set,
+# so remove both excludes entries from the cloned dependency manifests.
+for manifest in \
+  "$DEST/account-invoicing/account_invoice_fixed_discount/__manifest__.py" \
+  "$DEST/account-invoicing/account_invoice_triple_discount/__manifest__.py"; do
+  if [ -f "$manifest" ]; then
+    sed -i '/"excludes":/d' "$manifest"
+    echo "patched excludes: $manifest"
+  fi
+done
