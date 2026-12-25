@@ -49,8 +49,7 @@ msgstr ""
 "أمر البيع لتلك المجموعات فقط. هذا خاص بالشركة."
 
 #. module: sale_confirm_group
-#: model:ir.model.fields,field_description:sale_confirm_group.field_res_company__sale_confirmation_group_ids
-#: model:ir.model.fields,field_description:sale_confirm_group.field_res_config_settings__sale_confirmation_group_ids
+#: model:ir.module.module,shortdesc:base.module_sale_confirm_group
 msgid "Sale Confirmation Group"
 msgstr "مجموعة تأكيد البيع"
 
@@ -81,7 +80,8 @@ msgstr "لا يمكن للمستخدم %(user)s تأكيد عملية/عمليا
 msgid "User Can Confirm"
 msgstr "يمكن للمستخدم التأكيد"
 
-#: model:ir.module.module,summary:0
+#. module: sale_confirm_group
+#: model:ir.module.module,summary:base.module_sale_confirm_group
 msgid ""
 "Allows configuring a list of groups per-company who are granted permission "
 "to confirm sale orders"

@@ -40,10 +40,12 @@ msgstr "أسماء قواعد الاستثناء المنطبقة على هذا 
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_exception_line_tooltip
+#: model:ir.module.module,shortdesc:base.module_sale_exception_line_tooltip
 msgid "Sale Exception Line Tooltip"
 msgstr "تلميح سطر استثناء البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_exception_line_tooltip
+#: model:ir.module.module,summary:base.module_sale_exception_line_tooltip
 msgid "Shows tooltips on sale order lines that have exceptions"
 msgstr "عرض تلميحات في سطور أمر البيع التي بها استثناءات"

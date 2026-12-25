@@ -53,6 +53,7 @@ msgid ""
 msgstr ""
 "المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_automatic_workflow_payment_mode
+#: model:ir.module.module,shortdesc:base.module_sale_automatic_workflow_payment_mode
 msgid "Sale Automatic Workflow - Payment Mode"
 msgstr "سير عمل البيع التلقائي - طريقة الدفع"

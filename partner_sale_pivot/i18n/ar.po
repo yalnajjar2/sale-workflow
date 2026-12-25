@@ -21,10 +21,12 @@ msgstr ""
 msgid "Sales Analysis"
 msgstr "تحليل المبيعات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: partner_sale_pivot
+#: model:ir.module.module,shortdesc:base.module_partner_sale_pivot
 msgid "Partner Sale Pivot"
 msgstr "الجدول المحوري لمبيعات الشريك"
 
-#: model:ir.module.module,summary:0
+#. module: partner_sale_pivot
+#: model:ir.module.module,summary:base.module_partner_sale_pivot
 msgid "Sales analysis from customer form view"
 msgstr "تحليل المبيعات من عرض نموذج العميل"

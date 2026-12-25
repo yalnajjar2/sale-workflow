@@ -75,11 +75,13 @@ msgstr "قائمة الأمنيات"
 msgid "Wishlists"
 msgstr "قوائم الأمنيات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_wishlist
+#: model:ir.module.module,shortdesc:base.module_sale_wishlist
 msgid "Sale Wishlist"
 msgstr "قائمة أمنيات البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_wishlist
+#: model:ir.module.module,summary:base.module_sale_wishlist
 msgid ""
 "\n"
 "        Handle sale wishlist for partners"

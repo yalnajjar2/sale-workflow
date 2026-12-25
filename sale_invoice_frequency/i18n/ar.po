@@ -146,10 +146,12 @@ msgstr "أمر البيع"
 msgid "Weekly"
 msgstr "أسبوعيًا"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_invoice_frequency
+#: model:ir.module.module,shortdesc:base.module_sale_invoice_frequency
 msgid "Sale Invoice Frequency"
 msgstr "تكرار فاتورة البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_invoice_frequency
+#: model:ir.module.module,summary:base.module_sale_invoice_frequency
 msgid "Define the invoice frequency for customers"
 msgstr "تعريف تكرار الفوترة للعملاء"

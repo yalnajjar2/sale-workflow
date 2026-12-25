@@ -49,10 +49,12 @@ msgstr ""
 "سيُخصم هذا المبلغ من الكمية المراد فوترتها.\n"
 "الكمية المراد فوترتها = المسلّمة - المفوترة - المفروضة الفوترة"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_force_invoiced_quantity
+#: model:ir.module.module,shortdesc:base.module_sale_force_invoiced_quantity
 msgid "Sale Force Invoiced Quantity"
 msgstr "فرض كمية فوترة البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_force_invoiced_quantity
+#: model:ir.module.module,summary:base.module_sale_force_invoiced_quantity
 msgid "Add manual invoice quantity in sales order lines"
 msgstr "إضافة كمية فوترة يدوية في سطور أوامر البيع"

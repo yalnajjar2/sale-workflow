@@ -63,10 +63,12 @@ msgstr "بند أمر المبيعات"
 msgid "days"
 msgstr "أيام"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_partner_delay
+#: model:ir.module.module,shortdesc:base.module_sale_partner_delay
 msgid "Sale Partner Delay"
 msgstr "مهلة الشريك في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_partner_delay
+#: model:ir.module.module,summary:base.module_sale_partner_delay
 msgid "Add customer-specific delivery lead time"
 msgstr "إضافة مهلة تسليم خاصة بالعميل"

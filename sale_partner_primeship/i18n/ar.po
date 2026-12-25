@@ -191,11 +191,13 @@ msgstr "تاريخ البدء"
 msgid "The end date cannot be before start date"
 msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_partner_primeship
+#: model:ir.module.module,shortdesc:base.module_sale_partner_primeship
 msgid "Sale Partner Primeship"
 msgstr "عضوية برايم للشريك في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_partner_primeship
+#: model:ir.module.module,summary:base.module_sale_partner_primeship
 msgid ""
 "Allow you to manage time limited prime memberships\n"
 "    and prime membership activation products."

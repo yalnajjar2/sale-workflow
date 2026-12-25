@@ -125,11 +125,13 @@ msgstr "المعالج"
 msgid "or"
 msgstr "أو"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_product_multi_add
+#: model:ir.module.module,shortdesc:base.module_sale_product_multi_add
 msgid "Sale Product Multi Add"
 msgstr "إضافة منتجات متعددة في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_product_multi_add
+#: model:ir.module.module,summary:base.module_sale_product_multi_add
 msgid ""
 "\n"
 "        Sale Product Multi Add "

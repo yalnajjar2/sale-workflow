@@ -85,10 +85,12 @@ msgstr "المراجعة"
 msgid "Sales Order"
 msgstr "أمر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_revision
+#: model:ir.module.module,shortdesc:base.module_sale_order_revision
 msgid "Sale order revisions"
 msgstr "مراجعات أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_revision
+#: model:ir.module.module,summary:base.module_sale_order_revision
 msgid "Keep track of revised quotations"
 msgstr "تتبع عروض الأسعار المعدّلة"

@@ -48,11 +48,13 @@ msgstr "بند أمر المبيعات"
 msgid "Show Surcharge"
 msgstr "عرض المبلغ الإضافي"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_pricelist_display_surcharge
+#: model:ir.module.module,shortdesc:base.module_sale_pricelist_display_surcharge
 msgid "Sale Pricelist Display Surcharge"
 msgstr "عرض الرسوم الإضافية في قائمة أسعار البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_pricelist_display_surcharge
+#: model:ir.module.module,summary:base.module_sale_pricelist_display_surcharge
 msgid ""
 "\n"
 "        This module shows to the customer the surcharges if wanted."

@@ -167,10 +167,12 @@ msgstr ""
 msgid "You cannot block a sale order with \"auto_done_setting\" active."
 msgstr "لا يمكنك حظر أمر بيع مع تفعيل \"auto_done_setting\"."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_stock_picking_blocking
+#: model:ir.module.module,shortdesc:base.module_sale_stock_picking_blocking
 msgid "Sale Stock Picking Blocking"
 msgstr "حظر انتقاء بيع المخزون"
 
-#: model:ir.module.module,summary:0
+#. module: sale_stock_picking_blocking
+#: model:ir.module.module,summary:base.module_sale_stock_picking_blocking
 msgid "Allow you to block the creation of deliveries from a sale order."
 msgstr "يتيح لك حظر إنشاء عمليات التسليم من أمر البيع."

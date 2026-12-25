@@ -85,10 +85,12 @@ msgstr "بند أمر المبيعات"
 msgid "Set default shipping method automatically."
 msgstr "تعيين طريقة الشحن الافتراضية تلقائياً."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_carrier_auto_assign
+#: model:ir.module.module,shortdesc:base.module_sale_order_carrier_auto_assign
 msgid "Sale Order Carrier Auto Assign"
 msgstr "التعيين التلقائي لناقل أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_carrier_auto_assign
+#: model:ir.module.module,summary:base.module_sale_order_carrier_auto_assign
 msgid "Auto assign delivery carrier on sale order confirmation"
 msgstr "تعيين شركة التسليم تلقائياً عند تأكيد أمر البيع"

@@ -259,10 +259,12 @@ msgstr "الحفظ دون إرسال الدعوات"
 msgid "Sync bookings"
 msgstr "مزامنة الحجوزات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_resource_booking
+#: model:ir.module.module,shortdesc:base.module_sale_resource_booking
 msgid "Sell resource bookings"
 msgstr "بيع حجوزات الموارد"
 
-#: model:ir.module.module,summary:0
+#. module: sale_resource_booking
+#: model:ir.module.module,summary:base.module_sale_resource_booking
 msgid "Link resource bookings with sales"
 msgstr "ربط حجوزات الموارد بالمبيعات"

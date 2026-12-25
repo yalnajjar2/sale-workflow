@@ -298,10 +298,12 @@ msgid ""
 msgstr ""
 "لا يمكنك التبديل من/إلى التسليم اليدوي إلا في عرض سعر، وليس في أمر مؤكد"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_manual_delivery
+#: model:ir.module.module,shortdesc:base.module_sale_manual_delivery
 msgid "Sale Manual Delivery"
 msgstr "التسليم اليدوي للبيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_manual_delivery
+#: model:ir.module.module,summary:base.module_sale_manual_delivery
 msgid "Create your deliveries manually"
 msgstr "إنشاء عمليات التسليم يدوياً"

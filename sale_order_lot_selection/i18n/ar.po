@@ -129,6 +129,7 @@ msgstr ""
 "لا يمكنك تعديل رقم الدفعة/الرقم التسلسلي لأن جميع حركات المخزون قد تمت "
 "بالفعل."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_lot_selection
+#: model:ir.module.module,shortdesc:base.module_sale_order_lot_selection
 msgid "Sale Order Lot Selection"
 msgstr "اختيار رقم دفعة أمر البيع"

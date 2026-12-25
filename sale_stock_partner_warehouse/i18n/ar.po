@@ -82,11 +82,13 @@ msgstr "مستودع البيع حسب شحن الشريك"
 msgid "Sales Order"
 msgstr "أمر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_stock_partner_warehouse
+#: model:ir.module.module,shortdesc:base.module_sale_stock_partner_warehouse
 msgid "sale stock partner wharehouse"
 msgstr "مستودع شريك بيع المخزون"
 
-#: model:ir.module.module,summary:0
+#. module: sale_stock_partner_warehouse
+#: model:ir.module.module,summary:base.module_sale_stock_partner_warehouse
 msgid ""
 "Allow to choose by default a warehouse on SO based on a Partner parameter"
 msgstr "السماح باختيار مستودع افتراضياً في أمر البيع بناءً على معامل الشريك"

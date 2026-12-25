@@ -44,10 +44,12 @@ msgstr "حركة المخزون"
 msgid "Stock Rule"
 msgstr "قاعدة المخزون"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_stock_secondary_unit
+#: model:ir.module.module,shortdesc:base.module_sale_stock_secondary_unit
 msgid "Sale Stock Secondary Unit"
 msgstr "الوحدة الثانوية في بيع المخزون"
 
-#: model:ir.module.module,summary:0
+#. module: sale_stock_secondary_unit
+#: model:ir.module.module,summary:base.module_sale_stock_secondary_unit
 msgid "Get product quantities in a secondary unit"
 msgstr "الحصول على كميات المنتجات بوحدة ثانوية"

@@ -81,6 +81,7 @@ msgstr ""
 "عند إنشاء أمر شراء من أمر بيع باستخدام قاعدة MTO أو الشحن المباشر لهذه "
 "الشركة، وإلغاء أمر البيع، سيُلغى تلقائياً."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_purchase_stock_auto_cancel
+#: model:ir.module.module,shortdesc:base.module_sale_purchase_stock_auto_cancel
 msgid "Sale purchase stock auto cancel"
 msgstr "الإلغاء التلقائي لبيع وشراء المخزون"

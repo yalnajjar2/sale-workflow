@@ -79,10 +79,12 @@ msgstr "بند أمر المبيعات"
 msgid "Sequence"
 msgstr "تسلسل"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_line_sequence
+#: model:ir.module.module,shortdesc:base.module_sale_order_line_sequence
 msgid "Sale Order Line Sequence"
 msgstr "تسلسل سطر أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_line_sequence
+#: model:ir.module.module,summary:base.module_sale_order_line_sequence
 msgid "Propagates SO line sequence to invoices and stock picking."
 msgstr "ينشر تسلسل سطر أمر البيع إلى الفواتير وعمليات المخزون."

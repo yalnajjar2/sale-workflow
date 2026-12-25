@@ -45,8 +45,7 @@ msgid "Queue Job"
 msgstr "مهمة قائمة الانتظار"
 
 #. module: sale_automatic_workflow_job
-#. odoo-python
-#: code:addons/sale_automatic_workflow_job/models/queue_job.py:0
+#: model:ir.module.module,shortdesc:base.module_sale_automatic_workflow_job
 msgid "Sale Automatic Workflow Job"
 msgstr "مهمة سير العمل التلقائي للبيع"
 
@@ -76,6 +75,7 @@ msgstr "تأكيد الفاتورة %s"
 msgid "Validate sales order %s"
 msgstr "تأكيد أمر البيع %s"
 
-#: model:ir.module.module,summary:0
+#. module: sale_automatic_workflow_job
+#: model:ir.module.module,summary:base.module_sale_automatic_workflow_job
 msgid "Execute sale automatic workflows in queue jobs"
 msgstr "تنفيذ سير عمل البيع التلقائي في مهام قائمة الانتظار"

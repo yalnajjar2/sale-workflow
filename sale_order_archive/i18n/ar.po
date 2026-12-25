@@ -47,10 +47,12 @@ msgstr "لا يمكن أرشفة سوى الأوامر «المقفلة» أو �
 msgid "Sales Order"
 msgstr "أمر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_archive
+#: model:ir.module.module,shortdesc:base.module_sale_order_archive
 msgid "Sale Order Archive"
 msgstr "أرشفة أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_archive
+#: model:ir.module.module,summary:base.module_sale_order_archive
 msgid "Archive Sale Orders"
 msgstr "أرشفة أوامر البيع"

@@ -58,10 +58,12 @@ msgstr ""
 "سيُقترح الشريك المحدد كعنوان فوترة في أمر البيع عندما يُعيَّن هذا العنوان "
 "كعنوان شحن."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_partner_shipping_default_partner_invoice
+#: model:ir.module.module,shortdesc:base.module_sale_partner_shipping_default_partner_invoice
 msgid "Sale Partner Shipping Default Partner Invoice"
 msgstr "فوترة الشريك افتراضياً لعنوان شحن الشريك في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_partner_shipping_default_partner_invoice
+#: model:ir.module.module,summary:base.module_sale_partner_shipping_default_partner_invoice
 msgid "Set invoice address based on shipping address for sales orders"
 msgstr "تعيين عنوان الفاتورة بناءً على عنوان الشحن لأوامر البيع"

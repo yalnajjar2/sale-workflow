@@ -27,11 +27,13 @@ msgstr "المبلغ دون الضريبة"
 msgid "Client Order Ref."
 msgstr "مرجع طلب العميل."
 
-#: model:ir.module.module,shortdesc:0
+#. module: portal_sale_list_extra_info
+#: model:ir.module.module,shortdesc:base.module_portal_sale_list_extra_info
 msgid "Portal Sale List Extra Info"
 msgstr "معلومات إضافية في قائمة البيع بالبوابة"
 
-#: model:ir.module.module,summary:0
+#. module: portal_sale_list_extra_info
+#: model:ir.module.module,summary:base.module_portal_sale_list_extra_info
 msgid ""
 "Adds additional fields 'client_order_ref' and 'amount_untaxed' to the portal"
 " view. It also makes it easier to add other fields in the future."
