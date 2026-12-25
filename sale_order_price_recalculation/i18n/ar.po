@@ -1,0 +1,52 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_price_recalculation
+#: model_terms:ir.ui.view,arch_db:sale_order_price_recalculation.view_order_form
+msgid "Apply the current pricelist"
+msgstr "تطبيق قائمة الأسعار الحالية"
+
+#. module: sale_order_price_recalculation
+#: model:ir.model.fields,field_description:sale_order_price_recalculation.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_price_recalculation
+#: model_terms:ir.ui.view,arch_db:sale_order_price_recalculation.view_order_form
+msgid "Erase custom descriptions of all lines"
+msgstr "مسح الأوصاف المخصصة لجميع السطور"
+
+#. module: sale_order_price_recalculation
+#: model:ir.model.fields,field_description:sale_order_price_recalculation.field_sale_order__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_price_recalculation
+#: model_terms:ir.ui.view,arch_db:sale_order_price_recalculation.view_order_form
+msgid "Recalculate prices"
+msgstr "إعادة حساب الأسعار"
+
+#. module: sale_order_price_recalculation
+#: model_terms:ir.ui.view,arch_db:sale_order_price_recalculation.view_order_form
+msgid "Reset descriptions"
+msgstr "إعادة تعيين الأوصاف"
+
+#. module: sale_order_price_recalculation
+#: model:ir.model,name:sale_order_price_recalculation.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"

@@ -1,0 +1,116 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_stock_picking_note
+#: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.report_delivery_document_customer_note
+msgid ""
+"<strong>Customer Comments:</strong>\n"
+"                <br/>"
+msgstr ""
+"<strong>تعليقات العميل:</strong>\n"
+"                <br/>"
+
+#. module: sale_stock_picking_note
+#: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.view_picking_form
+msgid "Comments"
+msgstr "التعليقات"
+
+#. module: sale_stock_picking_note
+#: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.view_picking_form
+msgid "Comments that will be printed in the delivery slip"
+msgstr "التعليقات التي ستُطبع في قسيمة التسليم"
+
+#. module: sale_stock_picking_note
+#: model:ir.model,name:sale_stock_picking_note.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_stock_picking_note
+#: model:ir.model,website_form_label:sale_stock_picking_note.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__customer_note
+msgid "Customer Comments"
+msgstr "تعليقات العميل"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__note
+msgid "Notes"
+msgstr "الملاحظات"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_partner__picking_customer_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_users__picking_customer_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_sale_order__picking_customer_note
+msgid "Picking Customer Comments"
+msgstr "تعليقات العميل على عملية الانتقاء"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_partner__picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_users__picking_note
+#: model:ir.model.fields,field_description:sale_stock_picking_note.field_sale_order__picking_note
+msgid "Picking Internal Note"
+msgstr "ملاحظة داخلية لعملية الانتقاء"
+
+#. module: sale_stock_picking_note
+#: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.view_partner_form_inherit_partner_picking_note
+msgid "Picking customer notes..."
+msgstr "ملاحظات العميل على عملية الانتقاء..."
+
+#. module: sale_stock_picking_note
+#: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.view_partner_form_inherit_partner_picking_note
+msgid "Picking notes..."
+msgstr "ملاحظات عملية الانتقاء..."
+
+#. module: sale_stock_picking_note
+#: model:ir.model,name:sale_stock_picking_note.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,help:sale_stock_picking_note.field_res_partner__picking_customer_note
+#: model:ir.model.fields,help:sale_stock_picking_note.field_res_users__picking_customer_note
+msgid "The notes will be added to the sales order and pickings and will be printed on the delivery slip."
+msgstr "ستُضاف الملاحظات إلى أمر البيع وعمليات الانتقاء وستُطبع على قسيمة التسليم."
+
+#. module: sale_stock_picking_note
+#: model:ir.model.fields,help:sale_stock_picking_note.field_res_partner__picking_note
+#: model:ir.model.fields,help:sale_stock_picking_note.field_res_users__picking_note
+msgid "The notes will be added to the sales order and pickings but will not be printed on the delivery slip."
+msgstr "ستُضاف الملاحظات إلى أمر البيع وعمليات الانتقاء لكنها لن تُطبع على قسيمة التسليم."
+
+#. module: sale_stock_picking_note
+#: model:ir.model,name:sale_stock_picking_note.model_stock_picking
+msgid "Transfer"
+msgstr "تحويل"

@@ -1,0 +1,107 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_requested_delivery
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_requested_delivery
+#. odoo-python
+#: code:addons/sale_order_requested_delivery/models/sale_order.py:0
+msgid "From %s"
+msgstr "من %s"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_requested_delivery
+#. odoo-python
+#: code:addons/sale_order_requested_delivery/models/sale_order.py:0
+msgid "INVALID PERIOD"
+msgstr "فترة غير صالحة"
+
+#. module: sale_order_requested_delivery
+#. odoo-python
+#: code:addons/sale_order_requested_delivery/models/sale_order.py:0
+msgid "N/A"
+msgstr "غير منطبق"
+
+#. module: sale_order_requested_delivery
+#: model_terms:ir.ui.view,arch_db:sale_order_requested_delivery.view_order_form
+msgid "Req. Delivery end"
+msgstr "نهاية التسليم المطلوب"
+
+#. module: sale_order_requested_delivery
+#: model_terms:ir.ui.view,arch_db:sale_order_requested_delivery.view_order_form
+msgid "Req. Delivery start"
+msgstr "بداية التسليم المطلوب"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__requested_delivery_period_end
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order_line__requested_delivery_period_end
+msgid "Requested Delivery - End"
+msgstr "التسليم المطلوب - النهاية"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__requested_delivery_period_start
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order_line__requested_delivery_period_start
+msgid "Requested Delivery - Start"
+msgstr "التسليم المطلوب - البداية"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__requested_delivery_period_display
+msgid "Requested Delivery Period"
+msgstr "فترة التسليم المطلوبة"
+
+#. module: sale_order_requested_delivery
+#: model_terms:ir.ui.view,arch_db:sale_order_requested_delivery.view_order_form
+msgid "Requested Delivery end"
+msgstr "نهاية التسليم المطلوب"
+
+#. module: sale_order_requested_delivery
+#: model_terms:ir.ui.view,arch_db:sale_order_requested_delivery.view_order_form
+msgid "Requested Delivery start"
+msgstr "بداية التسليم المطلوب"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model,name:sale_order_requested_delivery.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_order_requested_delivery
+#: model:ir.model,name:sale_order_requested_delivery.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_order_requested_delivery
+#. odoo-python
+#: code:addons/sale_order_requested_delivery/models/sale_order.py:0
+#: code:addons/sale_order_requested_delivery/models/sale_order_line.py:0
+msgid "The start of the requested delivery period cannot be after the end."
+msgstr "لا يمكن أن تكون بداية فترة التسليم المطلوبة بعد نهايتها."
+
+#. module: sale_order_requested_delivery
+#. odoo-python
+#: code:addons/sale_order_requested_delivery/models/sale_order.py:0
+msgid "Until %s"
+msgstr "حتى %s"

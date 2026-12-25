@@ -1,0 +1,144 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Amount"
+msgstr "مبلغ"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__company_price_amount
+msgid "Company Price Amount"
+msgstr "مبلغ سعر الشركة"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__company_price_tax_incl_excl
+msgid "Company Price Tax Incl Excl"
+msgstr "سعر الشركة شامل/غير شامل الضريبة"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Delivered"
+msgstr "تم التوصيل"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Disc.%"
+msgstr "خصم %"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__force_company_id
+msgid "Forced company"
+msgstr "الشركة المفروضة"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
+msgid "Invoice Related"
+msgstr "مرتبط بالفاتورة"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
+msgid "Invoice Status"
+msgstr "حالة الفاتورة"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Invoiced"
+msgstr "مفوتر"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "New"
+msgstr "جديد"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
+msgid "Not Invoice Related"
+msgstr "غير مرتبط بالفاتورة"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Order"
+msgstr "الطلب"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
+msgid "Order State"
+msgstr "حالة الأمر"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__pricelist_id
+msgid "Price Source Pricelist"
+msgstr "قائمة أسعار مصدر السعر"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: sale_order_line_input
+#: model:ir.model,name:sale_order_line_input.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_order_line_input
+#: model:ir.actions.act_window,name:sale_order_line_input.action_sales_order_line_input
+#: model:ir.ui.menu,name:sale_order_line_input.menu_sales_order_line_input
+msgid "Sales Orders Lines"
+msgstr "بنود أوامر البيع"
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,help:sale_order_line_input.field_sale_order_line__force_company_id
+msgid "Technical field to force company or get it from env user if order don't exist."
+msgstr "حقل تقني لفرض الشركة أو أخذها من مستخدم البيئة إذا لم يوجد الأمر."
+
+#. module: sale_order_line_input
+#: model:ir.model.fields,help:sale_order_line_input.field_sale_order_line__pricelist_id
+msgid "The pricelist that determined this line's price (if source is Pricelist)."
+msgstr "قائمة الأسعار التي حددت سعر هذا البند (إذا كان المصدر قائمة الأسعار)."
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "Type to find a product..."
+msgstr "اكتب لإيجاد منتج..."
+
+#. module: sale_order_line_input
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
+#: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
+msgid "UoM"
+msgstr "وحدة القياس"

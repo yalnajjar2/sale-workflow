@@ -1,85 +1,81 @@
-# Translation of Odoo Server.
-# This file contains the translation of the following modules:
-# * sale_product_set
-#
-# Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 10.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-05-13 01:19+0000\n"
-"PO-Revision-Date: 2017-05-13 01:19+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2017\n"
-"Language-Team: Arabic (https://www.transifex.com/oca/teams/23907/ar/)\n"
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add a line"
-msgstr ""
+msgstr "إضافة بند"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add a note"
-msgstr ""
+msgstr "إضافة ملاحظة"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add a section"
-msgstr ""
+msgstr "إضافة قسم"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 #: model_terms:ir.ui.view,arch_db:sale_product_set.view_order_stock_form
 msgid "Add set"
-msgstr ""
+msgstr "إضافة مجموعة"
 
 #. module: sale_product_set
 #: model:ir.actions.act_window,name:sale_product_set.act_open_wizard_product_set_add_from_order
 msgid "Add set in sale order"
-msgstr ""
+msgstr "إضافة مجموعة في أمر البيع"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add set in sale order line"
-msgstr ""
+msgstr "إضافة مجموعة في سطر أمر البيع"
 
 #. module: sale_product_set
 #: model:ir.actions.act_window,name:sale_product_set.act_open_wizard_product_set_add_from_set
 msgid "Add set to sale order"
-msgstr ""
+msgstr "إضافة مجموعة إلى أمر البيع"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.res_config_settings_inherit_view
-msgid ""
-"Archive/unarchive product sets related to partners together with partner"
-msgstr ""
+msgid "Archive/unarchive product sets related to partners together with partner"
+msgstr "أرشفة/إلغاء أرشفة مجموعات المنتجات المرتبطة بالشركاء مع الشريك"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_res_config_settings
 msgid "Config Settings"
-msgstr ""
+msgstr "تهيئة الإعدادات"
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_res_partner
 msgid "Contact"
-msgstr ""
+msgstr "جهة الاتصال"
 
 #. module: sale_product_set
 #: model:ir.model,website_form_label:sale_product_set.model_res_partner
 msgid "Create a Customer"
-msgstr ""
+msgstr "Create a Customer"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__create_uid
@@ -94,12 +90,12 @@ msgstr "أنشئ في"
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__partner_id
 msgid "Customer"
-msgstr ""
+msgstr "العميل"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_product_set_line__discount
 msgid "Discount (%)"
-msgstr ""
+msgstr "خصم (%)"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_product_set_line__display_name
@@ -111,9 +107,8 @@ msgstr "اسم العرض"
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_sale_product_set_wizard__skip_existing_products
-msgid ""
-"Enable this to not add new lines for products already included in SO lines."
-msgstr ""
+msgid "Enable this to not add new lines for products already included in SO lines."
+msgstr "فعّل هذا لعدم إضافة سطور جديدة للمنتجات المدرجة بالفعل في سطور أمر البيع."
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_product_set_line__id
@@ -136,65 +131,57 @@ msgstr "آخر تحديث في"
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.res_config_settings_inherit_view
 msgid "Product Sets"
-msgstr ""
+msgstr "مجموعات المنتجات"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__product_set_id
 #: model:ir.ui.menu,name:sale_product_set.menu_product_set_config
 msgid "Product set"
-msgstr ""
+msgstr "مجموعة منتجات"
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_product_set_line
 #: model:ir.ui.menu,name:sale_product_set.menu_product_set_line_config
 msgid "Product set line"
-msgstr ""
+msgstr "سطر مجموعة منتجات"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__product_set_line_ids
 msgid "Product set lines"
-msgstr ""
+msgstr "سطور مجموعة منتجات"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__quantity
 msgid "Quantity"
-msgstr ""
+msgstr "الكمية"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__order_id
 msgid "Sale Order"
-msgstr ""
+msgstr "أمر البيع"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__skip_existing_products
 msgid "Skip Existing Products"
-msgstr ""
+msgstr "تخطي المنتجات الموجودة"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_res_config_settings__archive_partner_product_sets
 msgid "Sync product sets active state with partner"
-msgstr ""
+msgstr "مزامنة حالة نشاط مجموعات المنتجات مع الشريك"
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_res_config_settings__archive_partner_product_sets
-msgid ""
-"When a partner is archived or un-archived             its product sets are "
-"archived or un-archived as well."
-msgstr ""
+msgid "When a partner is archived or un-archived             its product sets are archived or un-archived as well."
+msgstr "عند أرشفة شريك أو إلغاء أرشفته             تُؤرشف مجموعات منتجاته أو يُلغى أرشفتها أيضاً."
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_sale_product_set_wizard
 msgid "Wizard model to add product set into a quotation"
-msgstr ""
+msgstr "نموذج معالج لإضافة مجموعة منتجات إلى عرض سعر"
 
 #. module: sale_product_set
 #. odoo-python
 #: code:addons/sale_product_set/wizard/sale_product_set_wizard.py:0
 msgid "You can use a sale order assigned only to following partner(s): %s"
-msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "آخر تعديل في"
-
-#~ msgid "Name"
-#~ msgstr "الاسم"
+msgstr "يمكنك استخدام أمر بيع مُسند فقط إلى الشريك (الشركاء) التاليين: %s"

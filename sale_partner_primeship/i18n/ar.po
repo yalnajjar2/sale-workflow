@@ -1,0 +1,193 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_partner_primeship
+#: model_terms:ir.ui.view,arch_db:sale_partner_primeship.view_partner_form
+msgid "<span class=\"o_stat_text\">Primeships</span>"
+msgstr "<span class=\"o_stat_text\">عضويات برايم</span>"
+
+#. module: sale_partner_primeship
+#: model:ir.model.constraint,message:sale_partner_primeship.constraint_sale_primeship_unique_order_line
+msgid "A sale order line can only have one primeship!"
+msgstr "يمكن أن يكون لسطر أمر البيع عضوية برايم واحدة فقط!"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_product__primeship_activation
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_template__primeship_activation
+msgid "Activates primeship"
+msgstr "يُفعّل عضوية برايم"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_partner__active_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_users__active_primeship
+msgid "Active Primeship"
+msgstr "عضوية برايم نشطة"
+
+#. module: sale_partner_primeship
+#: model:ir.actions.server,name:sale_partner_primeship.ir_cron_check_primeship_expired_ir_actions_server
+msgid "Check for Expired Partner Primeships"
+msgstr "التحقق من عضويات برايم المنتهية للشريك"
+
+#. module: sale_partner_primeship
+#: model:ir.model,name:sale_partner_primeship.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_partner_primeship
+#: model:ir.model,website_form_label:sale_partner_primeship.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__current
+msgid "Currently Active"
+msgstr "نشطة حالياً"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_template__display_name
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__end_date
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_template__id
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__partner_id
+msgid "Partner"
+msgstr "الشريك"
+
+#. module: sale_partner_primeship
+#: model:ir.actions.act_window,name:sale_partner_primeship.sale_primeship_action
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_partner__primeship_ids
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_users__primeship_ids
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order_line__primeship_ids
+#: model_terms:ir.ui.view,arch_db:sale_partner_primeship.sale_primeship_view_form
+msgid "Primeship"
+msgstr "عضوية برايم"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_product__primeship_duration
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_product_template__primeship_duration
+msgid "Primeship duration (in months)"
+msgstr "مدة عضوية برايم (بالأشهر)"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order_line__primeship_id
+#: model_terms:ir.ui.view,arch_db:sale_partner_primeship.product_template_only_form_view
+#: model_terms:ir.ui.view,arch_db:sale_partner_primeship.sale_primeship_view_tree
+#: model_terms:ir.ui.view,arch_db:sale_partner_primeship.view_partner_form
+msgid "Primeships"
+msgstr "عضويات برايم"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_partner__primeship_count
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_res_users__primeship_count
+msgid "Primeships Count"
+msgstr "عدد عضويات برايم"
+
+#. module: sale_partner_primeship
+#. odoo-python
+#: code:addons/sale_partner_primeship/models/sale_primeship.py:0
+msgid "Primeships cannot overlaps"
+msgstr "لا يمكن أن تتداخل عضويات برايم"
+
+#. module: sale_partner_primeship
+#: model:ir.model,name:sale_partner_primeship.model_product_template
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__order_id
+msgid "Sale Order"
+msgstr "أمر البيع"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__order_line_id
+msgid "Sale Order Line"
+msgstr "بند أمر البيع"
+
+#. module: sale_partner_primeship
+#: model:ir.model,name:sale_partner_primeship.model_sale_primeship
+msgid "Sale Prime Memberships"
+msgstr "عضويات برايم للبيع"
+
+#. module: sale_partner_primeship
+#: model:ir.model,name:sale_partner_primeship.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_partner_primeship
+#: model:ir.model,name:sale_partner_primeship.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_partner_primeship
+#: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__start_date
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: sale_partner_primeship
+#. odoo-python
+#: code:addons/sale_partner_primeship/models/sale_primeship.py:0
+msgid "The end date cannot be before start date"
+msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
