@@ -57,3 +57,8 @@ msgstr ""
 #: model:ir.module.module,shortdesc:base.module_sale_automatic_workflow_payment_mode
 msgid "Sale Automatic Workflow - Payment Mode"
 msgstr "سير عمل البيع التلقائي - طريقة الدفع"
+
+#. module: sale_automatic_workflow_payment_mode
+#: model:ir.module.module,summary:base.module_sale_automatic_workflow_payment_mode
+msgid "Automatic workflow based on payment mode"
+msgstr "سير عمل تلقائي حسب طريقة الدفع"

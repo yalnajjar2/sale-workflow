@@ -19,3 +19,8 @@ msgstr ""
 #: model:ir.module.module,shortdesc:base.module_portal_sale_personal_data_only
 msgid "Portal Sale Personal Data Only"
 msgstr "البيانات الشخصية فقط في بوابة البيع"
+
+#. module: portal_sale_personal_data_only
+#: model:ir.module.module,summary:base.module_portal_sale_personal_data_only
+msgid "Portal users only see their own sale documents"
+msgstr "يرى مستخدمو البوابة مستندات البيع الخاصة بهم فقط"

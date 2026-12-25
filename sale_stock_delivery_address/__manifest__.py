@@ -3,6 +3,7 @@
 
 {
     "name": "Sale Stock Delivery Address",
+    "summary": "Delivery address handling between sale and stock",
     "version": "19.0.1.0.0",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sales Management",

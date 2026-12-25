@@ -152,3 +152,8 @@ msgstr "لم تعد الخدمة مطلوبة"
 #: model:ir.module.module,shortdesc:base.module_sale_cancel_reason
 msgid "Sale Cancel Reason"
 msgstr "سبب إلغاء البيع"
+
+#. module: sale_cancel_reason
+#: model:ir.module.module,summary:base.module_sale_cancel_reason
+msgid "Require a reason when cancelling a sale order"
+msgstr "اشتراط سبب عند إلغاء أمر البيع"

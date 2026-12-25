@@ -150,3 +150,8 @@ msgstr "لا يمكنك تأكيد أمر البيع بدون وثائق الب�
 #: model:ir.module.module,shortdesc:base.module_sale_require_po_doc
 msgid "Sale Orders Require PO or Sales Documentation"
 msgstr "أوامر البيع تتطلب أمر شراء أو مستندات بيع"
+
+#. module: sale_require_po_doc
+#: model:ir.module.module,summary:base.module_sale_require_po_doc
+msgid "Require purchase order documentation on sale orders"
+msgstr "اشتراط مستندات أمر الشراء في أوامر البيع"

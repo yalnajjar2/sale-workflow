@@ -3,6 +3,7 @@
 
 {
     "name": "Sale Sub State",
+    "summary": "Add substates to sale orders",
     "version": "19.0.1.0.0",
     "category": "Tools",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

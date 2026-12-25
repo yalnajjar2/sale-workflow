@@ -3,6 +3,7 @@
 
 {
     "name": "Sale Orders Require PO or Sales Documentation",
+    "summary": "Require purchase order documentation on sale orders",
     "version": "19.0.1.1.1",
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

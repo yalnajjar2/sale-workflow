@@ -196,3 +196,8 @@ msgstr "يمكنك استخدام أمر بيع مُسند فقط إلى الش�
 #: model:ir.module.module,shortdesc:base.module_sale_product_set
 msgid "Sales product set"
 msgstr "مجموعة منتجات المبيعات"
+
+#. module: sale_product_set
+#: model:ir.module.module,summary:base.module_sale_product_set
+msgid "Sell product sets on sale orders"
+msgstr "بيع مجموعات المنتجات في أوامر البيع"

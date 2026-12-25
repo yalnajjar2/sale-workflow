@@ -1,0 +1,35 @@
+# sale-workflow — Odoo 19 (prepared 2026-12-25, not yet committed to the repo)
+# Rebuilds the Codespace setup: Odoo 19 + PostgreSQL 16 + OCA dependency addons.
+# Run ./setup-dependencies.sh first, then: docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  odoo:
+    image: odoo:19
+    depends_on:
+      - db
+    ports:
+      - "8069:8069"
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD: odoo
+    volumes:
+      - odoo-data:/var/lib/odoo
+      - ./:/mnt/extra-addons
+      - ../oca-addons:/mnt/oca-addons
+    command: >
+      odoo
+      --addons-path=/mnt/extra-addons,/mnt/oca-addons/account-financial-tools,/mnt/oca-addons/account-payment,/mnt/oca-addons/server-ux,/mnt/oca-addons/server-tools,/mnt/oca-addons/product-attribute,/mnt/oca-addons/queue,/mnt/oca-addons/stock-logistics-workflow,/mnt/oca-addons/stock-logistics-warehouse,/mnt/oca-addons/web,/mnt/oca-addons/partner-contact,/mnt/oca-addons/calendar,/mnt/oca-addons/hr,/mnt/oca-addons/contract,/mnt/oca-addons/account-invoicing,/mnt/oca-addons/website,/mnt/oca-addons/brand,/mnt/oca-addons/bank-payment,/mnt/oca-addons/account-closing,/mnt/oca-addons/account-invoice-reporting,/mnt/oca-addons/server-backend,/usr/lib/python3/dist-packages/odoo/addons
+      --db-filter=^odoo19_dev$
+
+volumes:
+  db-data:
+  odoo-data:

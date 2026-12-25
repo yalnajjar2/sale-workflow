@@ -1,5 +1,6 @@
 {
     "name": "Sale Order Lot Selection",
+    "summary": "Select lots on sale order lines",
     "version": "19.0.1.0.4",
     "category": "Sales Management",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
