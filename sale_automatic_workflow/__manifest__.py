@@ -5,6 +5,7 @@
 
 {
     "name": "Sale Automatic Workflow",
+    "summary": "Automate sale order workflows with default values and automatic actions",
     "version": "19.0.1.2.1",
     "category": "Sales Management",
     "license": "AGPL-3",

@@ -57,3 +57,8 @@ msgstr "قابل للاختيار في أوامر البيع"
 #: model:ir.module.module,shortdesc:base.module_sale_partner_selectable_option
 msgid "Sale Partner Selectable Option"
 msgstr "خيار قابل للتحديد للشريك في البيع"
+
+#. module: sale_partner_selectable_option
+#: model:ir.module.module,summary:base.module_sale_partner_selectable_option
+msgid "Selectable options per partner on sale orders"
+msgstr "خيارات قابلة للاختيار حسب الشريك في أوامر البيع"

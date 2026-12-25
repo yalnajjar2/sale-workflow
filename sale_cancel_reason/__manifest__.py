@@ -5,6 +5,7 @@
 
 {
     "name": "Sale Cancel Reason",
+    "summary": "Require a reason when cancelling a sale order",
     "version": "19.0.1.0.0",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sale",

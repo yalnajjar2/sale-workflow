@@ -2,6 +2,7 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 {
     "name": "Sale Partner Selectable Option",
+    "summary": "Selectable options per partner on sale orders",
     "version": "19.0.1.0.1",
     "category": "Sales Management",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

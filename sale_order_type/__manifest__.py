@@ -8,6 +8,7 @@
 
 {
     "name": "Sale Order Type",
+    "summary": "Define sale order types with their own settings",
     "version": "19.0.1.6.2",
     "category": "Sales Management",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

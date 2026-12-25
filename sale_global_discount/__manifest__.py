@@ -3,6 +3,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 {
     "name": "Sale Global Discount",
+    "summary": "Apply a global discount to sale orders and invoices",
     "version": "19.0.1.0.1",
     "category": "Sales Management",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

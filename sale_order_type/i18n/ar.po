@@ -337,3 +337,8 @@ msgid ""
 msgstr ""
 "عند إنشاء أمر بيع، ستُستبدل قائمة الأسعار أعلاه بتلك المحددة في نوع أمر "
 "البيع:"
+
+#. module: sale_order_type
+#: model:ir.module.module,summary:base.module_sale_order_type
+msgid "Define sale order types with their own settings"
+msgstr "تعريف أنواع أوامر البيع بإعداداتها الخاصة"

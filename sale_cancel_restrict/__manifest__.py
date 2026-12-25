@@ -3,6 +3,7 @@
 
 {
     "name": "Sale Cancel Restrict",
+    "summary": "Restrict cancelling sale orders",
     "version": "19.0.1.0.0",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sale",

@@ -100,3 +100,8 @@ msgstr "مع الخصومات الشاملة، الضرائب في السطور 
 #: model:ir.module.module,shortdesc:base.module_sale_global_discount
 msgid "Sale Global Discount"
 msgstr "الخصم الإجمالي للبيع"
+
+#. module: sale_global_discount
+#: model:ir.module.module,summary:base.module_sale_global_discount
+msgid "Apply a global discount to sale orders and invoices"
+msgstr "تطبيق خصم شامل على أوامر البيع والفواتير"

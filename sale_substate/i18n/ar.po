@@ -184,3 +184,8 @@ msgstr "في انتظار المستندات القانونية"
 #: model:ir.module.module,shortdesc:base.module_sale_substate
 msgid "Sale Sub State"
 msgstr "الحالة الفرعية للبيع"
+
+#. module: sale_substate
+#: model:ir.module.module,summary:base.module_sale_substate
+msgid "Add substates to sale orders"
+msgstr "إضافة حالات فرعية لأوامر البيع"

@@ -2,6 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 {
     "name": "Sale order line price history",
+    "summary": "Track price history on sale order lines",
     "version": "19.0.1.1.0",
     "category": "Sales Management",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",

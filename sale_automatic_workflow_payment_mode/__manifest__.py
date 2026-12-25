@@ -3,6 +3,7 @@
 
 {
     "name": "Sale Automatic Workflow - Payment Mode",
+    "summary": "Automatic workflow based on payment mode",
     "version": "19.0.1.0.0",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
