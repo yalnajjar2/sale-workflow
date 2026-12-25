@@ -1,0 +1,89 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__3_global
+msgid "All products"
+msgstr "كافة المنتجات"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_product_pricelist__lock_product_prices_applied_on
+msgid "Avoid that salesmen change prices based on this scope. Rules applied on base pricelist take into account the items of those pricelists with the rule of the pricelist applied on the sale order"
+msgstr "منع مندوبي المبيعات من تغيير الأسعار بناءً على هذا النطاق. تأخذ القواعد المطبقة على قائمة الأسعار الأساسية في الحسبان بنود قوائم الأسعار تلك مع قاعدة قائمة الأسعار المطبقة على أمر البيع"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__display_name
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__id
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__lock_product_prices_applied_on
+msgid "Lock price when rule is applied on"
+msgstr "قفل السعر عند تطبيق القاعدة على"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__origin_pricelist_item_id
+msgid "Origin Pricelist Item"
+msgstr "بند قائمة الأسعار الأصلية"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__price_locked
+msgid "Price Locked"
+msgstr "السعر مقفل"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model,name:sale_order_line_price_lock_by_pricelist.model_product_pricelist
+msgid "Pricelist"
+msgstr "قائمه الأسعار"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__1_product
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__2_product_category
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__0_product_variant
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model,name:sale_order_line_price_lock_by_pricelist.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_sale_order_line__origin_pricelist_item_id
+msgid "Technical field to get the base pricelist item that has the origin price calculation"
+msgstr "حقل تقني للحصول على بند قائمة الأسعار الأساسي الذي يحتوي على حساب السعر الأصلي"
+
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_sale_order_line__price_locked
+msgid "This flag will make the price_unit and discount readonly based on the pricelist locking criterias"
+msgstr "سيجعل هذا العلم سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة الأسعار"

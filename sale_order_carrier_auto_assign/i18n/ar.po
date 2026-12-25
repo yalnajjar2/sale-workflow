@@ -1,0 +1,87 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_carrier_auto_assign
+#: model_terms:ir.ui.view,arch_db:sale_order_carrier_auto_assign.res_config_settings_view_form_sale
+msgid "Assigns automatically delivery carrier on sale order confirmation."
+msgstr "يُسند شركة الشحن تلقائياً عند تأكيد أمر البيع."
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_company__carrier_auto_assign
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_config_settings__carrier_auto_assign
+msgid "Carrier Auto Assign"
+msgstr "إسناد شركة الشحن تلقائياً"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_company__carrier_on_create
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_config_settings__carrier_on_create
+msgid "Carrier On Create"
+msgstr "شركة الشحن عند الإنشاء"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model,name:sale_order_carrier_auto_assign.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model,name:sale_order_carrier_auto_assign.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_company__display_name
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,help:sale_order_carrier_auto_assign.field_res_company__carrier_auto_assign
+#: model:ir.model.fields,help:sale_order_carrier_auto_assign.field_res_config_settings__carrier_auto_assign
+msgid "Enable carrier auto assign on sale order confirmation."
+msgstr "تفعيل إسناد شركة الشحن تلقائياً عند تأكيد أمر البيع."
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_company__id
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_order_carrier_auto_assign.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model.fields,help:sale_order_carrier_auto_assign.field_res_company__carrier_on_create
+#: model:ir.model.fields,help:sale_order_carrier_auto_assign.field_res_config_settings__carrier_on_create
+msgid "On the sales quotation, add the shipping method on creation."
+msgstr "في عرض سعر المبيعات، أضف طريقة الشحن عند الإنشاء."
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model,name:sale_order_carrier_auto_assign.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_order_carrier_auto_assign
+#: model:ir.model,name:sale_order_carrier_auto_assign.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_order_carrier_auto_assign
+#: model_terms:ir.ui.view,arch_db:sale_order_carrier_auto_assign.res_config_settings_view_form_sale
+msgid "Set default shipping method automatically."
+msgstr "تعيين طريقة الشحن الافتراضية تلقائياً."

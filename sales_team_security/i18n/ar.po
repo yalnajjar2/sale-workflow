@@ -1,0 +1,66 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sales_team_security
+#: model:ir.model,name:sales_team_security.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sales_team_security
+#: model:ir.model,website_form_label:sales_team_security.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sales_team_security
+#: model:ir.model.fields,field_description:sales_team_security.field_ir_rule__display_name
+#: model:ir.model.fields,field_description:sales_team_security.field_res_partner__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sales_team_security
+#: model:ir.model.fields,field_description:sales_team_security.field_ir_rule__id
+#: model:ir.model.fields,field_description:sales_team_security.field_res_partner__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sales_team_security
+#: model:ir.model,name:sales_team_security.model_ir_rule
+msgid "Record Rule"
+msgstr "قاعدة السجل"
+
+#. module: sales_team_security
+#: model:ir.model.fields,field_description:sales_team_security.field_res_partner__user_id
+#: model:ir.model.fields,field_description:sales_team_security.field_res_users__user_id
+msgid "Salesperson"
+msgstr "مندوب المبيعات"
+
+#. module: sales_team_security
+#: model:ir.model.fields,help:sales_team_security.field_res_partner__user_id
+#: model:ir.model.fields,help:sales_team_security.field_res_users__user_id
+msgid "The internal user in charge of this contact."
+msgstr "المستخدم الداخلي مسؤول عن هذا العقد."
+
+#. module: sales_team_security
+#: model:res.groups,comment:sales_team_security.group_sale_team_manager
+msgid "The user will have an access to the documents of the sales teams he/she belongs to."
+msgstr "سيكون للمستخدم حق الوصول إلى مستندات فرق المبيعات التي ينتمي إليها."
+
+#. module: sales_team_security
+#: model:res.groups,name:sales_team_security.group_sale_team_manager
+msgid "User: Team Documents Only"
+msgstr "المستخدم: مستندات الفريق فقط"

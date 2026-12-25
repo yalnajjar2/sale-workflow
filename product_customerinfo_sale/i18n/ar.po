@@ -1,0 +1,43 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: product_customerinfo_sale
+#: model:ir.model.fields,field_description:product_customerinfo_sale.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: product_customerinfo_sale
+#: model:ir.model.fields,field_description:product_customerinfo_sale.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: product_customerinfo_sale
+#: model:ir.actions.act_window,name:product_customerinfo_sale.action_open_product_customerinfo
+#: model:ir.ui.menu,name:product_customerinfo_sale.menu_product_customerinfo
+msgid "Prices for customers"
+msgstr "الأسعار للعملاء"
+
+#. module: product_customerinfo_sale
+#: model:ir.model.fields,field_description:product_customerinfo_sale.field_sale_order_line__product_customer_code
+msgid "Product Customer Code"
+msgstr "رمز المنتج لدى العميل"
+
+#. module: product_customerinfo_sale
+#: model:ir.model,name:product_customerinfo_sale.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"

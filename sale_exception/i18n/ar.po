@@ -1,53 +1,35 @@
-# Translation of Odoo Server.
-# This file contains the translation of the following modules:
-# * sale_exception
-#
-# Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 10.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-05-13 01:19+0000\n"
-"PO-Revision-Date: 2018-06-29 05:00+0000\n"
-"Last-Translator: Osoul <baruni@osoul.ly>\n"
-"Language-Team: Arabic (https://www.transifex.com/oca/teams/23907/ar/)\n"
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 3.0.1\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid ""
-"<strong>There are exceptions blocking the confirmation of this Sale Order:</"
-"strong>"
-msgstr ""
+msgid "<strong>There are exceptions blocking the confirmation of this Sale Order:</strong>"
+msgstr "<strong>هناك استثناءات تمنع تأكيد أمر البيع هذا:</strong>"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid ""
-"<strong>There are exceptions on this line blocking the confirmation of this "
-"quotation:</strong>"
-msgstr ""
-
-#. module: sale_exception
-#: model:exception.rule,description:sale_exception.excep_no_dumping
-msgid "A product is sold cheaper than his cost."
-msgstr ""
+msgid "<strong>There are exceptions on this line blocking the confirmation of this quotation:</strong>"
+msgstr "<strong>هناك استثناءات على هذا السطر تمنع تأكيد عرض السعر هذا:</strong>"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_exception_rule__model
 msgid "Apply on"
-msgstr ""
-
-#. module: sale_exception
-#: model:exception.rule,description:sale_exception.excep_no_sol
-msgid "At least one order line should be present in the sale"
-msgstr ""
+msgstr "يُطبق على"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sales_order_filter
@@ -63,29 +45,27 @@ msgstr "عالقة كمسودّة بسبب وجود خلل مبيعات"
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sale_exception_confirm
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid ""
-"Click here to be able to confirm this Sale Orders regardless of the "
-"exceptions."
-msgstr ""
+msgid "Click here to be able to confirm this Sale Orders regardless of the exceptions."
+msgstr "انقر هنا لتتمكن من تأكيد أوامر البيع هذه بغض النظر عن الاستثناءات."
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_res_company
 msgid "Companies"
-msgstr ""
+msgstr "الشركات"
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_res_config_settings
 msgid "Config Settings"
-msgstr ""
+msgstr "تهيئة الإعدادات"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sale_exception_confirm
 msgid "Confirm"
-msgstr ""
+msgstr "تأكيد"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__create_uid
@@ -100,23 +80,25 @@ msgstr "أنشئ في"
 #. module: sale_exception
 #: model:exception.rule,name:sale_exception.exception_partner_sale_warning
 msgid "Customer sale warning"
-msgstr ""
+msgstr "تحذير بيع العميل"
 
 #. module: sale_exception
+#: model:ir.model.fields,field_description:sale_exception.field_exception_rule__display_name
+#: model:ir.model.fields,field_description:sale_exception.field_res_company__display_name
+#: model:ir.model.fields,field_description:sale_exception.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__display_name
+#: model:ir.model.fields,field_description:sale_exception.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_exception.field_sale_order_line__display_name
 msgid "Display Name"
 msgstr "اسم العرض"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.res_config_settings_view_form_sale_exception
-msgid ""
-"Display popup at confirm or simply rely on the red alert already visible on "
-"top of the order."
-msgstr ""
+msgid "Display popup at confirm or simply rely on the red alert already visible on top of the order."
+msgstr "عرض نافذة منبثقة عند التأكيد أو الاعتماد ببساطة على التنبيه الأحمر الظاهر بالفعل أعلى الطلب."
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_exception_rule
-#, fuzzy
 msgid "Exception Rule"
 msgstr "قوانين خلل المبيعات"
 
@@ -130,16 +112,20 @@ msgstr "خلل المبيعات"
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order__exceptions_summary
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order_line__exceptions_summary
 msgid "Exceptions Summary"
-msgstr ""
+msgstr "ملخص الاستثناءات"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__exception_ids
-#, fuzzy
 msgid "Exceptions to resolve"
 msgstr "قوانين خلل المبيعات"
 
 #. module: sale_exception
+#: model:ir.model.fields,field_description:sale_exception.field_exception_rule__id
+#: model:ir.model.fields,field_description:sale_exception.field_res_company__id
+#: model:ir.model.fields,field_description:sale_exception.field_res_config_settings__id
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__id
+#: model:ir.model.fields,field_description:sale_exception.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_exception.field_sale_order_line__id
 msgid "ID"
 msgstr "المعرف"
 
@@ -148,14 +134,13 @@ msgstr "المعرف"
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order__ignore_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order_line__ignore_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-#, fuzzy
 msgid "Ignore Exceptions"
 msgstr "خلل المبيعات"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order_line__is_exception_danger
 msgid "Is Exception Danger"
-msgstr ""
+msgstr "هل الاستثناء خطير"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__write_uid
@@ -170,28 +155,13 @@ msgstr "آخر تحديث في"
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order__main_exception_id
 msgid "Main Exception"
-msgstr ""
+msgstr "الاستثناء الرئيسي"
 
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.excep_no_zip
 #: model:exception.rule,name:sale_exception.excep_no_zip
 msgid "No ZIP code on destination"
 msgstr "لا يوجد رمز ZIP في عنوان التوصيل"
-
-#. module: sale_exception
-#: model:exception.rule,name:sale_exception.excep_no_dumping
-msgid "No dumping"
-msgstr ""
-
-#. module: sale_exception
-#: model:exception.rule,name:sale_exception.excep_no_free
-msgid "No free order"
-msgstr ""
-
-#. module: sale_exception
-#: model:exception.rule,name:sale_exception.excep_no_sol
-msgid "No order lines"
-msgstr ""
 
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.excep_no_stock
@@ -202,7 +172,7 @@ msgstr "لا يوجد كمية متوقّعة كافية"
 #. module: sale_exception
 #: model:exception.rule,name:sale_exception.exception_product_sale_warning
 msgid "Product warning"
-msgstr ""
+msgstr "تحذير المنتج"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__related_model_id
@@ -213,7 +183,7 @@ msgstr "أمر مبيعات"
 #: model:ir.model.fields,field_description:sale_exception.field_res_company__sale_exception_show_popup
 #: model:ir.model.fields,field_description:sale_exception.field_res_config_settings__sale_exception_show_popup
 msgid "Sale Exception Popup"
-msgstr ""
+msgstr "نافذة استثناء المبيعات المنبثقة"
 
 #. module: sale_exception
 #: model:ir.actions.act_window,name:sale_exception.action_sale_test_tree
@@ -224,33 +194,32 @@ msgstr "قوانين خلل المبيعات"
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_sale_exception_confirm
 msgid "Sale exception confirm wizard"
-msgstr ""
+msgstr "معالج تأكيد استثناء المبيعات"
 
 #. module: sale_exception
 #: model:ir.model.fields.selection,name:sale_exception.selection__exception_rule__model__sale_order
 msgid "Sale order"
-msgstr ""
+msgstr "أمر البيع"
 
 #. module: sale_exception
 #: model:ir.model.fields.selection,name:sale_exception.selection__exception_rule__model__sale_order_line
 msgid "Sale order line"
-msgstr ""
+msgstr "سطر أمر البيع"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_exception_rule__sale_ids
-#, fuzzy
 msgid "Sales"
 msgstr "أمر مبيعات"
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_sale_order
 msgid "Sales Order"
-msgstr ""
+msgstr "أمر البيع"
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_sale_order_line
 msgid "Sales Order Line"
-msgstr ""
+msgstr "بند أمر المبيعات"
 
 #. module: sale_exception
 #: model:ir.actions.server,name:sale_exception.ir_cron_test_orders_ir_actions_server
@@ -260,17 +229,9 @@ msgstr "تجربة الأوامر المسودّة"
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.exception_partner_sale_warning
 msgid "The customer has a sale warning in his form"
-msgstr ""
+msgstr "لدى العميل تحذير بيع في نموذجه"
 
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.exception_product_sale_warning
 msgid "The product has a warning in his form"
-msgstr ""
-
-#. module: sale_exception
-#: model:exception.rule,description:sale_exception.excep_no_free
-msgid "The total can't be 0"
-msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "آخر تعديل في"
+msgstr "لدى المنتج تحذير في نموذجه"

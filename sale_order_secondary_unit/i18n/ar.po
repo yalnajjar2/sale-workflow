@@ -1,0 +1,127 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_unit_price
+msgid "2nd unit price"
+msgstr "سعر الوحدة الثانية"
+
+#. module: sale_order_secondary_unit
+#: model_terms:ir.ui.view,arch_db:sale_order_secondary_unit.report_saleorder_document
+msgid "<span>Second. Qty</span>"
+msgstr "<span>الكمية الثانوية</span>"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_product__sale_secondary_uom_id
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_template__sale_secondary_uom_id
+msgid "Default secondary unit for sales"
+msgstr "الوحدة الثانوية الافتراضية للمبيعات"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_product__display_name
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_template__display_name
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_product__id
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_product_template__id
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,help:sale_order_secondary_unit.field_product_product__sale_secondary_uom_id
+#: model:ir.model.fields,help:sale_order_secondary_unit.field_product_template__sale_secondary_uom_id
+msgid "In order to set a value, please first add at least one record in 'Secondary Unit of Measure'"
+msgstr "لتعيين قيمة، يرجى أولاً إضافة سجل واحد على الأقل في 'وحدة القياس الثانوية'"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model,name:sale_order_secondary_unit.model_product_template
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_order_secondary_unit
+#: model_terms:ir.ui.view,arch_db:sale_order_secondary_unit.product_secondary_unit_view_search
+msgid "Product Template"
+msgstr "قالب المنتج"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model,name:sale_order_secondary_unit.model_product_product
+#: model_terms:ir.ui.view,arch_db:sale_order_secondary_unit.product_secondary_unit_view_search
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: sale_order_secondary_unit
+#. odoo-python
+#: code:addons/sale_order_secondary_unit/models/product_template.py:0
+msgid ""
+"Product variants have distinct sale secondary uom:\n"
+"%(secondary_uom)s\n"
+"All variants will be written with new secondary uom"
+msgstr ""
+"لدى متغيرات المنتج وحدة قياس ثانوية مختلفة للبيع:\n"
+"%(secondary_uom)s\n"
+"ستُكتب جميع المتغيرات بوحدة القياس الثانوية الجديدة"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__product_uom_qty
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model,name:sale_order_secondary_unit.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_id
+msgid "Second unit"
+msgstr "الوحدة الثانية"
+
+#. module: sale_order_secondary_unit
+#: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_qty
+msgid "Secondary Qty"
+msgstr "الكمية الثانوية"
+
+#. module: sale_order_secondary_unit
+#: model_terms:ir.ui.view,arch_db:sale_order_secondary_unit.view_order_form
+msgid "Secondary Qty:"
+msgstr "الكمية الثانوية:"
+
+#. module: sale_order_secondary_unit
+#: model:ir.actions.act_window,name:sale_order_secondary_unit.product_secondary_unit_action
+msgid "Secondary Unit"
+msgstr "الوحدة الثانوية"
+
+#. module: sale_order_secondary_unit
+#: model:ir.ui.menu,name:sale_order_secondary_unit.product_secondary_unit_menu
+msgid "Secondary Units of Measure"
+msgstr "وحدات القياس الثانوية"
+
+#. module: sale_order_secondary_unit
+#: model_terms:ir.ui.view,arch_db:sale_order_secondary_unit.product_secondary_unit_view_search
+msgid "UoM"
+msgstr "وحدة القياس"
+
+#. module: sale_order_secondary_unit
+#. odoo-python
+#: code:addons/sale_order_secondary_unit/models/product_template.py:0
+msgid "Warning"
+msgstr "تحذير"

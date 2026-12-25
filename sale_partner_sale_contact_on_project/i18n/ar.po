@@ -1,0 +1,67 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model,name:sale_partner_sale_contact_on_project.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model.fields,help:sale_partner_sale_contact_on_project.field_project_project__sale_contact_partner_id
+msgid "Contact person for this record. Only child contacts of the partner can be selected."
+msgstr "الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model,website_form_label:sale_partner_sale_contact_on_project.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_project_project__display_name
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_project_project__id
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model,name:sale_partner_sale_contact_on_project.model_project_project
+msgid "Project"
+msgstr "المشروع"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_project_project__sale_contact_partner_id
+msgid "Sale Contact"
+msgstr "جهة اتصال البيع"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_partner__sale_contact_project_ids
+#: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_users__sale_contact_project_ids
+msgid "Sale Contact Project"
+msgstr "جهة اتصال البيع للمشروع"
+
+#. module: sale_partner_sale_contact_on_project
+#: model:ir.model,name:sale_partner_sale_contact_on_project.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"

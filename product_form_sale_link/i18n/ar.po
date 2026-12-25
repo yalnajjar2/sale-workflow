@@ -1,0 +1,67 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: product_form_sale_link
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_product__display_name
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_template__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: product_form_sale_link
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_product__id
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_template__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: product_form_sale_link
+#: model:ir.model,name:product_form_sale_link.model_product_template
+msgid "Product"
+msgstr "المنتج"
+
+#. module: product_form_sale_link
+#: model:ir.model,name:product_form_sale_link.model_product_product
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: product_form_sale_link
+#: model_terms:ir.ui.view,arch_db:product_form_sale_link.view_sales_order_line_filter
+msgid "Quotations"
+msgstr "عروض الأسعار"
+
+#. module: product_form_sale_link
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_product__sale_lines_count
+#: model:ir.model.fields,field_description:product_form_sale_link.field_product_template__sale_lines_count
+msgid "Sale Lines Count"
+msgstr "عدد بنود البيع"
+
+#. module: product_form_sale_link
+#: model:ir.actions.act_window,name:product_form_sale_link.action_product_product_sale_list
+#: model:ir.actions.act_window,name:product_form_sale_link.action_product_template_sale_list
+msgid "Sale Order Lines"
+msgstr "بنود أمر البيع"
+
+#. module: product_form_sale_link
+#: model_terms:ir.ui.view,arch_db:product_form_sale_link.product_product_form_view
+#: model_terms:ir.ui.view,arch_db:product_form_sale_link.product_template_form_view
+msgid "Sales"
+msgstr "أمر مبيعات"
+
+#. module: product_form_sale_link
+#: model_terms:ir.ui.view,arch_db:product_form_sale_link.view_sales_order_line_filter
+msgid "Sales Orders"
+msgstr "أوامر البيع"

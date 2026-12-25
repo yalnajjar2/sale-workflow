@@ -1,0 +1,112 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_validity_auto_cancel
+#: model_terms:ir.ui.view,arch_db:sale_validity_auto_cancel.res_config_settings_view_form
+msgid "<span> days</span>"
+msgstr "<span> أيام</span>"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_sale_order__auto_cancel_expired_so
+msgid "Auto Cancel"
+msgstr "الإلغاء التلقائي"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_partner__auto_cancel_expired_so
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_users__auto_cancel_expired_so
+msgid "Auto Cancel Expired SaleOrder"
+msgstr "الإلغاء التلقائي لأوامر البيع منتهية الصلاحية"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_company__sale_validity_auto_cancel_days
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_config_settings__sale_validity_auto_cancel_days
+msgid "Auto-cancel expired quotations after (days)"
+msgstr "إلغاء عروض الأسعار منتهية الصلاحية تلقائياً بعد (أيام)"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.actions.server,name:sale_validity_auto_cancel.cron_sale_validity_auto_cancel_ir_actions_server
+msgid "Cancel Expired Quotations"
+msgstr "إلغاء عروض الأسعار منتهية الصلاحية"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model,name:sale_validity_auto_cancel.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model,name:sale_validity_auto_cancel.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model,name:sale_validity_auto_cancel.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model,website_form_label:sale_validity_auto_cancel.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_company__display_name
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_company__id
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_validity_auto_cancel.field_sale_order__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,help:sale_validity_auto_cancel.field_res_partner__auto_cancel_expired_so
+#: model:ir.model.fields,help:sale_validity_auto_cancel.field_res_users__auto_cancel_expired_so
+#: model:ir.model.fields,help:sale_validity_auto_cancel.field_sale_order__auto_cancel_expired_so
+msgid ""
+"If unchecked, you will be able to restrict \n"
+"this contact's expired SO from being auto-canceled."
+msgstr ""
+"إذا لم يتم تحديده، ستتمكن من منع \n"
+"إلغاء أوامر البيع منتهية الصلاحية لجهة الاتصال هذه تلقائياً."
+
+#. module: sale_validity_auto_cancel
+#: model_terms:ir.ui.view,arch_db:sale_validity_auto_cancel.res_config_settings_view_form
+msgid "Quotations will be automatically cancelled after the expiration date plus the number of days specified."
+msgstr "ستُلغى عروض الأسعار تلقائياً بعد تاريخ انتهاء الصلاحية مضافاً إليه عدد الأيام المحدد."
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.fields,help:sale_validity_auto_cancel.field_res_company__sale_validity_auto_cancel_days
+#: model:ir.model.fields,help:sale_validity_auto_cancel.field_res_config_settings__sale_validity_auto_cancel_days
+msgid "Quotations will be cancelled after the specified number of days since the expiration date."
+msgstr "ستُلغى عروض الأسعار بعد عدد الأيام المحدد منذ تاريخ انتهاء الصلاحية."
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model,name:sale_validity_auto_cancel.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_validity_auto_cancel
+#: model:ir.model.constraint,message:sale_validity_auto_cancel.constraint_res_company_check_sale_validity_auto_cancel_days_positive
+msgid "The value of the field 'Auto-cancel expired quotations after' must be positive or 0."
+msgstr "يجب أن تكون قيمة الحقل 'إلغاء عروض الأسعار منتهية الصلاحية تلقائياً بعد' موجبة أو 0."

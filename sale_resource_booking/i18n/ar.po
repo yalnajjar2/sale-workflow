@@ -1,0 +1,245 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.view_order_form
+msgid "(Re)sync resource bookings. The sync will be done automatically when confirming the quotation, but you can do it beforehand if needed with this button. It will create missing resource bookings in pending state, or cancel the spare ones."
+msgstr "(إعادة) مزامنة حجوزات الموارد. ستتم المزامنة تلقائياً عند تأكيد عرض السعر، لكن يمكنك القيام بها مسبقاً عند الحاجة باستخدام هذا الزر. ستُنشأ حجوزات الموارد المفقودة في حالة معلّقة، أو تُلغى الحجوزات الزائدة."
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_product__resource_booking_type_id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_template__resource_booking_type_id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__type_id
+msgid "Booking type"
+msgstr "نوع الحجز"
+
+#. module: sale_resource_booking
+#. odoo-python
+#: code:addons/sale_resource_booking/models/sale_order.py:0
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__resource_booking_ids
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.view_order_form
+msgid "Bookings"
+msgstr "الحجوزات"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_sale_view_form
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.sale_order_booking_confirm_view_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_sale_order_booking_confirm
+msgid "Confirmation dialog to autofill resource bookings"
+msgstr "مربع حوار التأكيد لملء حجوزات الموارد تلقائياً"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__create_uid
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__create_date
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__partner_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_template__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_type__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__display_name
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.sale_order_booking_confirm_view_form
+msgid "Enqueue invitation emails"
+msgstr "إدراج رسائل الدعوة في قائمة الانتظار"
+
+#. module: sale_resource_booking
+#: model:ir.actions.act_window,name:sale_resource_booking.sale_order_booking_confirm_action
+msgid "Fill booking values"
+msgstr "ملء قيم الحجز"
+
+#. module: sale_resource_booking
+#: model:ir.actions.act_window,name:sale_resource_booking.resource_booking_sale_action
+msgid "Generate Quotation"
+msgstr "إنشاء عرض سعر"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_sale_view_form
+msgid "Generate quotation"
+msgstr "إنشاء عرض سعر"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_type_form
+msgid "Generate quotation."
+msgstr "إنشاء عرض سعر."
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_template__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_type__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,help:sale_resource_booking.field_product_product__resource_booking_type_id
+#: model:ir.model.fields,help:sale_resource_booking.field_product_template__resource_booking_type_id
+msgid "If set, one pending booking will be generated when sold."
+msgstr "إذا تم تعيينه، سيُنشأ حجز واحد معلّق عند البيع."
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,help:sale_resource_booking.field_product_product__resource_booking_type_combination_rel_id
+#: model:ir.model.fields,help:sale_resource_booking.field_product_template__resource_booking_type_combination_rel_id
+msgid "If set, the booking will be created with this resource combination. Otherwise, the combination will be assigned automatically later, when the requester schedules the booking."
+msgstr "إذا تم تعيينه، سيُنشأ الحجز بهذه المجموعة من الموارد. وإلا، ستُعيَّن المجموعة تلقائياً لاحقاً، عندما يقوم مقدّم الطلب بجدولة الحجز."
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,help:sale_resource_booking.field_resource_booking__sale_order_state
+msgid "If there is a related quotation and it is not confirmed, the booking will not be able to become confirmed."
+msgstr "إذا كان هناك عرض سعر مرتبط ولم يتم تأكيده، فلن يتمكن الحجز من أن يصبح مؤكداً."
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__write_uid
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__write_date
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__order_id
+msgid "Order"
+msgstr "الطلب"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__sale_order_id
+msgid "Order Reference"
+msgstr "مرجع الطلب"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_product_template
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__product_uom_qty
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_type_form
+msgid "Quote"
+msgstr "اقتباس"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order__resource_booking_ids
+msgid "Resource Booking"
+msgstr "حجز الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_resource_booking_type
+msgid "Resource Booking Type"
+msgstr "نوع حجز الموارد"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.product_template_form_view
+msgid "Resource Bookings"
+msgstr "حجوزات الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_line__resource_booking_ids
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.sale_order_booking_confirm_view_form
+msgid "Resource bookings"
+msgstr "حجوزات الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order__resource_booking_count
+msgid "Resource bookings count"
+msgstr "عدد حجوزات الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_product__resource_booking_type_combination_rel_id
+#: model:ir.model.fields,field_description:sale_resource_booking.field_product_template__resource_booking_type_combination_rel_id
+msgid "Resource combination"
+msgstr "مجموعة الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_resource_booking_sale
+msgid "Sale order generator for resource booking types"
+msgstr "مُنشئ أوامر البيع لأنواع حجز الموارد"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__sale_order_line_id
+msgid "Sale order line"
+msgstr "سطر أمر البيع"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__sale_order_state
+msgid "Sale order state"
+msgstr "حالة أمر البيع"
+
+#. module: sale_resource_booking
+#: model:ir.model.fields,help:sale_resource_booking.field_resource_booking__sale_order_id
+msgid "Sale order that origins this booking."
+msgstr "أمر البيع الذي نشأ عنه هذا الحجز."
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_form
+msgid "Sales"
+msgstr "أمر مبيعات"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_resource_booking
+#: model:ir.model,name:sale_resource_booking.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.sale_order_booking_confirm_view_form
+msgid "Save without sending invitations"
+msgstr "الحفظ دون إرسال الدعوات"
+
+#. module: sale_resource_booking
+#: model_terms:ir.ui.view,arch_db:sale_resource_booking.view_order_form
+msgid "Sync bookings"
+msgstr "مزامنة الحجوزات"

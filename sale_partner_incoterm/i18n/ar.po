@@ -1,0 +1,68 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_partner_incoterm
+#: model:ir.model,name:sale_partner_incoterm.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_partner_incoterm
+#: model:ir.model,website_form_label:sale_partner_incoterm.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_address_id
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_address_id
+msgid "Default Sale Incoterm Address"
+msgstr "عنوان الإنكوترم الافتراضي للبيع"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_id
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_id
+#: model_terms:ir.ui.view,arch_db:sale_partner_incoterm.view_partner_property_form
+msgid "Default Sales Incoterm"
+msgstr "إنكوترم البيع الافتراضي"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_sale_order__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,field_description:sale_partner_incoterm.field_sale_order__incoterm_address_id
+msgid "Incoterm Address"
+msgstr "عنوان الإنكوترم"
+
+#. module: sale_partner_incoterm
+#: model:ir.model,name:sale_partner_incoterm.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_partner_incoterm
+#: model:ir.model.fields,help:sale_partner_incoterm.field_res_partner__sale_incoterm_id
+#: model:ir.model.fields,help:sale_partner_incoterm.field_res_users__sale_incoterm_id
+msgid "The default incoterm for new sales orders for this customer."
+msgstr "الإنكوترم الافتراضي لأوامر البيع الجديدة لهذا العميل."

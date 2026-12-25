@@ -1,0 +1,73 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,help:sale_last_price_info.field_sale_order_line__date_order_sale_last_price_info
+msgid ""
+"Creation date of draft/sent orders,\n"
+"Confirmation date of confirmed orders."
+msgstr ""
+"تاريخ إنشاء الأوامر المرسلة/في حالة المسودة، \n"
+"تاريخ تأكيد الأوامر المؤكدة."
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_product_product__display_name
+#: model:ir.model.fields,field_description:sale_last_price_info.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_product_product__id
+#: model:ir.model.fields,field_description:sale_last_price_info.field_sale_order_line__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_product_product__last_customer_id
+msgid "Last Customer"
+msgstr "آخر عميل"
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_product_product__last_sale_date
+msgid "Last Sale Date"
+msgstr "تاريخ آخر عملية بيع"
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_product_product__last_sale_price
+msgid "Last Sale Price"
+msgstr "سعر آخر عملية بيع"
+
+#. module: sale_last_price_info
+#: model:ir.model.fields,field_description:sale_last_price_info.field_sale_order_line__date_order_sale_last_price_info
+msgid "Order date"
+msgstr "تاريخ الطلب"
+
+#. module: sale_last_price_info
+#: model:ir.model,name:sale_last_price_info.model_product_product
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: sale_last_price_info
+#: model_terms:ir.ui.view,arch_db:sale_last_price_info.product_last_sale_info_form_view
+msgid "Sale"
+msgstr "أمر مبيعات"
+
+#. module: sale_last_price_info
+#: model:ir.model,name:sale_last_price_info.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"

@@ -1,0 +1,127 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.sale_order_mass_import_form
+msgid "Add multiple products"
+msgstr "إضافة منتجات متعددة"
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale2
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale2
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__create_uid
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__create_date
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__display_name
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__id
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_product_multi_add
+#: model:ir.actions.act_window,name:sale_product_multi_add.action_import_product_to_sale
+msgid "Import Products"
+msgstr "استيراد المنتجات"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__items
+msgid "Items"
+msgstr "العناصر"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__write_uid
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__write_date
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__products
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale2
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: sale_product_multi_add
+#: model:ir.model,name:sale_product_multi_add.model_sale_import_products
+msgid "Sale Import Products"
+msgstr "استيراد منتجات البيع"
+
+#. module: sale_product_multi_add
+#: model:ir.model,name:sale_product_multi_add.model_sale_import_products_items
+msgid "Sale Import Products Items"
+msgstr "عناصر استيراد منتجات البيع"
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.sale_order_mass_import_form
+msgid "Select Products to Import"
+msgstr "اختر المنتجات المراد استيرادها"
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale
+msgid "Set quantities"
+msgstr "تعيين الكميات "
+
+#. module: sale_product_multi_add
+#: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__wizard_id
+msgid "Wizard"
+msgstr "المعالج"
+
+#. module: sale_product_multi_add
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale
+#: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale2
+msgid "or"
+msgstr "أو"

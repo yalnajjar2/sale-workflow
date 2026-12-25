@@ -1,0 +1,102 @@
+# Arabic translation of sale-workflow modules.
+# Copyright (C) 2026 Yahya alnajjar <y.alnajjar@outlook.sa>
+# This file is distributed under the same license as the module.
+msgid ""
+msgstr ""
+"Project-Id-Version: sale-workflow 19.0\n"
+"Report-Msgid-Bugs-To: y.alnajjar@outlook.sa\n"
+"POT-Creation-Date: 2026-12-25 03:30+0300\n"
+"PO-Revision-Date: 2026-12-25 03:30+0300\n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+
+#. module: sale_partner_address_restrict
+#: model_terms:ir.ui.view,arch_db:sale_partner_address_restrict.res_config_settings_view_form
+msgid "Address restriction"
+msgstr "تقييد العنوان"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,help:sale_partner_address_restrict.field_res_company__sale_partner_address_restriction
+#: model:ir.model.fields,help:sale_partner_address_restrict.field_res_config_settings__sale_partner_address_restriction
+msgid "Check this box if you want to restrict partner addresses selection in sale orders. They should depends on the Customer filled in."
+msgstr "فعّل هذا الخيار إذا أردت تقييد اختيار عناوين الشركاء في أوامر البيع. يجب أن تعتمد على العميل المُدخل."
+
+#. module: sale_partner_address_restrict
+#: model_terms:ir.ui.view,arch_db:sale_partner_address_restrict.res_config_settings_view_form
+msgid "Check this if you want to restrict the address selection to contacts of same company."
+msgstr "فعّل هذا إذا أردت تقييد اختيار العنوان بجهات اتصال الشركة نفسها."
+
+#. module: sale_partner_address_restrict
+#: model:ir.model,name:sale_partner_address_restrict.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model,name:sale_partner_address_restrict.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model,name:sale_partner_address_restrict.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model,website_form_label:sale_partner_address_restrict.model_res_partner
+msgid "Create a Customer"
+msgstr "Create a Customer"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_company__display_name
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_partner__is_dropship_address
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_users__is_dropship_address
+msgid "Dropship Address"
+msgstr "عنوان إحالة الشحن"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_company__id
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_sale_order__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sale_partner_address_restrict
+#. odoo-python
+#: code:addons/sale_partner_address_restrict/models/sale_order.py:0
+msgid "Invoice and shipping addresses must be child addresses of the selected partner or the selected partner itself."
+msgstr "يجب أن تكون عناوين الفوترة والشحن عناوين فرعية للشريك المحدد أو الشريك المحدد نفسه."
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_sale_order__partner_address_restriction_domain
+msgid "Partner Address Restriction Domain"
+msgstr "نطاق تقييد عنوان الشريك"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_company__sale_partner_address_restriction
+#: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_config_settings__sale_partner_address_restriction
+msgid "Sale Partner Address Restriction"
+msgstr "تقييد عنوان شريك البيع"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model,name:sale_partner_address_restrict.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_partner_address_restrict
+#: model:ir.model.fields,help:sale_partner_address_restrict.field_sale_order__partner_address_restriction_domain
+msgid "This is the computed domain to filter delivery and invoicing addresses."
+msgstr "هذا هو النطاق المحسوب لتصفية عناوين التسليم والفوترة."
