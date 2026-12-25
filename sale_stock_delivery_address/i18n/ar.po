@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_stock_delivery_address
 #: model:ir.model.fields,field_description:sale_stock_delivery_address.field_sale_order_line__dest_address_id
 msgid "Destination Address"
@@ -35,8 +34,12 @@ msgstr "المعرف"
 
 #. module: sale_stock_delivery_address
 #: model:ir.model.fields,help:sale_stock_delivery_address.field_sale_order_line__dest_address_id
-msgid "If set this address will be the delivery address instead of the one specified in the Sales Order header."
-msgstr "إذا تم تعيينه، سيكون هذا العنوان هو عنوان التسليم بدلاً من العنوان المحدد في ترويسة أمر البيع."
+msgid ""
+"If set this address will be the delivery address instead of the one "
+"specified in the Sales Order header."
+msgstr ""
+"إذا تم تعيينه، سيكون هذا العنوان هو عنوان التسليم بدلاً من العنوان المحدد في"
+" ترويسة أمر البيع."
 
 #. module: sale_stock_delivery_address
 #: model:ir.model,name:sale_stock_delivery_address.model_sale_order_line
@@ -47,3 +50,7 @@ msgstr "بند أمر المبيعات"
 #: model:ir.model,name:sale_stock_delivery_address.model_stock_rule
 msgid "Stock Rule"
 msgstr "قاعدة المخزون"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Stock Delivery Address"
+msgstr "عنوان التسليم في بيع المخزون"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
 msgid "<span>To be included: </span>"
@@ -30,7 +29,8 @@ msgstr "قبول"
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_res_config_settings__force_zero_units_included
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Add recomented products in so even if units included is zero."
-msgstr "إضافة المنتجات الموصى بها في أمر البيع حتى لو كانت الوحدات المضمّنة صفراً."
+msgstr ""
+"إضافة المنتجات الموصى بها في أمر البيع حتى لو كانت الوحدات المضمّنة صفراً."
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
@@ -153,13 +153,20 @@ msgstr "المعرف"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
-msgid "If this is selected, it will take care by default on                                 Delivery Address instead of customer on sale orders                                 recommendation"
-msgstr "إذا تم تحديد هذا، فسيأخذ في الاعتبار افتراضياً                                 عنوان التسليم بدلاً من العميل في أوامر البيع                                 التوصية"
+msgid ""
+"If this is selected, it will take care by default on"
+"                                 Delivery Address instead of customer on "
+"sale orders                                 recommendation"
+msgstr ""
+"إذا تم تحديد هذا، فسيأخذ في الاعتبار افتراضياً"
+"                                 عنوان التسليم بدلاً من العميل في أوامر "
+"البيع                                 التوصية"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_sale_order_recommendation_line__pricelist_id
 msgid "If you change the pricelist, only newly added lines will be affected."
-msgstr "إذا قمت بتغيير قائمة الأسعار، وحدها البنود المضافة حديثاً سوف تتأثر بذلك."
+msgstr ""
+"إذا قمت بتغيير قائمة الأسعار، وحدها البنود المضافة حديثاً سوف تتأثر بذلك."
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__image_128
@@ -327,7 +334,8 @@ msgstr "توصيات أمر البيع"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
-msgid "Select the origin for display product price in sale orders recommendation"
+msgid ""
+"Select the origin for display product price in sale orders recommendation"
 msgstr "اختر الأصل لعرض سعر المنتج في توصيات أوامر البيع"
 
 #. module: sale_order_product_recommendation
@@ -386,3 +394,11 @@ msgstr "ستفقد أي تغييرات أجريتها. هل أنت متأكد؟"
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
 msgid "times -"
 msgstr "مرات -"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Product Recommendation"
+msgstr "التوصية بمنتجات أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Recommend products to sell to customer based on history"
+msgstr "التوصية بمنتجات لبيعها للعميل استناداً إلى السجل"

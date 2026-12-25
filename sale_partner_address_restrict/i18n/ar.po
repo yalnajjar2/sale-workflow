@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_address_restrict
 #: model_terms:ir.ui.view,arch_db:sale_partner_address_restrict.res_config_settings_view_form
 msgid "Address restriction"
@@ -24,12 +23,18 @@ msgstr "تقييد العنوان"
 #. module: sale_partner_address_restrict
 #: model:ir.model.fields,help:sale_partner_address_restrict.field_res_company__sale_partner_address_restriction
 #: model:ir.model.fields,help:sale_partner_address_restrict.field_res_config_settings__sale_partner_address_restriction
-msgid "Check this box if you want to restrict partner addresses selection in sale orders. They should depends on the Customer filled in."
-msgstr "فعّل هذا الخيار إذا أردت تقييد اختيار عناوين الشركاء في أوامر البيع. يجب أن تعتمد على العميل المُدخل."
+msgid ""
+"Check this box if you want to restrict partner addresses selection in sale "
+"orders. They should depends on the Customer filled in."
+msgstr ""
+"فعّل هذا الخيار إذا أردت تقييد اختيار عناوين الشركاء في أوامر البيع. يجب أن "
+"تعتمد على العميل المُدخل."
 
 #. module: sale_partner_address_restrict
 #: model_terms:ir.ui.view,arch_db:sale_partner_address_restrict.res_config_settings_view_form
-msgid "Check this if you want to restrict the address selection to contacts of same company."
+msgid ""
+"Check this if you want to restrict the address selection to contacts of same"
+" company."
 msgstr "فعّل هذا إذا أردت تقييد اختيار العنوان بجهات اتصال الشركة نفسها."
 
 #. module: sale_partner_address_restrict
@@ -77,8 +82,12 @@ msgstr "المعرف"
 #. module: sale_partner_address_restrict
 #. odoo-python
 #: code:addons/sale_partner_address_restrict/models/sale_order.py:0
-msgid "Invoice and shipping addresses must be child addresses of the selected partner or the selected partner itself."
-msgstr "يجب أن تكون عناوين الفوترة والشحن عناوين فرعية للشريك المحدد أو الشريك المحدد نفسه."
+msgid ""
+"Invoice and shipping addresses must be child addresses of the selected "
+"partner or the selected partner itself."
+msgstr ""
+"يجب أن تكون عناوين الفوترة والشحن عناوين فرعية للشريك المحدد أو الشريك "
+"المحدد نفسه."
 
 #. module: sale_partner_address_restrict
 #: model:ir.model.fields,field_description:sale_partner_address_restrict.field_sale_order__partner_address_restriction_domain
@@ -98,5 +107,16 @@ msgstr "أمر البيع"
 
 #. module: sale_partner_address_restrict
 #: model:ir.model.fields,help:sale_partner_address_restrict.field_sale_order__partner_address_restriction_domain
-msgid "This is the computed domain to filter delivery and invoicing addresses."
+msgid ""
+"This is the computed domain to filter delivery and invoicing addresses."
 msgstr "هذا هو النطاق المحسوب لتصفية عناوين التسليم والفوترة."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Address Restrict"
+msgstr "تقييد عناوين الشريك في البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Restrict addresses domain in the sales order form taking into account the "
+"partner selected"
+msgstr "تقييد نطاق العناوين في نموذج أمر البيع مع مراعاة الشريك المحدد"

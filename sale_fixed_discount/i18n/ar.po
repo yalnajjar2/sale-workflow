@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_fixed_discount
 #: model_terms:ir.ui.view,arch_db:sale_fixed_discount.report_saleorder_document
 msgid "<span class=\"text-nowrap\"> %)</span>"
@@ -64,5 +63,17 @@ msgstr "بند أمر المبيعات"
 #. module: sale_fixed_discount
 #. odoo-python
 #: code:addons/sale_fixed_discount/models/sale_order_line.py:0
-msgid "The fixed discount %(fixed)s does not match the calculateddiscount %(discount)s %%.Please correct one of the discounts."
-msgstr "الخصم الثابت %(fixed)s لا يطابق الخصم المحسوب %(discount)s %%.يرجى تصحيح أحد الخصمين."
+msgid ""
+"The fixed discount %(fixed)s does not match the calculateddiscount "
+"%(discount)s %%.Please correct one of the discounts."
+msgstr ""
+"الخصم الثابت %(fixed)s لا يطابق الخصم المحسوب %(discount)s %%.يرجى تصحيح أحد"
+" الخصمين."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Fixed Discount"
+msgstr "الخصم الثابت للبيع"
+
+#: model:ir.module.module,summary:0
+msgid "Allows to apply fixed amount discounts in sales orders."
+msgstr "يسمح بتطبيق خصومات بمبلغ ثابت في أوامر البيع."

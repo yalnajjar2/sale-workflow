@@ -15,12 +15,18 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_invoice_to_partner
 #: model:ir.model.fields,help:sale_invoice_to_partner.field_res_partner__invoice_to_partner_id
 #: model:ir.model.fields,help:sale_invoice_to_partner.field_res_users__invoice_to_partner_id
-msgid "Another customer that is in charge of receiving and paying the invoices of this partner. When set, sales orders for this partner use this partner as the invoice address, so the due amounts are owed by it instead of by this partner."
-msgstr "عميل آخر مسؤول عن استلام فواتير هذا الشريك ودفعها. عند تعيينه، تستخدم أوامر بيع هذا الشريك هذا الشريك كعنوان للفوترة، فتكون المبالغ المستحقة عليه بدلاً من هذا الشريك."
+msgid ""
+"Another customer that is in charge of receiving and paying the invoices of "
+"this partner. When set, sales orders for this partner use this partner as "
+"the invoice address, so the due amounts are owed by it instead of by this "
+"partner."
+msgstr ""
+"عميل آخر مسؤول عن استلام فواتير هذا الشريك ودفعها. عند تعيينه، تستخدم أوامر "
+"بيع هذا الشريك هذا الشريك كعنوان للفوترة، فتكون المبالغ المستحقة عليه بدلاً "
+"من هذا الشريك."
 
 #. module: sale_invoice_to_partner
 #: model:ir.model,name:sale_invoice_to_partner.model_res_partner
@@ -54,3 +60,15 @@ msgstr "الفوترة إلى"
 #: model:ir.model,name:sale_invoice_to_partner.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Invoice To Partner"
+msgstr "فاتورة البيع إلى شريك"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Set on a customer a separate partner in charge of receiving and paying its "
+"invoices, used as the invoice address on sales orders."
+msgstr ""
+"تعيين شريك منفصل للعميل مسؤول عن استلام فواتيره ودفعها، يُستخدم عنواناً "
+"للفاتورة في أوامر البيع."

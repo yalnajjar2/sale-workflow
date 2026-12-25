@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_line_name_option
 #: model:ir.model,name:sale_line_name_option.model_res_company
 msgid "Companies"
@@ -67,3 +66,11 @@ msgstr "متغير المنتج"
 #: model:ir.model,name:sale_line_name_option.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Line Name Option"
+msgstr "خيار اسم سطر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Display product description without reference code on sale order lines"
+msgstr "عرض وصف المنتج بدون الرمز المرجعي في سطور أمر البيع"

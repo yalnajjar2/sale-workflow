@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_price_recalculation
 #: model_terms:ir.ui.view,arch_db:sale_order_price_recalculation.view_order_form
 msgid "Apply the current pricelist"
@@ -50,3 +49,11 @@ msgstr "إعادة تعيين الأوصاف"
 #: model:ir.model,name:sale_order_price_recalculation.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Price recalculation in sales orders"
+msgstr "إعادة حساب الأسعار في أوامر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Recalculate prices / Reset descriptions on sale order lines"
+msgstr "إعادة حساب الأسعار / إعادة تعيين الأوصاف في سطور أمر البيع"

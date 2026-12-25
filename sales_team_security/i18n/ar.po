@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sales_team_security
 #: model:ir.model,name:sales_team_security.model_res_partner
 msgid "Contact"
@@ -57,10 +56,20 @@ msgstr "المستخدم الداخلي مسؤول عن هذا العقد."
 
 #. module: sales_team_security
 #: model:res.groups,comment:sales_team_security.group_sale_team_manager
-msgid "The user will have an access to the documents of the sales teams he/she belongs to."
+msgid ""
+"The user will have an access to the documents of the sales teams he/she "
+"belongs to."
 msgstr "سيكون للمستخدم حق الوصول إلى مستندات فرق المبيعات التي ينتمي إليها."
 
 #. module: sales_team_security
 #: model:res.groups,name:sales_team_security.group_sale_team_manager
 msgid "User: Team Documents Only"
 msgstr "المستخدم: مستندات الفريق فقط"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sales documents permissions by channels (teams)"
+msgstr "أذونات مستندات المبيعات حسب القنوات (الفرق)"
+
+#: model:ir.module.module,summary:0
+msgid "New group for seeing only sales channel's documents"
+msgstr "مجموعة جديدة لرؤية مستندات قناة البيع فقط"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_force_invoiced
 #: model:ir.model.fields,field_description:sale_force_invoiced.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_force_invoiced.field_sale_order_line__display_name
@@ -50,5 +49,18 @@ msgstr "بند أمر المبيعات"
 
 #. module: sale_force_invoiced
 #: model:ir.model.fields,help:sale_force_invoiced.field_sale_order__force_invoiced
-msgid "When you set this field, the sales order will be considered as fully invoiced, even when there may be ordered or delivered quantities pending to invoice."
-msgstr "عند تعيين هذا الحقل، سيُعتبر أمر البيع مفوتراً بالكامل، حتى عندما تكون هناك كميات مطلوبة أو مسلّمة بانتظار الفوترة."
+msgid ""
+"When you set this field, the sales order will be considered as fully "
+"invoiced, even when there may be ordered or delivered quantities pending to "
+"invoice."
+msgstr ""
+"عند تعيين هذا الحقل، سيُعتبر أمر البيع مفوتراً بالكامل، حتى عندما تكون هناك "
+"كميات مطلوبة أو مسلّمة بانتظار الفوترة."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Force Invoiced"
+msgstr "فرض حالة فوترة البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Allows to force the invoice status of the sales order to Invoiced"
+msgstr "يسمح بفرض حالة فوترة أمر البيع إلى «تمت الفوترة»"

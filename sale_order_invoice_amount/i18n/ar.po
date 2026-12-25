@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_invoice_amount
 #. odoo-javascript
 #: code:addons/sale_order_invoice_amount/static/src/xml/tax_totals.xml:0
@@ -54,3 +53,11 @@ msgstr "المبلغ المفوتر"
 #: model:ir.model,name:sale_order_invoice_amount.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Invoice Amount"
+msgstr "مبلغ فاتورة أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Display the invoiced and uninvoiced total in the sale order"
+msgstr "عرض الإجمالي المفوتر وغير المفوتر في أمر البيع"

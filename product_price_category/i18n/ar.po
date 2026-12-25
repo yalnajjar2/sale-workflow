@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_pricelist_item__applied_on
 msgid "Apply On"
@@ -110,5 +109,16 @@ msgstr "فئة سعر المنتج"
 
 #. module: product_price_category
 #: model:ir.model.fields,help:product_price_category.field_product_pricelist_item__price_category_id
-msgid "Specify a product price category if this rule only applies to one price category. Keep empty otherwise."
-msgstr "حدّد فئة سعر للمنتج إذا كانت هذه القاعدة تنطبق على فئة سعر واحدة فقط. اتركه فارغاً بخلاف ذلك."
+msgid ""
+"Specify a product price category if this rule only applies to one price "
+"category. Keep empty otherwise."
+msgstr ""
+"حدّد فئة سعر للمنتج إذا كانت هذه القاعدة تنطبق على فئة سعر واحدة فقط. اتركه "
+"فارغاً بخلاف ذلك."
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Add Price Category field on product and allow to apply a pricelist on this "
+"field."
+msgstr ""
+"إضافة حقل فئة السعر إلى المنتج والسماح بتطبيق قائمة أسعار على هذا الحقل."

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_order__all_qty_delivered
 msgid "All quantities delivered"
@@ -42,8 +41,12 @@ msgstr "معلومات الأتمتة"
 
 #. module: sale_automatic_workflow
 #: model:sale.workflow.process,warning:sale_automatic_workflow.automatic_validation
-msgid "Be careful, if you save the order with this setting, it could be auto-confirmed, even if you are editing it."
-msgstr "انتبه، إذا حفظت الطلب بهذا الإعداد، فقد يتم تأكيده تلقائياً، حتى أثناء تحريرك له."
+msgid ""
+"Be careful, if you save the order with this setting, it could be auto-"
+"confirmed, even if you are editing it."
+msgstr ""
+"انتبه، إذا حفظت الطلب بهذا الإعداد، فقد يتم تأكيده تلقائياً، حتى أثناء "
+"تحريرك له."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__create_invoice
@@ -100,13 +103,18 @@ msgstr "المعرف"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__warning
-msgid "If set, displays the message when an userselects the process on a sale order"
+msgid ""
+"If set, displays the message when an userselects the process on a sale order"
 msgstr "إذا تم تعيينه، تُعرض الرسالة عندما يختار المستخدم العملية على أمر بيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__invoice_service_delivery
-msgid "If this box is checked, when the first invoice is created The service sale order lines will be included and will be marked as delivered"
-msgstr "إذا تم تحديد هذا المربع، فعند إنشاء الفاتورة الأولى ستُدرج بنود أمر بيع الخدمات وستُعلَّم على أنها مُسلَّمة"
+msgid ""
+"If this box is checked, when the first invoice is created The service sale "
+"order lines will be included and will be marked as delivered"
+msgstr ""
+"إذا تم تحديد هذا المربع، فعند إنشاء الفاتورة الأولى ستُدرج بنود أمر بيع "
+"الخدمات وستُعلَّم على أنها مُسلَّمة"
 
 #. module: sale_automatic_workflow
 #: model_terms:ir.ui.view,arch_db:sale_automatic_workflow.sale_workflow_process_view_form
@@ -209,8 +217,11 @@ msgstr "فريق المبيعات"
 
 #. module: sale_automatic_workflow
 #: model:ir.model,name:sale_automatic_workflow.model_automatic_workflow_job
-msgid "Scheduler that will play automatically the validation of invoices, pickings..."
-msgstr "المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+msgid ""
+"Scheduler that will play automatically the validation of invoices, "
+"pickings..."
+msgstr ""
+"المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__send_order_confirmation_mail
@@ -259,8 +270,12 @@ msgstr "رسالة تحذير"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__send_order_confirmation_mail
-msgid "When checked, after order confirmation, a confirmation email will be sent (if not already sent)."
-msgstr "عند التحديد، بعد تأكيد الطلب، سيُرسل بريد إلكتروني للتأكيد (إن لم يكن قد أُرسل بالفعل)."
+msgid ""
+"When checked, after order confirmation, a confirmation email will be sent "
+"(if not already sent)."
+msgstr ""
+"عند التحديد، بعد تأكيد الطلب، سيُرسل بريد إلكتروني للتأكيد (إن لم يكن قد "
+"أُرسل بالفعل)."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__invoice_date_is_order_date
@@ -277,3 +292,7 @@ msgstr "خيارات سير العمل"
 #: code:addons/sale_automatic_workflow/models/sale_order.py:0
 msgid "Workflow Warning"
 msgstr "تحذير سير العمل"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Automatic Workflow"
+msgstr "سير عمل البيع التلقائي"

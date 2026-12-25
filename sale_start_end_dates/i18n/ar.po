@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order__default_end_date
 msgid "Default End Date"
@@ -29,8 +28,12 @@ msgstr "تاريخ البدء الافتراضي"
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
-msgid "Default start date (%(start_date)s) should be before or be the same as default end date (%(end_date)s) for sale order '%(name)s'."
-msgstr "يجب أن يكون تاريخ البدء الافتراضي (%(start_date)s) قبل تاريخ الانتهاء الافتراضي (%(end_date)s) أو مساوياً له لأمر البيع '%(name)s'."
+msgid ""
+"Default start date (%(start_date)s) should be before or be the same as "
+"default end date (%(end_date)s) for sale order '%(name)s'."
+msgstr ""
+"يجب أن يكون تاريخ البدء الافتراضي (%(start_date)s) قبل تاريخ الانتهاء "
+"الافتراضي (%(end_date)s) أو مساوياً له لأمر البيع '%(name)s'."
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order__display_name
@@ -54,8 +57,12 @@ msgstr "المعرف"
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,help:sale_start_end_dates.field_sale_order_line__must_have_dates
-msgid "If this option is active, the user will have to enter a Start Date and an End Date on the invoice lines that have this product."
-msgstr "إذا كان هذا الخيار مفعّلاً، سيتعين على المستخدم إدخال تاريخ بدء وتاريخ انتهاء في سطور الفاتورة التي تحتوي على هذا المنتج."
+msgid ""
+"If this option is active, the user will have to enter a Start Date and an "
+"End Date on the invoice lines that have this product."
+msgstr ""
+"إذا كان هذا الخيار مفعّلاً، سيتعين على المستخدم إدخال تاريخ بدء وتاريخ "
+"انتهاء في سطور الفاتورة التي تحتوي على هذا المنتج."
 
 #. module: sale_start_end_dates
 #. odoo-python
@@ -87,8 +94,13 @@ msgstr "عدد الأيام"
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
-msgid "On sale order line with product '%(product_name)s', the number of days is negative (%(number_of_days)s) ; this is not allowed. The number of days has been forced to 1."
-msgstr "في سطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'، عدد الأيام سالب (%(number_of_days)s)؛ وهذا غير مسموح به. تم فرض عدد الأيام ليكون 1."
+msgid ""
+"On sale order line with product '%(product_name)s', the number of days is "
+"negative (%(number_of_days)s) ; this is not allowed. The number of days has "
+"been forced to 1."
+msgstr ""
+"في سطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'، عدد الأيام سالب "
+"(%(number_of_days)s)؛ وهذا غير مسموح به. تم فرض عدد الأيام ليكون 1."
 
 #. module: sale_start_end_dates
 #: model:ir.model,name:sale_start_end_dates.model_sale_report
@@ -114,11 +126,23 @@ msgstr "تاريخ البدء"
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
-msgid "Start date (%(start_date)s) should be before or be the same as end date (%(end_date)s) for sale order line with product '%(product_name)s'."
-msgstr "يجب أن يكون تاريخ البدء (%(start_date)s) قبل تاريخ الانتهاء (%(end_date)s) أو مساوياً له لسطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'."
+msgid ""
+"Start date (%(start_date)s) should be before or be the same as end date "
+"(%(end_date)s) for sale order line with product '%(product_name)s'."
+msgstr ""
+"يجب أن يكون تاريخ البدء (%(start_date)s) قبل تاريخ الانتهاء (%(end_date)s) "
+"أو مساوياً له لسطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'."
 
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
 msgid "Wrong number of days"
 msgstr "عدد أيام غير صحيح"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Start End Dates"
+msgstr "تاريخا البدء والانتهاء في البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Adds start date and end date on sale order lines"
+msgstr "تضيف تاريخ البدء وتاريخ الانتهاء في سطور أمر البيع"

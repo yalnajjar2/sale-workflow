@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add a line"
@@ -54,7 +53,8 @@ msgstr "إضافة مجموعة إلى أمر البيع"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.res_config_settings_inherit_view
-msgid "Archive/unarchive product sets related to partners together with partner"
+msgid ""
+"Archive/unarchive product sets related to partners together with partner"
 msgstr "أرشفة/إلغاء أرشفة مجموعات المنتجات المرتبطة بالشركاء مع الشريك"
 
 #. module: sale_product_set
@@ -107,8 +107,10 @@ msgstr "اسم العرض"
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_sale_product_set_wizard__skip_existing_products
-msgid "Enable this to not add new lines for products already included in SO lines."
-msgstr "فعّل هذا لعدم إضافة سطور جديدة للمنتجات المدرجة بالفعل في سطور أمر البيع."
+msgid ""
+"Enable this to not add new lines for products already included in SO lines."
+msgstr ""
+"فعّل هذا لعدم إضافة سطور جديدة للمنتجات المدرجة بالفعل في سطور أمر البيع."
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_product_set_line__id
@@ -172,8 +174,12 @@ msgstr "مزامنة حالة نشاط مجموعات المنتجات مع ال
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_res_config_settings__archive_partner_product_sets
-msgid "When a partner is archived or un-archived             its product sets are archived or un-archived as well."
-msgstr "عند أرشفة شريك أو إلغاء أرشفته             تُؤرشف مجموعات منتجاته أو يُلغى أرشفتها أيضاً."
+msgid ""
+"When a partner is archived or un-archived             its product sets are "
+"archived or un-archived as well."
+msgstr ""
+"عند أرشفة شريك أو إلغاء أرشفته             تُؤرشف مجموعات منتجاته أو يُلغى "
+"أرشفتها أيضاً."
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_sale_product_set_wizard
@@ -185,3 +191,7 @@ msgstr "نموذج معالج لإضافة مجموعة منتجات إلى عر
 #: code:addons/sale_product_set/wizard/sale_product_set_wizard.py:0
 msgid "You can use a sale order assigned only to following partner(s): %s"
 msgstr "يمكنك استخدام أمر بيع مُسند فقط إلى الشريك (الشركاء) التاليين: %s"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sales product set"
+msgstr "مجموعة منتجات المبيعات"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_general_discount
 #: model:ir.model.fields,field_description:sale_order_general_discount.field_product_product__bypass_general_discount
 #: model:ir.model.fields,field_description:sale_order_general_discount.field_product_template__bypass_general_discount
@@ -75,8 +74,12 @@ msgstr "المعرف"
 #. module: sale_order_general_discount
 #: model:ir.model.fields,help:sale_order_general_discount.field_product_product__bypass_general_discount
 #: model:ir.model.fields,help:sale_order_general_discount.field_product_template__bypass_general_discount
-msgid "If this checkbox is not ticked, it means changing general discount on sale order will impact sale order lines with this related product."
-msgstr "إذا لم تُفعَّل خانة الاختيار هذه، فهذا يعني أن تغيير الخصم العام في أمر البيع سيؤثر في بنود أمر البيع المرتبطة بهذا المنتج."
+msgid ""
+"If this checkbox is not ticked, it means changing general discount on sale "
+"order will impact sale order lines with this related product."
+msgstr ""
+"إذا لم تُفعَّل خانة الاختيار هذه، فهذا يعني أن تغيير الخصم العام في أمر "
+"البيع سيؤثر في بنود أمر البيع المرتبطة بهذا المنتج."
 
 #. module: sale_order_general_discount
 #: model:ir.model,name:sale_order_general_discount.model_product_template
@@ -103,3 +106,11 @@ msgstr "أمر البيع"
 #: model:ir.model,name:sale_order_general_discount.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order General Discount"
+msgstr "الخصم العام لأمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "General discount per sale order"
+msgstr "خصم عام لكل أمر بيع"

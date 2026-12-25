@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_force_invoiced_quantity
 #: model:ir.model.fields,field_description:sale_force_invoiced_quantity.field_sale_order_line__display_name
 msgid "Display Name"
@@ -49,3 +48,11 @@ msgid ""
 msgstr ""
 "سيُخصم هذا المبلغ من الكمية المراد فوترتها.\n"
 "الكمية المراد فوترتها = المسلّمة - المفوترة - المفروضة الفوترة"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Force Invoiced Quantity"
+msgstr "فرض كمية فوترة البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Add manual invoice quantity in sales order lines"
+msgstr "إضافة كمية فوترة يدوية في سطور أوامر البيع"

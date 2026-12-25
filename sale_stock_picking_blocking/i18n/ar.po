@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_stock_picking_blocking
 #: model:res.groups,comment:sale_stock_picking_blocking.group_sale_delivery_block
 msgid ""
@@ -149,16 +148,29 @@ msgstr "بند أمر المبيعات"
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,help:sale_stock_picking_blocking.field_res_partner__default_delivery_block
 #: model:ir.model.fields,help:sale_stock_picking_blocking.field_res_users__default_delivery_block
-msgid "Set a reason to block by default the deliveries in this customer sales orders."
+msgid ""
+"Set a reason to block by default the deliveries in this customer sales "
+"orders."
 msgstr "عيّن سبباً لحظر عمليات التسليم افتراضياً في أوامر بيع هذا العميل."
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,help:sale_stock_picking_blocking.field_account_payment_term__default_delivery_block_reason_id
-msgid "Set a reason to block by default the deliveries in this payment term sales orders."
-msgstr "عيّن سبباً لحظر عمليات التسليم افتراضياً في أوامر البيع ذات شرط الدفع هذا."
+msgid ""
+"Set a reason to block by default the deliveries in this payment term sales "
+"orders."
+msgstr ""
+"عيّن سبباً لحظر عمليات التسليم افتراضياً في أوامر البيع ذات شرط الدفع هذا."
 
 #. module: sale_stock_picking_blocking
 #. odoo-python
 #: code:addons/sale_stock_picking_blocking/models/sale_order.py:0
 msgid "You cannot block a sale order with \"auto_done_setting\" active."
 msgstr "لا يمكنك حظر أمر بيع مع تفعيل \"auto_done_setting\"."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Stock Picking Blocking"
+msgstr "حظر انتقاء بيع المخزون"
+
+#: model:ir.module.module,summary:0
+msgid "Allow you to block the creation of deliveries from a sale order."
+msgstr "يتيح لك حظر إنشاء عمليات التسليم من أمر البيع."

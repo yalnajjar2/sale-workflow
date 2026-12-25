@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_tag
 #: model:ir.model.fields,field_description:sale_order_tag.field_sale_order_tag__active
 msgid "Active"
@@ -111,3 +110,7 @@ msgstr "اسم علامة التصنيف مستخدم بالفعل!"
 #: model_terms:ir.ui.view,arch_db:sale_order_tag.sale_order_tag_view_form
 msgid "tag..."
 msgstr "وسم..."
+
+#: model:ir.module.module,summary:0
+msgid "Adds Tags to Sales Orders."
+msgstr "تضيف وسوماً إلى أوامر البيع."

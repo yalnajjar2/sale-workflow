@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_sale_contact
 #: model_terms:ir.ui.view,arch_db:sale_partner_sale_contact.report_invoice_document
 #: model_terms:ir.ui.view,arch_db:sale_partner_sale_contact.report_saleorder_document
@@ -40,14 +39,20 @@ msgstr "جهة الاتصال"
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_account_bank_statement_line__sale_contact_partner_id
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_account_move__sale_contact_partner_id
-msgid "Contact person for this invoice. Only child contacts of the partner can be selected."
-msgstr "الشخص المسؤول عن هذه الفاتورة. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+msgid ""
+"Contact person for this invoice. Only child contacts of the partner can be "
+"selected."
+msgstr ""
+"الشخص المسؤول عن هذه الفاتورة. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_sale_contact_mixin__sale_contact_partner_id
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_sale_order__sale_contact_partner_id
-msgid "Contact person for this record. Only child contacts of the partner can be selected."
-msgstr "الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+msgid ""
+"Contact person for this record. Only child contacts of the partner can be "
+"selected."
+msgstr ""
+"الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,website_form_label:sale_partner_sale_contact.model_res_partner
@@ -88,8 +93,11 @@ msgstr "المعرف"
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_res_company__sale_display_contact_on_reports
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_res_config_settings__sale_display_contact_on_reports
-msgid "If enabled, the sale contact will be displayed on sale orders and invoices PDF reports."
-msgstr "إذا تم التفعيل، ستُعرض جهة اتصال البيع في تقارير PDF لأوامر البيع والفواتير."
+msgid ""
+"If enabled, the sale contact will be displayed on sale orders and invoices "
+"PDF reports."
+msgstr ""
+"إذا تم التفعيل، ستُعرض جهة اتصال البيع في تقارير PDF لأوامر البيع والفواتير."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,name:sale_partner_sale_contact.model_account_move
@@ -125,3 +133,11 @@ msgstr "جهة اتصال البيع للبيع"
 #: model:ir.model,name:sale_partner_sale_contact.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Sale Contact"
+msgstr "جهة اتصال البيع للشريك"
+
+#: model:ir.module.module,summary:0
+msgid "Add sale contact person field to quotations, orders, and invoices"
+msgstr "إضافة حقل جهة اتصال البيع إلى عروض الأسعار والطلبات والفواتير"

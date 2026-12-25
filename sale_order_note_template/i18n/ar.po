@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_note_template
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__active
 msgid "Active"
@@ -99,3 +98,15 @@ msgstr "قالب الشروط والأحكام"
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__text
 msgid "Terms template"
 msgstr "قالب الشروط"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Orders Terms and conditions Templates"
+msgstr "قوالب شروط وأحكام أوامر البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Add sale orders terms and conditions template that can be used to quickly "
+"fullfill sale order terms and conditions"
+msgstr ""
+"إضافة قالب لشروط وأحكام أوامر البيع يمكن استخدامه لملء شروط وأحكام أمر البيع"
+" بسرعة"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line_tag__create_uid
 msgid "Created by"
@@ -73,3 +72,11 @@ msgstr "وسوم سطر أمر البيع"
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line__tag_ids
 msgid "Tags"
 msgstr "علامات التصنيف"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Tag"
+msgstr "وسم سطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Add tags to classify sales order line reasons"
+msgstr "إضافة وسوم لتصنيف أسباب سطور أوامر البيع"

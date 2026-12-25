@@ -15,11 +15,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_invoice_policy
 #: model_terms:ir.ui.view,arch_db:sale_invoice_policy.view_sales_config
-msgid "Choose the default policy that will be applied for new sale orders (the 'Invoicing Policy' configuration is the policy for new products)."
-msgstr "اختر السياسة الافتراضية التي ستُطبَّق على أوامر البيع الجديدة (إعداد «سياسة الفوترة» هو سياسة المنتجات الجديدة)."
+msgid ""
+"Choose the default policy that will be applied for new sale orders (the "
+"'Invoicing Policy' configuration is the policy for new products)."
+msgstr ""
+"اختر السياسة الافتراضية التي ستُطبَّق على أوامر البيع الجديدة (إعداد «سياسة "
+"الفوترة» هو سياسة المنتجات الجديدة)."
 
 #. module: sale_invoice_policy
 #: model:ir.model,name:sale_invoice_policy.model_res_company
@@ -100,3 +103,14 @@ msgstr "بند أمر المبيعات"
 #: model:ir.model.fields,help:sale_invoice_policy.field_res_config_settings__sale_default_invoice_policy
 msgid "This will be the default invoice policy for sale orders."
 msgstr "ستكون هذه سياسة الفوترة الافتراضية لأوامر البيع."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale invoice Policy"
+msgstr "سياسة فوترة البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        Sales Management: let the user choose the invoice policy on the\n"
+"        order"
+msgstr "إدارة المبيعات: السماح للمستخدم باختيار سياسة الفوترة في الطلب"

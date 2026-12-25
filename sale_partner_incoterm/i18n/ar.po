@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_incoterm
 #: model:ir.model,name:sale_partner_incoterm.model_res_partner
 msgid "Contact"
@@ -66,3 +65,11 @@ msgstr "أمر البيع"
 #: model:ir.model.fields,help:sale_partner_incoterm.field_res_users__sale_incoterm_id
 msgid "The default incoterm for new sales orders for this customer."
 msgstr "الإنكوترم الافتراضي لأوامر البيع الجديدة لهذا العميل."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Default sales incoterm per partner"
+msgstr "شرط التسليم التجاري الافتراضي للمبيعات لكل شريك"
+
+#: model:ir.module.module,summary:0
+msgid "Set the customer preferred incoterm on each sales order"
+msgstr "تعيين شرط التسليم الدولي المفضل للعميل في كل أمر بيع"

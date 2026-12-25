@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_product_multi_add
 #: model_terms:ir.ui.view,arch_db:sale_product_multi_add.sale_order_mass_import_form
 msgid "Add multiple products"
@@ -125,3 +124,13 @@ msgstr "المعالج"
 #: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale2
 msgid "or"
 msgstr "أو"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Product Multi Add"
+msgstr "إضافة منتجات متعددة في البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        Sale Product Multi Add "
+msgstr "إضافة منتجات متعددة إلى البيع"

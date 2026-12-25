@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_product_multiple_qty
 #: model:ir.model.fields,field_description:sale_product_multiple_qty.field_product_product__display_name
 #: model:ir.model.fields,field_description:sale_product_multiple_qty.field_product_template__display_name
@@ -60,5 +59,15 @@ msgstr "وحدة القياس المستخدمة لتعريف كميات الب�
 #. module: sale_product_multiple_qty
 #: model:ir.model.fields,help:sale_product_multiple_qty.field_product_product__sale_multiple_uom_id
 #: model:ir.model.fields,help:sale_product_multiple_qty.field_product_template__sale_multiple_uom_id
-msgid "When set, sale order quantities are rounded up to an multiple number of this unit."
+msgid ""
+"When set, sale order quantities are rounded up to an multiple number of this"
+" unit."
 msgstr "عند التعيين، تُقرَّب كميات أمر البيع لأعلى إلى عدد مضاعف لهذه الوحدة."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Product Multiple Qty"
+msgstr "كمية متعددة لمنتج البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Allows defining a sales quantity multiple on products."
+msgstr "يسمح بتعريف مضاعف لكمية البيع في المنتجات."

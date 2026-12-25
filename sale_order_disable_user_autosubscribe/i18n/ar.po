@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_disable_user_autosubscribe
 #: model:ir.model.fields,field_description:sale_order_disable_user_autosubscribe.field_sale_order__display_name
 msgid "Display Name"
@@ -30,3 +29,11 @@ msgstr "المعرف"
 #: model:ir.model,name:sale_order_disable_user_autosubscribe.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Disable User Autosubscribe"
+msgstr "تعطيل الاشتراك التلقائي للمستخدم في أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Remove the salesperson from autosubscribed sale followers"
+msgstr "إزالة مندوب المبيعات من متابعي البيع المشتركين تلقائياً"

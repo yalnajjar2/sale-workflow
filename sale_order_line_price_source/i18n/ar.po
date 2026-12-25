@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,field_description:sale_order_line_price_source.field_sale_order_line__display_name
 msgid "Display Name"
@@ -28,8 +27,12 @@ msgstr "المعرف"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,help:sale_order_line_price_source.field_sale_order_line__price_source
-msgid "Indicates the source of the unit price: Pricelist rule, product base price, or manual override."
-msgstr "يشير إلى مصدر سعر الوحدة: قاعدة قائمة الأسعار، أو السعر الأساسي للمنتج، أو تجاوز يدوي."
+msgid ""
+"Indicates the source of the unit price: Pricelist rule, product base price, "
+"or manual override."
+msgstr ""
+"يشير إلى مصدر سعر الوحدة: قاعدة قائمة الأسعار، أو السعر الأساسي للمنتج، أو "
+"تجاوز يدوي."
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields.selection,name:sale_order_line_price_source.selection__sale_order_line__price_source__manual
@@ -68,10 +71,23 @@ msgstr "بند أمر المبيعات"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,help:sale_order_line_price_source.field_sale_order_line__price_source_pricelist_item_id
-msgid "The pricelist rule that determined this line's price (if source is Pricelist)."
-msgstr "قاعدة قائمة الأسعار التي حددت سعر هذا السطر (إذا كان المصدر هو قائمة الأسعار)."
+msgid ""
+"The pricelist rule that determined this line's price (if source is "
+"Pricelist)."
+msgstr ""
+"قاعدة قائمة الأسعار التي حددت سعر هذا السطر (إذا كان المصدر هو قائمة "
+"الأسعار)."
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,help:sale_order_line_price_source.field_sale_order_line__pricelist_id
-msgid "The pricelist that determined this line's price (if source is Pricelist)."
+msgid ""
+"The pricelist that determined this line's price (if source is Pricelist)."
 msgstr "قائمة الأسعار التي حددت سعر هذا البند (إذا كان المصدر قائمة الأسعار)."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Price Source Tracking"
+msgstr "تتبع مصدر سعر سطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Track the source and provenance of sale order line prices"
+msgstr "تتبع مصدر أسعار سطر أمر البيع ومنشأها"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_elaboration_brand
 #: model:ir.model.fields,field_description:sale_elaboration_brand.field_stock_move__product_brand_id
 msgid "Brand"
@@ -40,3 +39,11 @@ msgstr "اختر علامة تجارية لهذا المنتج"
 #: model:ir.model,name:sale_elaboration_brand.model_stock_move
 msgid "Stock Move"
 msgstr "حركة المخزون"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Product brand in sale elaboration report"
+msgstr "العلامة التجارية للمنتج في تقرير التجهيز للبيع"
+
+#: model:ir.module.module,summary:0
+msgid "Show product brand in sale elaboration report"
+msgstr "إظهار العلامة التجارية للمنتج في تقرير تفصيل البيع"

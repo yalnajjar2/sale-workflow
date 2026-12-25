@@ -15,12 +15,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_require_po_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_partner__customer_need_po
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_users__customer_need_po
 #: model:ir.model.fields,help:sale_require_po_doc.field_sale_order__customer_need_po
-msgid "A PO number will be required on the Sales Order field for Customer Reference"
+msgid ""
+"A PO number will be required on the Sales Order field for Customer Reference"
 msgstr "سيكون رقم أمر الشراء مطلوباً في حقل أمر البيع لمرجع العميل"
 
 #. module: sale_require_po_doc
@@ -60,8 +60,15 @@ msgstr "الافتراضي: العميل يتطلب أمر شراء"
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_partner__sale_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_users__sale_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_sale_order__sale_doc
-msgid "Details of the sales documentation required for this customer. Sales documentation notes field will be required on Sales Orders This is complementary to requiring a PO number, and can be used with or without that setting."
-msgstr "تفاصيل مستندات المبيعات المطلوبة لهذا العميل. سيكون حقل ملاحظات مستندات المبيعات مطلوباً في أوامر البيع. هذا مكمّل لاشتراط رقم أمر الشراء، ويمكن استخدامه مع هذا الإعداد أو بدونه."
+msgid ""
+"Details of the sales documentation required for this customer. Sales "
+"documentation notes field will be required on Sales Orders This is "
+"complementary to requiring a PO number, and can be used with or without that"
+" setting."
+msgstr ""
+"تفاصيل مستندات المبيعات المطلوبة لهذا العميل. سيكون حقل ملاحظات مستندات "
+"المبيعات مطلوباً في أوامر البيع. هذا مكمّل لاشتراط رقم أمر الشراء، ويمكن "
+"استخدامه مع هذا الإعداد أو بدونه."
 
 #. module: sale_require_po_doc
 #: model:ir.model.fields,field_description:sale_require_po_doc.field_res_company__display_name
@@ -87,13 +94,18 @@ msgstr "المعرف"
 #. module: sale_require_po_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_company__customer_need_po_default
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_config_settings__customer_need_po_default
-msgid "If True, new customers will have 'Customer Requires PO' enabled by default."
-msgstr "إذا كان صحيحاً، سيُفعَّل 'العميل يتطلب أمر شراء' للعملاء الجدد افتراضياً."
+msgid ""
+"If True, new customers will have 'Customer Requires PO' enabled by default."
+msgstr ""
+"إذا كان صحيحاً، سيُفعَّل 'العميل يتطلب أمر شراء' للعملاء الجدد افتراضياً."
 
 #. module: sale_require_po_doc
 #: model_terms:ir.ui.view,arch_db:sale_require_po_doc.res_config_settings_view_form_sale_require_po_doc
-msgid "If checked, new customers will have 'Customer Requires PO' enabled by default."
-msgstr "إذا تم التفعيل، سيُفعَّل 'العميل يتطلب أمر شراء' للعملاء الجدد افتراضياً."
+msgid ""
+"If checked, new customers will have 'Customer Requires PO' enabled by "
+"default."
+msgstr ""
+"إذا تم التفعيل، سيُفعَّل 'العميل يتطلب أمر شراء' للعملاء الجدد افتراضياً."
 
 #. module: sale_require_po_doc
 #: model:ir.model.fields.selection,name:sale_require_po_doc.selection__sale_order__sale_document_option__no_need
@@ -133,3 +145,7 @@ msgstr "لا يمكنك تأكيد أمر البيع بدون مرجع العم�
 #: code:addons/sale_require_po_doc/models/sale_order.py:0
 msgid "You can not confirm sale order without Sale Documentation."
 msgstr "لا يمكنك تأكيد أمر البيع بدون وثائق البيع."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Orders Require PO or Sales Documentation"
+msgstr "أوامر البيع تتطلب أمر شراء أو مستندات بيع"

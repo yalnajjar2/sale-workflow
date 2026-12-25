@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model,name:sale_partner_sale_contact_on_project.model_res_partner
 msgid "Contact"
@@ -23,8 +22,11 @@ msgstr "جهة الاتصال"
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model.fields,help:sale_partner_sale_contact_on_project.field_project_project__sale_contact_partner_id
-msgid "Contact person for this record. Only child contacts of the partner can be selected."
-msgstr "الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+msgid ""
+"Contact person for this record. Only child contacts of the partner can be "
+"selected."
+msgstr ""
+"الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model,website_form_label:sale_partner_sale_contact_on_project.model_res_partner
@@ -65,3 +67,11 @@ msgstr "جهة اتصال البيع للمشروع"
 #: model:ir.model,name:sale_partner_sale_contact_on_project.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Sale Contact on Project"
+msgstr "جهة اتصال البيع للشريك في المشروع"
+
+#: model:ir.module.module,summary:0
+msgid "Propagate sale contact from sale orders to projects"
+msgstr "نشر جهة اتصال البيع من أوامر البيع إلى المشاريع"

@@ -15,11 +15,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_resource_booking
 #: model_terms:ir.ui.view,arch_db:sale_resource_booking.view_order_form
-msgid "(Re)sync resource bookings. The sync will be done automatically when confirming the quotation, but you can do it beforehand if needed with this button. It will create missing resource bookings in pending state, or cancel the spare ones."
-msgstr "(إعادة) مزامنة حجوزات الموارد. ستتم المزامنة تلقائياً عند تأكيد عرض السعر، لكن يمكنك القيام بها مسبقاً عند الحاجة باستخدام هذا الزر. ستُنشأ حجوزات الموارد المفقودة في حالة معلّقة، أو تُلغى الحجوزات الزائدة."
+msgid ""
+"(Re)sync resource bookings. The sync will be done automatically when "
+"confirming the quotation, but you can do it beforehand if needed with this "
+"button. It will create missing resource bookings in pending state, or cancel"
+" the spare ones."
+msgstr ""
+"(إعادة) مزامنة حجوزات الموارد. ستتم المزامنة تلقائياً عند تأكيد عرض السعر، "
+"لكن يمكنك القيام بها مسبقاً عند الحاجة باستخدام هذا الزر. ستُنشأ حجوزات "
+"الموارد المفقودة في حالة معلّقة، أو تُلغى الحجوزات الزائدة."
 
 #. module: sale_resource_booking
 #: model:ir.model.fields,field_description:sale_resource_booking.field_product_product__resource_booking_type_id
@@ -120,13 +126,22 @@ msgstr "إذا تم تعيينه، سيُنشأ حجز واحد معلّق عن�
 #. module: sale_resource_booking
 #: model:ir.model.fields,help:sale_resource_booking.field_product_product__resource_booking_type_combination_rel_id
 #: model:ir.model.fields,help:sale_resource_booking.field_product_template__resource_booking_type_combination_rel_id
-msgid "If set, the booking will be created with this resource combination. Otherwise, the combination will be assigned automatically later, when the requester schedules the booking."
-msgstr "إذا تم تعيينه، سيُنشأ الحجز بهذه المجموعة من الموارد. وإلا، ستُعيَّن المجموعة تلقائياً لاحقاً، عندما يقوم مقدّم الطلب بجدولة الحجز."
+msgid ""
+"If set, the booking will be created with this resource combination. "
+"Otherwise, the combination will be assigned automatically later, when the "
+"requester schedules the booking."
+msgstr ""
+"إذا تم تعيينه، سيُنشأ الحجز بهذه المجموعة من الموارد. وإلا، ستُعيَّن "
+"المجموعة تلقائياً لاحقاً، عندما يقوم مقدّم الطلب بجدولة الحجز."
 
 #. module: sale_resource_booking
 #: model:ir.model.fields,help:sale_resource_booking.field_resource_booking__sale_order_state
-msgid "If there is a related quotation and it is not confirmed, the booking will not be able to become confirmed."
-msgstr "إذا كان هناك عرض سعر مرتبط ولم يتم تأكيده، فلن يتمكن الحجز من أن يصبح مؤكداً."
+msgid ""
+"If there is a related quotation and it is not confirmed, the booking will "
+"not be able to become confirmed."
+msgstr ""
+"إذا كان هناك عرض سعر مرتبط ولم يتم تأكيده، فلن يتمكن الحجز من أن يصبح "
+"مؤكداً."
 
 #. module: sale_resource_booking
 #: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking_sale__write_uid
@@ -243,3 +258,11 @@ msgstr "الحفظ دون إرسال الدعوات"
 #: model_terms:ir.ui.view,arch_db:sale_resource_booking.view_order_form
 msgid "Sync bookings"
 msgstr "مزامنة الحجوزات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sell resource bookings"
+msgstr "بيع حجوزات الموارد"
+
+#: model:ir.module.module,summary:0
+msgid "Link resource bookings with sales"
+msgstr "ربط حجوزات الموارد بالمبيعات"

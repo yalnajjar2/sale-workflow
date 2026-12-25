@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_secondary_unit
 #: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_unit_price
 msgid "2nd unit price"
@@ -49,8 +48,11 @@ msgstr "المعرف"
 #. module: sale_order_secondary_unit
 #: model:ir.model.fields,help:sale_order_secondary_unit.field_product_product__sale_secondary_uom_id
 #: model:ir.model.fields,help:sale_order_secondary_unit.field_product_template__sale_secondary_uom_id
-msgid "In order to set a value, please first add at least one record in 'Secondary Unit of Measure'"
-msgstr "لتعيين قيمة، يرجى أولاً إضافة سجل واحد على الأقل في 'وحدة القياس الثانوية'"
+msgid ""
+"In order to set a value, please first add at least one record in 'Secondary "
+"Unit of Measure'"
+msgstr ""
+"لتعيين قيمة، يرجى أولاً إضافة سجل واحد على الأقل في 'وحدة القياس الثانوية'"
 
 #. module: sale_order_secondary_unit
 #: model:ir.model,name:sale_order_secondary_unit.model_product_template
@@ -125,3 +127,11 @@ msgstr "وحدة القياس"
 #: code:addons/sale_order_secondary_unit/models/product_template.py:0
 msgid "Warning"
 msgstr "تحذير"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Secondary Unit"
+msgstr "الوحدة الثانوية لأمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Sale product in a secondary unit"
+msgstr "منتج البيع بوحدة ثانوية"

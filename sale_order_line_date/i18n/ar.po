@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_date
 #: model_terms:ir.ui.view,arch_db:sale_order_line_date.report_saleorder_document
 msgid "Commitment Date"
@@ -47,3 +46,11 @@ msgstr "أمر البيع"
 #: model:ir.model,name:sale_order_line_date.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Date"
+msgstr "تاريخ سطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Adds a commitment date to each sale order line."
+msgstr "تضيف تاريخ التزام إلى كل سطر من سطور أمر البيع."

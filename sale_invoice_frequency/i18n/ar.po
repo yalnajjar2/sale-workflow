@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_invoice_frequency
 #: model:sale.invoice.frequency,name:sale_invoice_frequency.sale_invoice_frequency_annual
 msgid "Annual"
@@ -127,7 +126,9 @@ msgstr "الاسم"
 
 #. module: sale_invoice_frequency
 #: model_terms:ir.actions.act_window,help:sale_invoice_frequency.sale_invoice_frequency_action
-msgid "Once the invoicing frequency record is created, you can assign it to a Customer."
+msgid ""
+"Once the invoicing frequency record is created, you can assign it to a "
+"Customer."
 msgstr "بمجرد إنشاء سجل تكرار الفوترة، يمكنك تعيينه لعميل."
 
 #. module: sale_invoice_frequency
@@ -144,3 +145,11 @@ msgstr "أمر البيع"
 #: model:sale.invoice.frequency,name:sale_invoice_frequency.sale_invoice_frequency_weekly
 msgid "Weekly"
 msgstr "أسبوعيًا"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Invoice Frequency"
+msgstr "تكرار فاتورة البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Define the invoice frequency for customers"
+msgstr "تعريف تكرار الفوترة للعملاء"

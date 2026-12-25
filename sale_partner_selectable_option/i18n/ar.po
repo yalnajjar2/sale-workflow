@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_selectable_option
 #: model:ir.model,name:sale_partner_selectable_option.model_res_partner
 msgid "Contact"
@@ -53,3 +52,7 @@ msgstr "قابل للاختيار في الأوامر"
 #: model:ir.model.fields,field_description:sale_partner_selectable_option.field_res_users__sale_selectable
 msgid "Selectable in sale orders"
 msgstr "قابل للاختيار في أوامر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Selectable Option"
+msgstr "خيار قابل للتحديد للشريك في البيع"

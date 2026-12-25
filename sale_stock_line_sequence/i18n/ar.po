@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_stock_line_sequence
 #: model:ir.model.fields,field_description:sale_stock_line_sequence.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_stock_line_sequence.field_stock_move__display_name
@@ -31,8 +30,12 @@ msgstr "المعرف"
 #. module: sale_stock_line_sequence
 #. odoo-python
 #: code:addons/sale_stock_line_sequence/models/stock_move.py:0
-msgid "Not allowed to change the sequence of moves from the picking, you can do it from the SO."
-msgstr "غير مسموح بتغيير تسلسل الحركات من عملية الانتقاء، يمكنك القيام بذلك من أمر البيع."
+msgid ""
+"Not allowed to change the sequence of moves from the picking, you can do it "
+"from the SO."
+msgstr ""
+"غير مسموح بتغيير تسلسل الحركات من عملية الانتقاء، يمكنك القيام بذلك من أمر "
+"البيع."
 
 #. module: sale_stock_line_sequence
 #: model:ir.model,name:sale_stock_line_sequence.model_sale_order
@@ -43,3 +46,12 @@ msgstr "أمر البيع"
 #: model:ir.model,name:sale_stock_line_sequence.model_stock_move
 msgid "Stock Move"
 msgstr "حركة المخزون"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Stock Order Line Sequence"
+msgstr "تسلسل سطر أمر بيع المخزون"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Glue Module for Sale Order Line Sequence and Stock Picking Line Sequence"
+msgstr "وحدة ربط بين تسلسل سطور أمر البيع وتسلسل سطور استلام المخزون"

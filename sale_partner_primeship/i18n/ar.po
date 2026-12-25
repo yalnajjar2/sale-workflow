@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_primeship
 #: model_terms:ir.ui.view,arch_db:sale_partner_primeship.view_partner_form
 msgid "<span class=\"o_stat_text\">Primeships</span>"
@@ -191,3 +190,13 @@ msgstr "تاريخ البدء"
 #: code:addons/sale_partner_primeship/models/sale_primeship.py:0
 msgid "The end date cannot be before start date"
 msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Primeship"
+msgstr "عضوية برايم للشريك في البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Allow you to manage time limited prime memberships\n"
+"    and prime membership activation products."
+msgstr "يتيح لك إدارة عضويات برايم محدودة المدة ومنتجات تفعيل عضوية برايم."

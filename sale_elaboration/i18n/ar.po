@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__active
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_profile__active
@@ -185,7 +184,9 @@ msgstr "المعرف"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,help:sale_elaboration.field_product_elaboration__active
-msgid "If unchecked, it will allow you to hide the product elaborations without removing it."
+msgid ""
+"If unchecked, it will allow you to hide the product elaborations without "
+"removing it."
 msgstr "إذا لم يتم التحديد، سيسمح لك بإخفاء تصنيع المنتج دون إزالته."
 
 #. module: sale_elaboration
@@ -211,7 +212,8 @@ msgstr "هل هو تصنيع"
 #. module: sale_elaboration
 #: model:ir.model.fields,help:sale_elaboration.field_product_product__elaboration_profile_id
 #: model:ir.model.fields,help:sale_elaboration.field_product_template__elaboration_profile_id
-msgid "Keep this field empty to use the default value from the product category."
+msgid ""
+"Keep this field empty to use the default value from the product category."
 msgstr "اترك هذا الحقل فارغًا لاستخدام القيمة الافتراضية من فئة المنتج."
 
 #. module: sale_elaboration
@@ -351,3 +353,7 @@ msgstr "قاعدة المخزون"
 #: model:ir.model,name:sale_elaboration.model_stock_picking
 msgid "Transfer"
 msgstr "تحويل"
+
+#: model:ir.module.module,summary:0
+msgid "Set an elaboration for any sale line"
+msgstr "تعيين تفصيل لأي سطر بيع"

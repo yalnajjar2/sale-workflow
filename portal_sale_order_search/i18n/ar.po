@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: portal_sale_order_search
 #. odoo-python
 #: code:addons/portal_sale_order_search/controllers/main.py:0
@@ -39,3 +38,11 @@ msgstr "مرجع العميل للطلب"
 #: code:addons/portal_sale_order_search/controllers/main.py:0
 msgid "Order Ref"
 msgstr "مرجع الطلب "
+
+#: model:ir.module.module,shortdesc:0
+msgid "Portal Sale Order Search"
+msgstr "البحث عن أمر البيع في البوابة"
+
+#: model:ir.module.module,summary:0
+msgid "Allow customers to set and search their own order reference in portal"
+msgstr "السماح للعملاء بتعيين مرجع الطلب الخاص بهم والبحث عنه في البوابة"

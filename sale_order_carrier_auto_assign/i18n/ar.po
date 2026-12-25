@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_carrier_auto_assign
 #: model_terms:ir.ui.view,arch_db:sale_order_carrier_auto_assign.res_config_settings_view_form_sale
 msgid "Assigns automatically delivery carrier on sale order confirmation."
@@ -85,3 +84,11 @@ msgstr "بند أمر المبيعات"
 #: model_terms:ir.ui.view,arch_db:sale_order_carrier_auto_assign.res_config_settings_view_form_sale
 msgid "Set default shipping method automatically."
 msgstr "تعيين طريقة الشحن الافتراضية تلقائياً."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Carrier Auto Assign"
+msgstr "التعيين التلقائي لناقل أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Auto assign delivery carrier on sale order confirmation"
+msgstr "تعيين شركة التسليم تلقائياً عند تأكيد أمر البيع"

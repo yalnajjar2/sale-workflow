@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: product_customerinfo_sale
 #: model:ir.model.fields,field_description:product_customerinfo_sale.field_sale_order_line__display_name
 msgid "Display Name"
@@ -41,3 +40,12 @@ msgstr "رمز المنتج لدى العميل"
 #: model:ir.model,name:product_customerinfo_sale.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Product customer info sale"
+msgstr "بيع معلومات عميل المنتج"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Loads in every sale order line the customer code defined in the product"
+msgstr "يحمّل في كل سطر من سطور أمر البيع رمز العميل المعرّف في المنتج"

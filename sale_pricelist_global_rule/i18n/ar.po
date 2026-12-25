@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_pricelist_global_rule
 #: model:ir.model.fields,field_description:sale_pricelist_global_rule.field_product_pricelist_item__applied_on
 msgid "Apply On"
@@ -82,13 +81,15 @@ msgstr "يحتاج إلى إعادة حساب قائمة الأسعار العا
 #. module: sale_pricelist_global_rule
 #. odoo-python
 #: code:addons/sale_pricelist_global_rule/models/product_pricelist.py:0
-msgid "Please specify the category for which this global rule should be applied"
+msgid ""
+"Please specify the category for which this global rule should be applied"
 msgstr "يرجى تحديد الفئة التي يجب تطبيق هذه القاعدة العامة عليها"
 
 #. module: sale_pricelist_global_rule
 #. odoo-python
 #: code:addons/sale_pricelist_global_rule/models/product_pricelist.py:0
-msgid "Please specify the product for which this global rule should be applied"
+msgid ""
+"Please specify the product for which this global rule should be applied"
 msgstr "يرجى تحديد المنتج الذي يجب تطبيق هذه القاعدة العامة عليه"
 
 #. module: sale_pricelist_global_rule
@@ -126,3 +127,11 @@ msgstr "أمر البيع"
 #: model:ir.model,name:sale_pricelist_global_rule.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale pricelist global rule"
+msgstr "القاعدة العامة لقائمة أسعار البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Apply a global rule to all sale order"
+msgstr "تطبيق قاعدة عامة على جميع أوامر البيع"

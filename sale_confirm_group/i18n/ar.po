@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_confirm_group
 #: model:ir.model,name:sale_confirm_group.model_res_company
 msgid "Companies"
@@ -42,8 +41,12 @@ msgstr "المعرف"
 
 #. module: sale_confirm_group
 #: model_terms:ir.ui.view,arch_db:sale_confirm_group.sale_res_config_settings_view_form_inherit
-msgid "If the checkbox is flagged and at least 1 group is selected, SO confirmation will be allowed to such groups only. This is company-specific."
-msgstr "إذا تم تحديد مربع الاختيار واختيار مجموعة واحدة على الأقل، فسيُسمح بتأكيد أمر البيع لتلك المجموعات فقط. هذا خاص بالشركة."
+msgid ""
+"If the checkbox is flagged and at least 1 group is selected, SO confirmation"
+" will be allowed to such groups only. This is company-specific."
+msgstr ""
+"إذا تم تحديد مربع الاختيار واختيار مجموعة واحدة على الأقل، فسيُسمح بتأكيد "
+"أمر البيع لتلك المجموعات فقط. هذا خاص بالشركة."
 
 #. module: sale_confirm_group
 #: model:ir.model.fields,field_description:sale_confirm_group.field_res_company__sale_confirmation_group_ids
@@ -77,3 +80,9 @@ msgstr "لا يمكن للمستخدم %(user)s تأكيد عملية/عمليا
 #: model:ir.model.fields,field_description:sale_confirm_group.field_sale_order__user_can_confirm
 msgid "User Can Confirm"
 msgstr "يمكن للمستخدم التأكيد"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Allows configuring a list of groups per-company who are granted permission "
+"to confirm sale orders"
+msgstr "يسمح بتهيئة قائمة مجموعات لكل شركة تُمنح صلاحية تأكيد أوامر البيع"

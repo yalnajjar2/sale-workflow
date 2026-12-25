@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_advance_payment
 #: model:ir.model,name:sale_advance_payment.model_account_voucher_wizard
 msgid "Account Voucher Wizard"
@@ -241,5 +240,17 @@ msgstr "أمر البيع"
 #. module: sale_advance_payment
 #. odoo-python
 #: code:addons/sale_advance_payment/wizard/sale_advance_payment_wzd.py:0
-msgid "The amount to advance must always be positive. Please use the payment type to indicate if this is an inbound or an outbound payment."
-msgstr "يجب أن يكون مبلغ الدفعة المقدمة موجباً دائماً. يرجى استخدام نوع الدفع للإشارة إلى ما إذا كان دفعاً وارداً أم صادراً."
+msgid ""
+"The amount to advance must always be positive. Please use the payment type "
+"to indicate if this is an inbound or an outbound payment."
+msgstr ""
+"يجب أن يكون مبلغ الدفعة المقدمة موجباً دائماً. يرجى استخدام نوع الدفع "
+"للإشارة إلى ما إذا كان دفعاً وارداً أم صادراً."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Advance Payment"
+msgstr "الدفعة المقدمة للبيع"
+
+#: model:ir.module.module,summary:0
+msgid "Allow to add advance payments on sales and then use them on invoices"
+msgstr "السماح بإضافة دفعات مقدمة في المبيعات ثم استخدامها في الفواتير"
