@@ -1,5 +1,4 @@
 This module implements additional featured for the [Sale Force
-Invoiced](https://github.com/OCA/sale-workflow/tree/16.0/sale_force_invoiced)
 module.
 
 It covers the following scenarios:
