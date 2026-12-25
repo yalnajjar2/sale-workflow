@@ -53,6 +53,16 @@ class SaleOrderLine(models.Model):
                 line.order_id = SaleOrder.new({})
         return super()._compute_name()
 
+    def _compute_translated_product_name(self):
+        # Core compute calls order_id._get_lang(), which fails with
+        # "Expected singleton: sale.order()" when creating a line
+        # without an order (e.g. from the order lines menu).
+        for line in self:
+            lang = line.order_id._get_lang() if line.order_id else self.env.lang
+            line.translated_product_name = line.product_id.with_context(
+                lang=lang
+            ).display_name
+
     @api.onchange("force_company_id")
     def _onchange_force_company_id(self):
         """Assign company_id because is used in domains as partner,
