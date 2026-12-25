@@ -7,7 +7,6 @@
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "category": "Sale",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale", "portal"],
 }

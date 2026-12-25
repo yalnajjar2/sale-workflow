@@ -11,7 +11,6 @@
     "summary": "Adds start date and end date on sale order lines",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["account_invoice_start_end_dates", "sale"],
     "data": [
         "views/sale_order.xml",

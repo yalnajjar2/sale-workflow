@@ -7,7 +7,6 @@
     "summary": "Allow you to block the creation of deliveries from a sale order.",
     "version": "19.0.2.1.0",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "depends": ["sale_stock"],
     "data": [

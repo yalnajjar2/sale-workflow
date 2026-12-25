@@ -6,7 +6,6 @@
     "summary": "Shows tooltips on sale order lines that have exceptions",
     "version": "19.0.1.0.1",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "category": "Sales",
     "depends": [

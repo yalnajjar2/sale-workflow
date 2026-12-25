@@ -8,7 +8,6 @@
     "category": "Sales Management",
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_automatic_workflow", "queue_job"],
     "data": ["data/queue_job_data.xml"],
 }

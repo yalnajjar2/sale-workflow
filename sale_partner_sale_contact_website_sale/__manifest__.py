@@ -6,7 +6,6 @@
     "summary": "Apply the sale contact auto-switch to eCommerce orders",
     "version": "19.0.1.0.0",
     "category": "Sales Management",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "LGPL-3",
     "application": False,

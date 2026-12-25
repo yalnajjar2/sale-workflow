@@ -8,7 +8,6 @@
     "version": "19.0.1.0.2",
     "category": "Generic Modules/Sale",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale", "base_exception"],
     "license": "AGPL-3",
     "data": [

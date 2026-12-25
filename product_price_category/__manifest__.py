@@ -11,7 +11,6 @@
     "license": "AGPL-3",
     "category": "Product",
     "depends": ["sale_stock"],
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "data": [
         "security/ir.model.access.csv",
         "views/product_pricelist.xml",

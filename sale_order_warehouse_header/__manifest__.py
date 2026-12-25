@@ -13,7 +13,6 @@
     "license": "AGPL-3",
     "version": "19.0.1.0.0",
     "category": "Inventory/Purchase",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": [
         "sale_stock",
     ],

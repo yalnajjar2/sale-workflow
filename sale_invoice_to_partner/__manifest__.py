@@ -7,7 +7,6 @@
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "LGPL-3",
     "category": "Sales/Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Set on a customer a separate partner in charge of receiving "
     "and paying its invoices, used as the invoice address on sales orders.",
     "depends": [

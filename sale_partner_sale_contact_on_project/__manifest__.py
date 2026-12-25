@@ -6,7 +6,6 @@
     "summary": "Propagate sale contact from sale orders to projects",
     "version": "19.0.1.0.0",
     "category": "Sales Management",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "license": "LGPL-3",

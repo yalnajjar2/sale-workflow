@@ -12,6 +12,5 @@
     "summary": "Add shipping amounts on sale order",
     "depends": ["sale", "delivery"],
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "installable": True,
 }

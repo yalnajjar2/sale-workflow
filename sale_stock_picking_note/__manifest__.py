@@ -7,7 +7,6 @@
     "summary": "Add picking note in sale and purchase order",
     "version": "19.0.1.0.1",
     "category": "Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",

@@ -7,7 +7,6 @@
     "version": "19.0.1.0.0",
     "development_status": "Beta",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales Management",
     "license": "AGPL-3",
     "depends": ["product_customerinfo_sale", "sale_elaboration"],

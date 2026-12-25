@@ -5,7 +5,6 @@
     "name": "Sale Order Tags",
     "summary": """Adds Tags to Sales Orders.""",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sale",
     "version": "19.0.1.0.0",
     "license": "AGPL-3",

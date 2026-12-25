@@ -5,7 +5,6 @@
     "summary": "Allows to apply fixed amount discounts in sales orders.",
     "version": "19.0.1.0.2",
     "category": "Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "application": False,

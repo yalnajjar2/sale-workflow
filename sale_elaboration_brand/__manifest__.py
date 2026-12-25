@@ -5,7 +5,6 @@
     "summary": "Show product brand in sale elaboration report",
     "version": "19.0.1.0.0",
     "category": "Sale",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",

@@ -8,7 +8,6 @@
     "category": "Sales Management",
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": [
         "sale_order_line_date",
         "sale_stock_reference_by_line",  # ex. sale_procurement_group_by_line

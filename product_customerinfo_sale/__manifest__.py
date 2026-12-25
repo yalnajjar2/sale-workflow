@@ -8,7 +8,6 @@
     "summary": "Loads in every sale order line the customer code defined "
     "in the product",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales Management",
     "license": "AGPL-3",
     "depends": ["sale", "product_customerinfo"],

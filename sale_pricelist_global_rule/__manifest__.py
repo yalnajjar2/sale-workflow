@@ -4,7 +4,6 @@
     "summary": "Apply a global rule to all sale order",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "category": "Sales Management",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": ["views/product_pricelist_item_views.xml", "views/sale_order_views.xml"],
     "installable": True,

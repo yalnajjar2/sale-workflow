@@ -8,7 +8,6 @@
     "license": "AGPL-3",
     "summary": "Set the customer preferred incoterm on each sales order",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_stock"],
     "data": ["views/res_partner.xml", "views/sale_order.xml"],
     "installable": True,

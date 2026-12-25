@@ -7,7 +7,6 @@
     "version": "19.0.1.0.0",
     "development_status": "Beta",
     "category": "Appointments",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",
