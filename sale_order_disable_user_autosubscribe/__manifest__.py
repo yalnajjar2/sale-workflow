@@ -6,7 +6,6 @@
     "summary": "Remove the salesperson from autosubscribed sale followers",
     "version": "19.0.1.0.0",
     "category": "Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "installable": True,

@@ -15,7 +15,6 @@
     "category": "Warehouse",
     "license": "AGPL-3",
     "development_status": "Production/Stable",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale_stock"],
     "installable": True,
 }

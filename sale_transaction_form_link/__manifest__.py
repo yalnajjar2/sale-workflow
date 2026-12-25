@@ -8,7 +8,6 @@
     "version": "19.0.1.1.0",
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "maintainers": ["yalnajjar2"],
     "depends": [
         "payment",

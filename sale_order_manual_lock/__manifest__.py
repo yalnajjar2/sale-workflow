@@ -8,7 +8,6 @@
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": [
         "views/sale_order_views.xml",

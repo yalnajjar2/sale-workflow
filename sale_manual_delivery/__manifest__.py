@@ -6,7 +6,6 @@
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "version": "19.0.1.0.0",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Create your deliveries manually",
     "depends": [
         "stock_delivery",

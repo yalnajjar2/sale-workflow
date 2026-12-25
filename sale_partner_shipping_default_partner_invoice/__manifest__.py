@@ -4,7 +4,6 @@
     "name": "Sale Partner Shipping Default Partner Invoice",
     "summary": "Set invoice address based on shipping address for sales orders",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "version": "19.0.1.0.0",
     "license": "AGPL-3",

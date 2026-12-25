@@ -6,7 +6,6 @@
     "version": "19.0.1.0.2",
     "development_status": "Beta",
     "category": "Operations/Inventory/Delivery",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
     "license": "AGPL-3",

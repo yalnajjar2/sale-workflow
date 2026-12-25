@@ -4,7 +4,6 @@
     "summary": "Track the source and provenance of sale order line prices",
     "category": "Sales",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "license": "AGPL-3",
     "depends": ["sale"],
     "data": [

@@ -4,7 +4,6 @@
     "name": "Sale Order Approval Block",
     "version": "19.0.1.0.0",
     "category": "Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Block sale orders with approval reasons",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",

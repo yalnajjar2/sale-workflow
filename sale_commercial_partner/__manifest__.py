@@ -9,7 +9,6 @@
     "development_status": "Production/Stable",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "maintainers": ["yalnajjar2"],
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "category": "Sales",
     "license": "AGPL-3",
     "contributors": ["Serpent Consulting Services Pvt. Ltd. <support@serpentcs.com>"],

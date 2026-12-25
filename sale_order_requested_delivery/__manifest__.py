@@ -12,7 +12,6 @@
         to both the `sale.order` and `sale.order.line` models.
     """,
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "depends": ["sale"],
     "data": ["views/sale_order.xml"],
     "installable": True,

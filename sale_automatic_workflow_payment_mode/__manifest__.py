@@ -8,7 +8,6 @@
     "license": "AGPL-3",
     "category": "Sales Management",
     "depends": ["sale_automatic_workflow", "account_payment_sale"],  # oca/bank-payment
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "data": [
         "views/account_payment_mode_views.xml",
     ],

@@ -6,7 +6,6 @@
     "license": "AGPL-3",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "version": "19.0.1.0.0",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "summary": "Allows define a BOM in the sales lines.",
     "depends": ["sale_mrp"],
     "data": [

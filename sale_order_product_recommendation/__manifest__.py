@@ -6,7 +6,6 @@
     "summary": "Recommend products to sell to customer based on history",
     "version": "19.0.1.1.2",
     "category": "Sales",
-    "website": "https://github.com/yalnajjar2/sale-workflow",
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "application": False,
