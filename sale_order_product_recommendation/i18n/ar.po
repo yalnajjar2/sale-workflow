@@ -395,10 +395,12 @@ msgstr "ستفقد أي تغييرات أجريتها. هل أنت متأكد؟"
 msgid "times -"
 msgstr "مرات -"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_product_recommendation
+#: model:ir.module.module,shortdesc:base.module_sale_order_product_recommendation
 msgid "Sale Order Product Recommendation"
 msgstr "التوصية بمنتجات أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_product_recommendation
+#: model:ir.module.module,summary:base.module_sale_order_product_recommendation
 msgid "Recommend products to sell to customer based on history"
 msgstr "التوصية بمنتجات لبيعها للعميل استناداً إلى السجل"

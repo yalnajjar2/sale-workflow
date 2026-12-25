@@ -65,11 +65,13 @@ msgstr "أمر مبيعات"
 msgid "Sales Orders"
 msgstr "أوامر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: product_form_sale_link
+#: model:ir.module.module,shortdesc:base.module_product_form_sale_link
 msgid "Product Form Sale Link"
 msgstr "رابط البيع في نموذج المنتج"
 
-#: model:ir.module.module,summary:0
+#. module: product_form_sale_link
+#: model:ir.module.module,summary:base.module_product_form_sale_link
 msgid ""
 "\n"
 "        Adds a button on product forms to access Sale Lines"

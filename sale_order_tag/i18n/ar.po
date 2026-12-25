@@ -79,10 +79,7 @@ msgid "Sale Order Tag"
 msgstr "وسم أمر البيع"
 
 #. module: sale_order_tag
-#: model:ir.actions.act_window,name:sale_order_tag.sale_order_tag_action
-#: model:ir.model.fields,field_description:sale_order_tag.field_sale_order__so_tag_ids
-#: model:ir.ui.menu,name:sale_order_tag.sale_order_tag_menu
-#: model_terms:ir.ui.view,arch_db:sale_order_tag.sale_order_tag_form_view
+#: model:ir.module.module,shortdesc:base.module_sale_order_tag
 msgid "Sale Order Tags"
 msgstr "وسوم أمر البيع"
 
@@ -111,6 +108,7 @@ msgstr "اسم علامة التصنيف مستخدم بالفعل!"
 msgid "tag..."
 msgstr "وسم..."
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_tag
+#: model:ir.module.module,summary:base.module_sale_order_tag
 msgid "Adds Tags to Sales Orders."
 msgstr "تضيف وسوماً إلى أوامر البيع."

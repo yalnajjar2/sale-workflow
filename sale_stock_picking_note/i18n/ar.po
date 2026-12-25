@@ -121,10 +121,12 @@ msgstr ""
 msgid "Transfer"
 msgstr "تحويل"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_stock_picking_note
+#: model:ir.module.module,shortdesc:base.module_sale_stock_picking_note
 msgid "Sale Stock Picking Note"
 msgstr "ملاحظة انتقاء بيع المخزون"
 
-#: model:ir.module.module,summary:0
+#. module: sale_stock_picking_note
+#: model:ir.module.module,summary:base.module_sale_stock_picking_note
 msgid "Add picking note in sale and purchase order"
 msgstr "إضافة ملاحظة الاستلام في أمر البيع وأمر الشراء"

@@ -90,10 +90,12 @@ msgstr "الجزء غير الخاضع للضريبة من مبلغ البند"
 msgid "Untaxed portion of the shipping amount"
 msgstr "الجزء غير الخاضع للضريبة من مبلغ الشحن"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_shipping_info_helper
+#: model:ir.module.module,shortdesc:base.module_sale_shipping_info_helper
 msgid "Sale shipping info helper"
 msgstr "مساعد معلومات شحن البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_shipping_info_helper
+#: model:ir.module.module,summary:base.module_sale_shipping_info_helper
 msgid "Add shipping amounts on sale order"
 msgstr "إضافة مبالغ الشحن في أمر البيع"

@@ -146,6 +146,7 @@ msgstr "لا يمكنك تأكيد أمر البيع بدون مرجع العم�
 msgid "You can not confirm sale order without Sale Documentation."
 msgstr "لا يمكنك تأكيد أمر البيع بدون وثائق البيع."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_require_po_doc
+#: model:ir.module.module,shortdesc:base.module_sale_require_po_doc
 msgid "Sale Orders Require PO or Sales Documentation"
 msgstr "أوامر البيع تتطلب أمر شراء أو مستندات بيع"

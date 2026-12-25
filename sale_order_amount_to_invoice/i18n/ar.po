@@ -46,10 +46,12 @@ msgstr "بانتظار الفوترة"
 msgid "Untaxed Amount To Invoice"
 msgstr "المبلغ المُراد فوترته غير الشامل للضريبة"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_amount_to_invoice
+#: model:ir.module.module,shortdesc:base.module_sale_order_amount_to_invoice
 msgid "Sale Order Amount to Invoice"
 msgstr "مبلغ أمر البيع المراد فوترته"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_amount_to_invoice
+#: model:ir.module.module,summary:base.module_sale_order_amount_to_invoice
 msgid "Show total amount to invoice in quotations/sales orders "
 msgstr "إظهار إجمالي المبلغ المطلوب فوترته في عروض الأسعار/أوامر البيع"

@@ -241,11 +241,7 @@ msgid "Sale Effective Pricelist"
 msgstr "قائمة أسعار البيع الفعلية"
 
 #. module: sale_order_type
-#: model:ir.model.fields,field_description:sale_order_type.field_account_invoice_report__sale_type_id
-#: model:ir.model.fields,field_description:sale_order_type.field_res_partner__sale_type
-#: model:ir.model.fields,field_description:sale_order_type.field_res_users__sale_type
-#: model_terms:ir.ui.view,arch_db:sale_order_type.view_account_invoice_report_search
-#: model_terms:ir.ui.view,arch_db:sale_order_type.view_order_product_search
+#: model:ir.module.module,shortdesc:base.module_sale_order_type
 msgid "Sale Order Type"
 msgstr "نوع أمر البيع"
 

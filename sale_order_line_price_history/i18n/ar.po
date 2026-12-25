@@ -165,7 +165,7 @@ msgid "Sale order line"
 msgstr "سطر أمر البيع"
 
 #. module: sale_order_line_price_history
-#: model:ir.model,name:sale_order_line_price_history.model_sale_order_line_price_history
+#: model:ir.module.module,shortdesc:base.module_sale_order_line_price_history
 msgid "Sale order line price history"
 msgstr "سجل أسعار بند أمر البيع"
 

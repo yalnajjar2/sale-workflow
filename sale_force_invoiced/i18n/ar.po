@@ -57,10 +57,12 @@ msgstr ""
 "عند تعيين هذا الحقل، سيُعتبر أمر البيع مفوتراً بالكامل، حتى عندما تكون هناك "
 "كميات مطلوبة أو مسلّمة بانتظار الفوترة."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_force_invoiced
+#: model:ir.module.module,shortdesc:base.module_sale_force_invoiced
 msgid "Sale Force Invoiced"
 msgstr "فرض حالة فوترة البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_force_invoiced
+#: model:ir.module.module,summary:base.module_sale_force_invoiced
 msgid "Allows to force the invoice status of the sales order to Invoiced"
 msgstr "يسمح بفرض حالة فوترة أمر البيع إلى «تمت الفوترة»"

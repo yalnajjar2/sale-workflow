@@ -77,6 +77,7 @@ msgid ""
 msgstr ""
 "لا يمكنك إلغاء أمر البيع: %(so_name)s لأنه يحتوي على تحويلات منجزة بالفعل."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_cancel_restrict
+#: model:ir.module.module,shortdesc:base.module_sale_cancel_restrict
 msgid "Sale Cancel Restrict"
 msgstr "تقييد إلغاء البيع"

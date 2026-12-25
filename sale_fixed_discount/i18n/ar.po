@@ -70,10 +70,12 @@ msgstr ""
 "الخصم الثابت %(fixed)s لا يطابق الخصم المحسوب %(discount)s %%.يرجى تصحيح أحد"
 " الخصمين."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_fixed_discount
+#: model:ir.module.module,shortdesc:base.module_sale_fixed_discount
 msgid "Sale Fixed Discount"
 msgstr "الخصم الثابت للبيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_fixed_discount
+#: model:ir.module.module,summary:base.module_sale_fixed_discount
 msgid "Allows to apply fixed amount discounts in sales orders."
 msgstr "يسمح بتطبيق خصومات بمبلغ ثابت في أوامر البيع."

@@ -66,10 +66,12 @@ msgstr "سيكون للمستخدم حق الوصول إلى مستندات فر
 msgid "User: Team Documents Only"
 msgstr "المستخدم: مستندات الفريق فقط"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sales_team_security
+#: model:ir.module.module,shortdesc:base.module_sales_team_security
 msgid "Sales documents permissions by channels (teams)"
 msgstr "أذونات مستندات المبيعات حسب القنوات (الفرق)"
 
-#: model:ir.module.module,summary:0
+#. module: sales_team_security
+#: model:ir.module.module,summary:base.module_sales_team_security
 msgid "New group for seeing only sales channel's documents"
 msgstr "مجموعة جديدة لرؤية مستندات قناة البيع فقط"

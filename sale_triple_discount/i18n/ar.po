@@ -117,10 +117,12 @@ msgstr ""
 msgid "Total Disc (%)"
 msgstr "إجمالي الخصم (%)"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_triple_discount
+#: model:ir.module.module,shortdesc:base.module_sale_triple_discount
 msgid "Sale Triple Discount"
 msgstr "الخصم الثلاثي في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_triple_discount
+#: model:ir.module.module,summary:base.module_sale_triple_discount
 msgid "Manage triple discount on sale order lines"
 msgstr "إدارة الخصم الثلاثي في سطور أمر البيع"

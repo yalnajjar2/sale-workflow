@@ -120,10 +120,12 @@ msgstr ""
 "يجب أن تكون قيمة الحقل 'إلغاء عروض الأسعار منتهية الصلاحية تلقائياً بعد' "
 "موجبة أو 0."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_validity_auto_cancel
+#: model:ir.module.module,shortdesc:base.module_sale_validity_auto_cancel
 msgid "Sale Validity Auto-Cancel"
 msgstr "الإلغاء التلقائي عند انتهاء صلاحية البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_validity_auto_cancel
+#: model:ir.module.module,summary:base.module_sale_validity_auto_cancel
 msgid "Automatically cancel quotations after validity period."
 msgstr "إلغاء عروض الأسعار تلقائياً بعد انتهاء فترة الصلاحية."

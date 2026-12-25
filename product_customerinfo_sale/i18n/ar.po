@@ -41,11 +41,13 @@ msgstr "رمز المنتج لدى العميل"
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: product_customerinfo_sale
+#: model:ir.module.module,shortdesc:base.module_product_customerinfo_sale
 msgid "Product customer info sale"
 msgstr "بيع معلومات عميل المنتج"
 
-#: model:ir.module.module,summary:0
+#. module: product_customerinfo_sale
+#: model:ir.module.module,summary:base.module_product_customerinfo_sale
 msgid ""
 "Loads in every sale order line the customer code defined in the product"
 msgstr "يحمّل في كل سطر من سطور أمر البيع رمز العميل المعرّف في المنتج"

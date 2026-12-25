@@ -103,7 +103,7 @@ msgid "Product"
 msgstr "المنتج"
 
 #. module: product_price_category
-#: model:ir.model,name:product_price_category.model_product_price_category
+#: model:ir.module.module,shortdesc:base.module_product_price_category
 msgid "Product Price Category"
 msgstr "فئة سعر المنتج"
 
@@ -116,7 +116,8 @@ msgstr ""
 "حدّد فئة سعر للمنتج إذا كانت هذه القاعدة تنطبق على فئة سعر واحدة فقط. اتركه "
 "فارغاً بخلاف ذلك."
 
-#: model:ir.module.module,summary:0
+#. module: product_price_category
+#: model:ir.module.module,summary:base.module_product_price_category
 msgid ""
 "Add Price Category field on product and allow to apply a pricelist on this "
 "field."

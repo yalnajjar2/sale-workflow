@@ -66,10 +66,12 @@ msgstr "أمر البيع"
 msgid "The default incoterm for new sales orders for this customer."
 msgstr "الإنكوترم الافتراضي لأوامر البيع الجديدة لهذا العميل."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_partner_incoterm
+#: model:ir.module.module,shortdesc:base.module_sale_partner_incoterm
 msgid "Default sales incoterm per partner"
 msgstr "شرط التسليم التجاري الافتراضي للمبيعات لكل شريك"
 
-#: model:ir.module.module,summary:0
+#. module: sale_partner_incoterm
+#: model:ir.module.module,summary:base.module_sale_partner_incoterm
 msgid "Set the customer preferred incoterm on each sales order"
 msgstr "تعيين شرط التسليم الدولي المفضل للعميل في كل أمر بيع"

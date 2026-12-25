@@ -58,6 +58,7 @@ msgstr "الإجمالي (عملة الشركة)"
 msgid "Total Amount"
 msgstr "المبلغ الإجمالي"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_company_currency
+#: model:ir.module.module,shortdesc:base.module_sale_company_currency
 msgid "Company Currency in Sale Orders"
 msgstr "عملة الشركة في أوامر البيع"

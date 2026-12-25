@@ -192,6 +192,7 @@ msgstr "نموذج معالج لإضافة مجموعة منتجات إلى عر
 msgid "You can use a sale order assigned only to following partner(s): %s"
 msgstr "يمكنك استخدام أمر بيع مُسند فقط إلى الشريك (الشركاء) التاليين: %s"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_product_set
+#: model:ir.module.module,shortdesc:base.module_sale_product_set
 msgid "Sales product set"
 msgstr "مجموعة منتجات المبيعات"

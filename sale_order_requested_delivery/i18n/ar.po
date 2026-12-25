@@ -105,11 +105,13 @@ msgstr "لا يمكن أن تكون بداية فترة التسليم المط�
 msgid "Until %s"
 msgstr "حتى %s"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_requested_delivery
+#: model:ir.module.module,shortdesc:base.module_sale_order_requested_delivery
 msgid "Sale Order Requested Delivery"
 msgstr "التسليم المطلوب لأمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_requested_delivery
+#: model:ir.module.module,summary:base.module_sale_order_requested_delivery
 msgid ""
 "\n"
 "        This module adds two new fields\n"

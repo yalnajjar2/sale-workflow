@@ -83,11 +83,13 @@ msgstr "أمر البيع"
 msgid "Sign &amp; Pay"
 msgstr "قم بالتوقيع والدفع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: portal_sale_confirm_require_login
+#: model:ir.module.module,shortdesc:base.module_portal_sale_confirm_require_login
 msgid "Portal Sale Confirm Require Login"
 msgstr "تأكيد البيع من البوابة يتطلب تسجيل الدخول"
 
-#: model:ir.module.module,summary:0
+#. module: portal_sale_confirm_require_login
+#: model:ir.module.module,summary:base.module_portal_sale_confirm_require_login
 msgid ""
 "Force login/signup to access quotations via token and require partner "
 "information completion before confirming from the portal"

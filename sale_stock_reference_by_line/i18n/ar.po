@@ -42,11 +42,13 @@ msgstr "بند أمر المبيعات"
 msgid "Stock Move"
 msgstr "حركة المخزون"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_stock_reference_by_line
+#: model:ir.module.module,shortdesc:base.module_sale_stock_reference_by_line
 msgid "Sale Stock Reference by Line"
 msgstr "مرجع بيع المخزون حسب السطر"
 
-#: model:ir.module.module,summary:0
+#. module: sale_stock_reference_by_line
+#: model:ir.module.module,summary:base.module_sale_stock_reference_by_line
 msgid ""
 "Base module for definition of stock references creation rules for Sale order"
 msgstr "وحدة أساسية لتعريف قواعد إنشاء مراجع المخزون لأمر البيع"

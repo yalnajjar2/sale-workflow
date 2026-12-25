@@ -247,10 +247,12 @@ msgstr ""
 "يجب أن يكون مبلغ الدفعة المقدمة موجباً دائماً. يرجى استخدام نوع الدفع "
 "للإشارة إلى ما إذا كان دفعاً وارداً أم صادراً."
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_advance_payment
+#: model:ir.module.module,shortdesc:base.module_sale_advance_payment
 msgid "Sale Advance Payment"
 msgstr "الدفعة المقدمة للبيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_advance_payment
+#: model:ir.module.module,summary:base.module_sale_advance_payment
 msgid "Allow to add advance payments on sales and then use them on invoices"
 msgstr "السماح بإضافة دفعات مقدمة في المبيعات ثم استخدامها في الفواتير"

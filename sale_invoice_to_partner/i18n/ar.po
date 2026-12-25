@@ -61,11 +61,13 @@ msgstr "الفوترة إلى"
 msgid "Sales Order"
 msgstr "أمر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_invoice_to_partner
+#: model:ir.module.module,shortdesc:base.module_sale_invoice_to_partner
 msgid "Sale Invoice To Partner"
 msgstr "فاتورة البيع إلى شريك"
 
-#: model:ir.module.module,summary:0
+#. module: sale_invoice_to_partner
+#: model:ir.module.module,summary:base.module_sale_invoice_to_partner
 msgid ""
 "Set on a customer a separate partner in charge of receiving and paying its "
 "invoices, used as the invoice address on sales orders."

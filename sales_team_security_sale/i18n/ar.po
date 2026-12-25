@@ -13,10 +13,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sales_team_security_sale
+#: model:ir.module.module,shortdesc:base.module_sales_team_security_sale
 msgid "Sale documents permissions by teams"
 msgstr "أذونات مستندات البيع حسب الفرق"
 
-#: model:ir.module.module,summary:0
+#. module: sales_team_security_sale
+#: model:ir.module.module,summary:base.module_sales_team_security_sale
 msgid "Integrates sales_team_security with sale"
 msgstr "يدمج sales_team_security مع المبيعات"

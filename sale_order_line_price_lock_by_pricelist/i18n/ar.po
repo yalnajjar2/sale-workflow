@@ -101,10 +101,12 @@ msgstr ""
 "سيجعل هذا العلم سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة "
 "الأسعار"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.module.module,shortdesc:base.module_sale_order_line_price_lock_by_pricelist
 msgid "Sale line locking by pricelist"
 msgstr "قفل سطر البيع حسب قائمة الأسعار"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_line_price_lock_by_pricelist
+#: model:ir.module.module,summary:base.module_sale_order_line_price_lock_by_pricelist
 msgid "Lock price or discount edition depending on pricelist items"
 msgstr "قفل تحرير السعر أو الخصم حسب بنود قائمة الأسعار"

@@ -145,10 +145,12 @@ msgstr "اكتب لإيجاد منتج..."
 msgid "UoM"
 msgstr "وحدة القياس"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_line_input
+#: model:ir.module.module,shortdesc:base.module_sale_order_line_input
 msgid "Sale Order Line Input"
 msgstr "إدخال سطر أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_line_input
+#: model:ir.module.module,summary:base.module_sale_order_line_input
 msgid "Search, create or modify directly sale order lines"
 msgstr "البحث في سطور أمر البيع أو إنشاؤها أو تعديلها مباشرة"

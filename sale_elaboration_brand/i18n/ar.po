@@ -40,10 +40,12 @@ msgstr "اختر علامة تجارية لهذا المنتج"
 msgid "Stock Move"
 msgstr "حركة المخزون"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_elaboration_brand
+#: model:ir.module.module,shortdesc:base.module_sale_elaboration_brand
 msgid "Product brand in sale elaboration report"
 msgstr "العلامة التجارية للمنتج في تقرير التجهيز للبيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_elaboration_brand
+#: model:ir.module.module,summary:base.module_sale_elaboration_brand
 msgid "Show product brand in sale elaboration report"
 msgstr "إظهار العلامة التجارية للمنتج في تقرير تفصيل البيع"

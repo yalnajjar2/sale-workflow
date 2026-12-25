@@ -40,11 +40,13 @@ msgstr "أمر البيع"
 msgid "Transactions"
 msgstr "المعاملات"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_transaction_form_link
+#: model:ir.module.module,shortdesc:base.module_sale_transaction_form_link
 msgid "Sale Transaction Form Link"
 msgstr "رابط نموذج معاملة البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_transaction_form_link
+#: model:ir.module.module,summary:base.module_sale_transaction_form_link
 msgid ""
 "\n"
 "        Allows to display a link to payment transactions on Sale Order form view."

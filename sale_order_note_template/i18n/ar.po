@@ -99,11 +99,13 @@ msgstr "قالب الشروط والأحكام"
 msgid "Terms template"
 msgstr "قالب الشروط"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_note_template
+#: model:ir.module.module,shortdesc:base.module_sale_order_note_template
 msgid "Sale Orders Terms and conditions Templates"
 msgstr "قوالب شروط وأحكام أوامر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_note_template
+#: model:ir.module.module,summary:base.module_sale_order_note_template
 msgid ""
 "Add sale orders terms and conditions template that can be used to quickly "
 "fullfill sale order terms and conditions"

@@ -13,10 +13,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_order_show_full_address
+#: model:ir.module.module,shortdesc:base.module_sale_order_show_full_address
 msgid "Sale Order Show Full Address"
 msgstr "إظهار العنوان الكامل في أمر البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_order_show_full_address
+#: model:ir.module.module,summary:base.module_sale_order_show_full_address
 msgid "Show the complete invoice and delivery addresses on sales orders"
 msgstr "إظهار عناوين الفاتورة والتسليم الكاملة في أوامر البيع"

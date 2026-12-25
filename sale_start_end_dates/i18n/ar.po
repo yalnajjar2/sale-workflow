@@ -139,10 +139,12 @@ msgstr ""
 msgid "Wrong number of days"
 msgstr "عدد أيام غير صحيح"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_start_end_dates
+#: model:ir.module.module,shortdesc:base.module_sale_start_end_dates
 msgid "Sale Start End Dates"
 msgstr "تاريخا البدء والانتهاء في البيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_start_end_dates
+#: model:ir.module.module,summary:base.module_sale_start_end_dates
 msgid "Adds start date and end date on sale order lines"
 msgstr "تضيف تاريخ البدء وتاريخ الانتهاء في سطور أمر البيع"

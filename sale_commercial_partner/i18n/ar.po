@@ -42,10 +42,12 @@ msgstr "كيان الفاتورة"
 msgid "Sales Order"
 msgstr "أمر البيع"
 
-#: model:ir.module.module,shortdesc:0
+#. module: sale_commercial_partner
+#: model:ir.module.module,shortdesc:base.module_sale_commercial_partner
 msgid "Sale Commercial Partner"
 msgstr "الشريك التجاري للبيع"
 
-#: model:ir.module.module,summary:0
+#. module: sale_commercial_partner
+#: model:ir.module.module,summary:base.module_sale_commercial_partner
 msgid "Add stored related field 'Commercial Entity' on sale orders"
 msgstr "إضافة حقل مرتبط مخزّن «الكيان التجاري» في أوامر البيع"
