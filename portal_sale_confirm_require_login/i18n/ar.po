@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: portal_sale_confirm_require_login
 #: model_terms:ir.ui.view,arch_db:portal_sale_confirm_require_login.sale_order_portal_template
 msgid "Accept &amp; Pay"
@@ -57,8 +56,12 @@ msgstr "المعرف"
 
 #. module: portal_sale_confirm_require_login
 #: model_terms:ir.ui.view,arch_db:portal_sale_confirm_require_login.res_config_settings_view_form_inherit_portal_sale_confirm_require_login
-msgid "If enabled, public users must log in before they can access quotations or orders from portal links."
-msgstr "إذا تم التفعيل، يجب على المستخدمين العموميين تسجيل الدخول قبل أن يتمكنوا من الوصول إلى عروض الأسعار أو الطلبات من روابط البوابة."
+msgid ""
+"If enabled, public users must log in before they can access quotations or "
+"orders from portal links."
+msgstr ""
+"إذا تم التفعيل، يجب على المستخدمين العموميين تسجيل الدخول قبل أن يتمكنوا من "
+"الوصول إلى عروض الأسعار أو الطلبات من روابط البوابة."
 
 #. module: portal_sale_confirm_require_login
 #: model_terms:ir.ui.view,arch_db:portal_sale_confirm_require_login.sale_order_portal_template
@@ -79,3 +82,15 @@ msgstr "أمر البيع"
 #: model_terms:ir.ui.view,arch_db:portal_sale_confirm_require_login.sale_order_portal_template
 msgid "Sign &amp; Pay"
 msgstr "قم بالتوقيع والدفع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Portal Sale Confirm Require Login"
+msgstr "تأكيد البيع من البوابة يتطلب تسجيل الدخول"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Force login/signup to access quotations via token and require partner "
+"information completion before confirming from the portal"
+msgstr ""
+"فرض تسجيل الدخول/إنشاء حساب للوصول إلى عروض الأسعار عبر رمز ومطالبة الشريك "
+"بإكمال معلوماته قبل التأكيد من البوابة"

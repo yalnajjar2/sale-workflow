@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_invoice_plan
 #: model:ir.model.fields.selection,name:sale_invoice_plan.selection__sale_invoice_plan__invoice_type__advance
 msgid "Advance"
@@ -446,3 +445,7 @@ msgstr "⇒ إنشاء خطة فوترة"
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_order_form_invoice_plan
 msgid "⇒ Remove Invoice Plan"
 msgstr "⇒ إزالة خطة الفوترة"
+
+#: model:ir.module.module,summary:0
+msgid "Add to sales order, ability to manage future invoice plan"
+msgstr "إضافة إمكانية إدارة خطة فوترة مستقبلية إلى أمر البيع"

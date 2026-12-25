@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_smartbutton
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_search_view
 msgid "Cancelled"
@@ -112,3 +111,11 @@ msgstr "الحالة"
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_list_view
 msgid "Total"
 msgstr "الإجمالي"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Smart Button"
+msgstr "الزر الذكي لسطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Access, search and edit sale order lines from a smart button"
+msgstr "الوصول إلى سطور أمر البيع والبحث فيها وتحريرها من زر ذكي"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_discount_display_amount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.sale_discount_display_amount_document
 msgid "<strong>Discount</strong>"
@@ -78,7 +77,8 @@ msgstr "المعرف"
 
 #. module: sale_discount_display_amount
 #: model_terms:ir.ui.view,arch_db:sale_discount_display_amount.res_config_settings_view_form_display_discount_with_tax
-msgid "OFF = Shows the Discount without TAX<br/>ON = Shows the Discount with TAX"
+msgid ""
+"OFF = Shows the Discount without TAX<br/>ON = Shows the Discount with TAX"
 msgstr "OFF = يُظهر الخصم دون الضريبة<br/>ON = يُظهر الخصم مع الضريبة"
 
 #. module: sale_discount_display_amount
@@ -123,3 +123,16 @@ msgstr "المجموع الفرعي دون خصم"
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order_line__price_total_no_discount
 msgid "Total Without Discount"
 msgstr "الإجمالي دون خصم"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Discount Display Amount"
+msgstr "عرض مبلغ خصم البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        This addon intends to display the amount of the discount computed on\n"
+"        sale_order_line and sale_order level"
+msgstr ""
+"تهدف هذه الإضافة إلى عرض مبلغ الخصم المحسوب على مستوى سطر أمر البيع وأمر "
+"البيع"

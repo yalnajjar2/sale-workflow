@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_substate
 #: model:mail.template,body_html:sale_substate.mail_template_data_sale_substate_wait_docs
 msgid ""
@@ -180,3 +179,7 @@ msgstr "الحالة الفرعية"
 #: model:mail.template,name:sale_substate.mail_template_data_sale_substate_wait_docs
 msgid "Waiting for legal documents"
 msgstr "في انتظار المستندات القانونية"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Sub State"
+msgstr "الحالة الفرعية للبيع"

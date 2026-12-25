@@ -15,8 +15,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_warehouse_header
 #: model_terms:ir.ui.view,arch_db:sale_order_warehouse_header.view_sales_order_filter_inherit_warehouse_header
 msgid "Warehouse"
 msgstr "المستودع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Warehouse Header"
+msgstr "مستودع أمر البيع في الترويسة"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        Moves warehouse field in sales orders form to header,\n"
+"        so it becomes more accessible.\n"
+"            Improvements in the search view:\n"
+"            - Filter by warehouse.\n"
+"            - Group by warehouse.\n"
+"    "
+msgstr ""
+"ينقل حقل المستودع في نموذج أوامر البيع إلى الترويسة ليصبح الوصول إليه أسهل. "
+"تحسينات في عرض البحث: - التصفية حسب المستودع. - التجميع حسب المستودع."

@@ -15,12 +15,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_split_strategy
 #. odoo-python
 #: code:addons/sale_order_split_strategy/models/sale_order.py:0
-msgid "Cannot split order %(order_name)s according to its strategy because there are no matching lines"
-msgstr "لا يمكن تقسيم الأمر %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد سطور مطابقة"
+msgid ""
+"Cannot split order %(order_name)s according to its strategy because there "
+"are no matching lines"
+msgstr ""
+"لا يمكن تقسيم الأمر %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد سطور "
+"مطابقة"
 
 #. module: sale_order_split_strategy
 #. odoo-python
@@ -176,8 +179,12 @@ msgstr "تم إنشاء أمر البيع هذا بعد تقسيم سطور من
 #. module: sale_order_split_strategy
 #. odoo-python
 #: code:addons/sale_order_split_strategy/models/sale_order.py:0
-msgid "This sale order was not split using strategy %(strategy)s because there would not be any lines left on this order."
-msgstr "لم يتم تقسيم أمر البيع هذا باستخدام الاستراتيجية %(strategy)s لأنه لن تبقى أي سطور في هذا الأمر."
+msgid ""
+"This sale order was not split using strategy %(strategy)s because there "
+"would not be any lines left on this order."
+msgstr ""
+"لم يتم تقسيم أمر البيع هذا باستخدام الاستراتيجية %(strategy)s لأنه لن تبقى "
+"أي سطور في هذا الأمر."
 
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.split_from
@@ -190,3 +197,11 @@ msgstr "الاستراتيجية."
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.split_to
 msgid "using"
 msgstr "باستخدام"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Split Strategy"
+msgstr "استراتيجية تقسيم أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Define strategies to split sales orders"
+msgstr "تعريف استراتيجيات لتقسيم أوامر البيع"

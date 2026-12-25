@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
 msgid "Amount"
@@ -119,12 +118,15 @@ msgstr "بنود أوامر البيع"
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,help:sale_order_line_input.field_sale_order_line__force_company_id
-msgid "Technical field to force company or get it from env user if order don't exist."
+msgid ""
+"Technical field to force company or get it from env user if order don't "
+"exist."
 msgstr "حقل تقني لفرض الشركة أو أخذها من مستخدم البيئة إذا لم يوجد الأمر."
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,help:sale_order_line_input.field_sale_order_line__pricelist_id
-msgid "The pricelist that determined this line's price (if source is Pricelist)."
+msgid ""
+"The pricelist that determined this line's price (if source is Pricelist)."
 msgstr "قائمة الأسعار التي حددت سعر هذا البند (إذا كان المصدر قائمة الأسعار)."
 
 #. module: sale_order_line_input
@@ -142,3 +144,11 @@ msgstr "اكتب لإيجاد منتج..."
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
 msgid "UoM"
 msgstr "وحدة القياس"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Input"
+msgstr "إدخال سطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Search, create or modify directly sale order lines"
+msgstr "البحث في سطور أمر البيع أو إنشاؤها أو تعديلها مباشرة"

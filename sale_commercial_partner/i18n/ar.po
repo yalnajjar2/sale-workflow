@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_commercial_partner
 #: model:ir.model.fields,field_description:sale_commercial_partner.field_sale_order__commercial_partner_id
 #: model_terms:ir.ui.view,arch_db:sale_commercial_partner.sale_report_search
@@ -42,3 +41,11 @@ msgstr "كيان الفاتورة"
 #: model:ir.model,name:sale_commercial_partner.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Commercial Partner"
+msgstr "الشريك التجاري للبيع"
+
+#: model:ir.module.module,summary:0
+msgid "Add stored related field 'Commercial Entity' on sale orders"
+msgstr "إضافة حقل مرتبط مخزّن «الكيان التجاري» في أوامر البيع"

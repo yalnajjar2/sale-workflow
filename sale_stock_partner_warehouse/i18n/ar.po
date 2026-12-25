@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_stock_partner_warehouse
 #: model:ir.model,name:sale_stock_partner_warehouse.model_res_company
 msgid "Companies"
@@ -54,8 +53,12 @@ msgstr "المعرف"
 
 #. module: sale_stock_partner_warehouse
 #: model_terms:ir.ui.view,arch_db:sale_stock_partner_warehouse.res_config_settings_view_form
-msgid "If enabled, the sale order will propose the warehouse from the shipping address, falling back to the customer's warehouse if none is set."
-msgstr "إذا تم تمكينه، سيقترح أمر البيع المستودع من عنوان الشحن، مع الرجوع إلى مستودع العميل إذا لم يتم تعيين أي مستودع."
+msgid ""
+"If enabled, the sale order will propose the warehouse from the shipping "
+"address, falling back to the customer's warehouse if none is set."
+msgstr ""
+"إذا تم تمكينه، سيقترح أمر البيع المستودع من عنوان الشحن، مع الرجوع إلى "
+"مستودع العميل إذا لم يتم تعيين أي مستودع."
 
 #. module: sale_stock_partner_warehouse
 #: model_terms:ir.ui.view,arch_db:sale_stock_partner_warehouse.res_config_settings_view_form
@@ -78,3 +81,12 @@ msgstr "مستودع البيع حسب شحن الشريك"
 #: model:ir.model,name:sale_stock_partner_warehouse.model_sale_order
 msgid "Sales Order"
 msgstr "أمر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "sale stock partner wharehouse"
+msgstr "مستودع شريك بيع المخزون"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Allow to choose by default a warehouse on SO based on a Partner parameter"
+msgstr "السماح باختيار مستودع افتراضياً في أمر البيع بناءً على معامل الشريك"

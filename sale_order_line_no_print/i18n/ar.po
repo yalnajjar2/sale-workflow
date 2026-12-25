@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_no_print
 #: model:ir.model.fields,help:sale_order_line_no_print.field_account_move_line__display_in_report
 msgid "Disable it to hide it in the invoice reports that customer sees"
@@ -67,3 +66,11 @@ msgstr "أمر البيع"
 #: model:ir.model,name:sale_order_line_no_print.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "بند أمر المبيعات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale order line hidden in report"
+msgstr "إخفاء سطر أمر البيع في التقرير"
+
+#: model:ir.module.module,summary:0
+msgid "Hide order lines in reports"
+msgstr "إخفاء سطور الطلب في التقارير"

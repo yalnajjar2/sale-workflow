@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_approval_block_reason__active
 msgid "Active"
@@ -137,3 +136,11 @@ msgid ""
 msgstr ""
 "حُظرت الموافقة،\n"
 "                مع سبب الحظر."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Approval Block"
+msgstr "حظر اعتماد أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Block sale orders with approval reasons"
+msgstr "حظر أوامر البيع بأسباب موافقة"

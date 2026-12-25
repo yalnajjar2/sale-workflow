@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_requested_delivery
 #: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_requested_delivery.field_sale_order_line__display_name
@@ -105,3 +104,18 @@ msgstr "لا يمكن أن تكون بداية فترة التسليم المط�
 #: code:addons/sale_order_requested_delivery/models/sale_order.py:0
 msgid "Until %s"
 msgstr "حتى %s"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Requested Delivery"
+msgstr "التسليم المطلوب لأمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        This module adds two new fields\n"
+"        `requested_delivery_period_start` and `requested_delivery_period_end`\n"
+"        to both the `sale.order` and `sale.order.line` models.\n"
+"    "
+msgstr ""
+"تضيف هذه الوحدة حقلين جديدين `requested_delivery_period_start` "
+"و`requested_delivery_period_end` إلى نموذجي `sale.order` و`sale.order.line`."

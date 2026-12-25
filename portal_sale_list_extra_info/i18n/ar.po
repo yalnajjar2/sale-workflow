@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: portal_sale_list_extra_info
 #: model_terms:ir.ui.view,arch_db:portal_sale_list_extra_info.custom_portal_my_orders
 #: model_terms:ir.ui.view,arch_db:portal_sale_list_extra_info.custom_portal_my_quotations
@@ -27,3 +26,15 @@ msgstr "المبلغ دون الضريبة"
 #: model_terms:ir.ui.view,arch_db:portal_sale_list_extra_info.custom_portal_my_quotations
 msgid "Client Order Ref."
 msgstr "مرجع طلب العميل."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Portal Sale List Extra Info"
+msgstr "معلومات إضافية في قائمة البيع بالبوابة"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"Adds additional fields 'client_order_ref' and 'amount_untaxed' to the portal"
+" view. It also makes it easier to add other fields in the future."
+msgstr ""
+"تضيف حقلين إضافيين 'client_order_ref' و'amount_untaxed' إلى عرض البوابة. كما"
+" تسهّل إضافة حقول أخرى في المستقبل."

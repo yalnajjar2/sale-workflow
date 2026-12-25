@@ -15,12 +15,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_delay
 #: model:ir.model.fields,help:sale_partner_delay.field_res_partner__sale_delay
 #: model:ir.model.fields,help:sale_partner_delay.field_res_users__sale_delay
-msgid "Additional delivery lead time for this customer, in days. This delay will be added to the product's delivery lead time."
-msgstr "مهلة تسليم إضافية لهذا العميل، بالأيام. ستُضاف هذه المهلة إلى مهلة تسليم المنتج."
+msgid ""
+"Additional delivery lead time for this customer, in days. This delay will be"
+" added to the product's delivery lead time."
+msgstr ""
+"مهلة تسليم إضافية لهذا العميل، بالأيام. ستُضاف هذه المهلة إلى مهلة تسليم "
+"المنتج."
 
 #. module: sale_partner_delay
 #: model:ir.model,name:sale_partner_delay.model_res_partner
@@ -59,3 +62,11 @@ msgstr "بند أمر المبيعات"
 #: model_terms:ir.ui.view,arch_db:sale_partner_delay.view_partner_form
 msgid "days"
 msgstr "أيام"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Delay"
+msgstr "مهلة الشريك في البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Add customer-specific delivery lead time"
+msgstr "إضافة مهلة تسليم خاصة بالعميل"

@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_invoice_blocking
 #. odoo-python
 #: code:addons/sale_invoice_blocking/models/sale_order.py:0
@@ -88,3 +87,11 @@ msgstr "أمر البيع"
 #: model:ir.model.constraint,message:sale_invoice_blocking.constraint_invoice_blocking_reason_name_uniq
 msgid "You cannot have two invoice blocking reasons with the same name."
 msgstr "لا يمكنك امتلاك سببين لحظر الفوترة بنفس الاسم."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Invoice Blocking"
+msgstr "حظر فاتورة البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Allow you to block the creation of invoices from a sale order."
+msgstr "يتيح لك حظر إنشاء الفواتير من أمر البيع."

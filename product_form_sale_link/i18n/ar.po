@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: product_form_sale_link
 #: model:ir.model.fields,field_description:product_form_sale_link.field_product_product__display_name
 #: model:ir.model.fields,field_description:product_form_sale_link.field_product_template__display_name
@@ -65,3 +64,13 @@ msgstr "أمر مبيعات"
 #: model_terms:ir.ui.view,arch_db:product_form_sale_link.view_sales_order_line_filter
 msgid "Sales Orders"
 msgstr "أوامر البيع"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Product Form Sale Link"
+msgstr "رابط البيع في نموذج المنتج"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        Adds a button on product forms to access Sale Lines"
+msgstr "يضيف زراً في نماذج المنتجات للوصول إلى سطور البيع"

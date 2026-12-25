@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_manual_delivery
 #: model_terms:ir.ui.view,arch_db:sale_manual_delivery.manual_delivery_wizard_form
 msgid "Cancel"
@@ -115,8 +114,12 @@ msgstr "المعرف"
 #. module: sale_manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_crm_team__manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_sale_order__manual_delivery
-msgid "If enabled, the deliveries are not created at SO confirmation. You need to use the Create Delivery button in order to reserve and ship the goods."
-msgstr "عند التفعيل، لا تُنشأ عمليات التسليم عند تأكيد أمر البيع. يجب استخدام زر إنشاء التسليم لحجز البضائع وشحنها."
+msgid ""
+"If enabled, the deliveries are not created at SO confirmation. You need to "
+"use the Create Delivery button in order to reserve and ship the goods."
+msgstr ""
+"عند التفعيل، لا تُنشأ عمليات التسليم عند تأكيد أمر البيع. يجب استخدام زر "
+"إنشاء التسليم لحجز البضائع وشحنها."
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__write_uid
@@ -234,8 +237,12 @@ msgstr "بند أمر المبيعات"
 
 #. module: sale_manual_delivery
 #: model_terms:ir.ui.view,arch_db:sale_manual_delivery.view_sales_order_undelivered_line_filter
-msgid "Sales Order Lines that are confirmed, done or in exception state and no delivery is created to satisfy them"
-msgstr "بنود أوامر البيع المؤكدة أو المنتهية أو في حالة استثناء ولم يُنشأ تسليم لتلبيتها"
+msgid ""
+"Sales Order Lines that are confirmed, done or in exception state and no "
+"delivery is created to satisfy them"
+msgstr ""
+"بنود أوامر البيع المؤكدة أو المنتهية أو في حالة استثناء ولم يُنشأ تسليم "
+"لتلبيتها"
 
 #. module: sale_manual_delivery
 #: model:ir.model,name:sale_manual_delivery.model_crm_team
@@ -275,11 +282,26 @@ msgstr "المعالج"
 #. module: sale_manual_delivery
 #. odoo-python
 #: code:addons/sale_manual_delivery/wizard/manual_delivery_line.py:0
-msgid "You can not deliver more than the remaining quantity. If you need to do so, please edit the sale order first."
-msgstr "لا يمكنك تسليم أكثر من الكمية المتبقية. إذا احتجت إلى ذلك، عدّل أمر البيع أولاً."
+msgid ""
+"You can not deliver more than the remaining quantity. If you need to do so, "
+"please edit the sale order first."
+msgstr ""
+"لا يمكنك تسليم أكثر من الكمية المتبقية. إذا احتجت إلى ذلك، عدّل أمر البيع "
+"أولاً."
 
 #. module: sale_manual_delivery
 #. odoo-python
 #: code:addons/sale_manual_delivery/models/sale_order.py:0
-msgid "You can only change to/from manual delivery in a quote, not a confirmed order"
-msgstr "لا يمكنك التبديل من/إلى التسليم اليدوي إلا في عرض سعر، وليس في أمر مؤكد"
+msgid ""
+"You can only change to/from manual delivery in a quote, not a confirmed "
+"order"
+msgstr ""
+"لا يمكنك التبديل من/إلى التسليم اليدوي إلا في عرض سعر، وليس في أمر مؤكد"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Manual Delivery"
+msgstr "التسليم اليدوي للبيع"
+
+#: model:ir.module.module,summary:0
+msgid "Create your deliveries manually"
+msgstr "إنشاء عمليات التسليم يدوياً"

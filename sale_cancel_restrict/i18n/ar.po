@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_cancel_restrict
 #: model:ir.model,name:sale_cancel_restrict.model_res_company
 msgid "Companies"
@@ -53,17 +52,31 @@ msgstr "أمر البيع"
 
 #. module: sale_cancel_restrict
 #: model_terms:ir.ui.view,arch_db:sale_cancel_restrict.res_config_settings_view_form_inherit_sale_management
-msgid "When you try to cancel a sales order, if there is some delivery done or an invoice posted will prevent the sales order from being cancelled."
-msgstr "عند محاولة إلغاء أمر بيع، إذا كان هناك تسليم منجز أو فاتورة مرحّلة فسيمنع ذلك إلغاء أمر البيع."
+msgid ""
+"When you try to cancel a sales order, if there is some delivery done or an "
+"invoice posted will prevent the sales order from being cancelled."
+msgstr ""
+"عند محاولة إلغاء أمر بيع، إذا كان هناك تسليم منجز أو فاتورة مرحّلة فسيمنع "
+"ذلك إلغاء أمر البيع."
 
 #. module: sale_cancel_restrict
 #. odoo-python
 #: code:addons/sale_cancel_restrict/models/sale_order.py:0
-msgid "You cannot cancel the SO: %(so_name)s as it has some invoices in draft or posted state. Please cancel them to be able to cancel the SO."
-msgstr "لا يمكنك إلغاء أمر البيع: %(so_name)s لأنه يحتوي على فواتير في حالة مسودة أو مرحّلة. يرجى إلغاؤها لتتمكن من إلغاء أمر البيع."
+msgid ""
+"You cannot cancel the SO: %(so_name)s as it has some invoices in draft or "
+"posted state. Please cancel them to be able to cancel the SO."
+msgstr ""
+"لا يمكنك إلغاء أمر البيع: %(so_name)s لأنه يحتوي على فواتير في حالة مسودة أو"
+" مرحّلة. يرجى إلغاؤها لتتمكن من إلغاء أمر البيع."
 
 #. module: sale_cancel_restrict
 #. odoo-python
 #: code:addons/sale_cancel_restrict/models/sale_order.py:0
-msgid "You cannot cancel the SO: %(so_name)s as it has some transfers already done."
-msgstr "لا يمكنك إلغاء أمر البيع: %(so_name)s لأنه يحتوي على تحويلات منجزة بالفعل."
+msgid ""
+"You cannot cancel the SO: %(so_name)s as it has some transfers already done."
+msgstr ""
+"لا يمكنك إلغاء أمر البيع: %(so_name)s لأنه يحتوي على تحويلات منجزة بالفعل."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Cancel Restrict"
+msgstr "تقييد إلغاء البيع"

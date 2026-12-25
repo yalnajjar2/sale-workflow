@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_automatic_workflow_payment_mode
 #: model:ir.model.fields,field_description:sale_automatic_workflow_payment_mode.field_account_payment_mode__workflow_process_id
 #: model:ir.model.fields,field_description:sale_automatic_workflow_payment_mode.field_sale_order__workflow_process_id
@@ -48,5 +47,12 @@ msgstr "أمر البيع"
 
 #. module: sale_automatic_workflow_payment_mode
 #: model:ir.model,name:sale_automatic_workflow_payment_mode.model_automatic_workflow_job
-msgid "Scheduler that will play automatically the validation of invoices, pickings..."
-msgstr "المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+msgid ""
+"Scheduler that will play automatically the validation of invoices, "
+"pickings..."
+msgstr ""
+"المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Automatic Workflow - Payment Mode"
+msgstr "سير عمل البيع التلقائي - طريقة الدفع"

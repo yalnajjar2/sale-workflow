@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_sequence
 #: model_terms:ir.ui.view,arch_db:sale_order_line_sequence.report_saleorder_document_sequence
 msgid "<strong>#</strong>"
@@ -79,3 +78,11 @@ msgstr "بند أمر المبيعات"
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order_line__sequence
 msgid "Sequence"
 msgstr "تسلسل"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Order Line Sequence"
+msgstr "تسلسل سطر أمر البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Propagates SO line sequence to invoices and stock picking."
+msgstr "ينشر تسلسل سطر أمر البيع إلى الفواتير وعمليات المخزون."

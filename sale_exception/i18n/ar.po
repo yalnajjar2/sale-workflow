@@ -15,16 +15,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid "<strong>There are exceptions blocking the confirmation of this Sale Order:</strong>"
+msgid ""
+"<strong>There are exceptions blocking the confirmation of this Sale "
+"Order:</strong>"
 msgstr "<strong>هناك استثناءات تمنع تأكيد أمر البيع هذا:</strong>"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid "<strong>There are exceptions on this line blocking the confirmation of this quotation:</strong>"
-msgstr "<strong>هناك استثناءات على هذا السطر تمنع تأكيد عرض السعر هذا:</strong>"
+msgid ""
+"<strong>There are exceptions on this line blocking the confirmation of this "
+"quotation:</strong>"
+msgstr ""
+"<strong>هناك استثناءات على هذا السطر تمنع تأكيد عرض السعر هذا:</strong>"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_exception_rule__model
@@ -49,7 +53,9 @@ msgstr "إلغاء"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form
-msgid "Click here to be able to confirm this Sale Orders regardless of the exceptions."
+msgid ""
+"Click here to be able to confirm this Sale Orders regardless of the "
+"exceptions."
 msgstr "انقر هنا لتتمكن من تأكيد أوامر البيع هذه بغض النظر عن الاستثناءات."
 
 #. module: sale_exception
@@ -94,8 +100,12 @@ msgstr "اسم العرض"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.res_config_settings_view_form_sale_exception
-msgid "Display popup at confirm or simply rely on the red alert already visible on top of the order."
-msgstr "عرض نافذة منبثقة عند التأكيد أو الاعتماد ببساطة على التنبيه الأحمر الظاهر بالفعل أعلى الطلب."
+msgid ""
+"Display popup at confirm or simply rely on the red alert already visible on "
+"top of the order."
+msgstr ""
+"عرض نافذة منبثقة عند التأكيد أو الاعتماد ببساطة على التنبيه الأحمر الظاهر "
+"بالفعل أعلى الطلب."
 
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_exception_rule
@@ -235,3 +245,11 @@ msgstr "لدى العميل تحذير بيع في نموذجه"
 #: model:exception.rule,description:sale_exception.exception_product_sale_warning
 msgid "The product has a warning in his form"
 msgstr "لدى المنتج تحذير في نموذجه"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Exception"
+msgstr "استثناء البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Custom exceptions on sale order"
+msgstr "استثناءات مخصصة في أمر البيع"

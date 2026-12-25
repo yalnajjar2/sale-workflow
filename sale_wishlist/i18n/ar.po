@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_wishlist
 #: model:ir.model.fields,field_description:sale_wishlist.field_res_partner__wishlists_count
 #: model:ir.model.fields,field_description:sale_wishlist.field_res_users__wishlists_count
@@ -75,3 +74,13 @@ msgstr "قائمة الأمنيات"
 #: code:addons/sale_wishlist/models/res_partner.py:0
 msgid "Wishlists"
 msgstr "قوائم الأمنيات"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Wishlist"
+msgstr "قائمة أمنيات البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        Handle sale wishlist for partners"
+msgstr "إدارة قائمة أمنيات البيع للشركاء"

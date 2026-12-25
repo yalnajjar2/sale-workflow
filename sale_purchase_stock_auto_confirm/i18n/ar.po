@@ -15,11 +15,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_purchase_stock_auto_confirm
 #: model_terms:ir.ui.view,arch_db:sale_purchase_stock_auto_confirm.res_config_settings_view_form
-msgid "Automatically validate purchase orders created from sales orders using MTO or Dropship rules."
-msgstr "التحقق تلقائياً من أوامر الشراء المنشأة من أوامر البيع باستخدام قواعد MTO أو الشحن المباشر."
+msgid ""
+"Automatically validate purchase orders created from sales orders using MTO "
+"or Dropship rules."
+msgstr ""
+"التحقق تلقائياً من أوامر الشراء المنشأة من أوامر البيع باستخدام قواعد MTO أو"
+" الشحن المباشر."
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model,name:sale_purchase_stock_auto_confirm.model_res_company
@@ -70,5 +73,13 @@ msgstr "أمر البيع"
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model.fields,help:sale_purchase_stock_auto_confirm.field_res_company__purchase_auto_validation
 #: model:ir.model.fields,help:sale_purchase_stock_auto_confirm.field_res_config_settings__purchase_auto_validation
-msgid "When a purchase order is created from a sales order using the MTO or Dropship rule for this company, it will be automatically validated."
-msgstr "عند إنشاء أمر شراء من أمر بيع باستخدام قاعدة MTO أو الشحن المباشر لهذه الشركة، سيتم التحقق منه تلقائياً."
+msgid ""
+"When a purchase order is created from a sales order using the MTO or "
+"Dropship rule for this company, it will be automatically validated."
+msgstr ""
+"عند إنشاء أمر شراء من أمر بيع باستخدام قاعدة MTO أو الشحن المباشر لهذه "
+"الشركة، سيتم التحقق منه تلقائياً."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale purchase stock auto confirm"
+msgstr "التأكيد التلقائي لبيع وشراء المخزون"

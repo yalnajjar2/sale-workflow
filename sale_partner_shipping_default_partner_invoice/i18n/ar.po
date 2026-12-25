@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_partner_shipping_default_partner_invoice
 #: model:ir.model,name:sale_partner_shipping_default_partner_invoice.model_res_partner
 msgid "Contact"
@@ -52,5 +51,17 @@ msgstr "أمر البيع"
 #. module: sale_partner_shipping_default_partner_invoice
 #: model:ir.model.fields,help:sale_partner_shipping_default_partner_invoice.field_res_partner__default_partner_invoice_id
 #: model:ir.model.fields,help:sale_partner_shipping_default_partner_invoice.field_res_users__default_partner_invoice_id
-msgid "The specified partner will be proposed as the invoice address in the sales order when this address is set as the shipping address."
-msgstr "سيُقترح الشريك المحدد كعنوان فوترة في أمر البيع عندما يُعيَّن هذا العنوان كعنوان شحن."
+msgid ""
+"The specified partner will be proposed as the invoice address in the sales "
+"order when this address is set as the shipping address."
+msgstr ""
+"سيُقترح الشريك المحدد كعنوان فوترة في أمر البيع عندما يُعيَّن هذا العنوان "
+"كعنوان شحن."
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Partner Shipping Default Partner Invoice"
+msgstr "فوترة الشريك افتراضياً لعنوان شحن الشريك في البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Set invoice address based on shipping address for sales orders"
+msgstr "تعيين عنوان الفاتورة بناءً على عنوان الشحن لأوامر البيع"

@@ -15,11 +15,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_delivery_state
 #: model:ir.model.fields,help:sale_delivery_state.field_sale_order__force_delivery_state
-msgid "Allow to enforce done state of delivery, for instance if some quantities were cancelled"
-msgstr "السماح بفرض حالة إتمام التسليم، على سبيل المثال إذا أُلغيت بعض الكميات"
+msgid ""
+"Allow to enforce done state of delivery, for instance if some quantities "
+"were cancelled"
+msgstr ""
+"السماح بفرض حالة إتمام التسليم، على سبيل المثال إذا أُلغيت بعض الكميات"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,help:sale_delivery_state.field_sale_order__delivery_status
@@ -88,8 +90,12 @@ msgstr "المعرف"
 
 #. module: sale_delivery_state
 #: model_terms:ir.ui.view,arch_db:sale_delivery_state.sale_delivery_state_res_config_settings_view_form
-msgid "If active, sale order lines containing Service products will not be evaluated by default when determining the Delivery State."
-msgstr "إذا كان نشطاً، فلن تُقيَّم بنود أمر البيع التي تحتوي على منتجات خدمية افتراضياً عند تحديد حالة التسليم."
+msgid ""
+"If active, sale order lines containing Service products will not be "
+"evaluated by default when determining the Delivery State."
+msgstr ""
+"إذا كان نشطاً، فلن تُقيَّم بنود أمر البيع التي تحتوي على منتجات خدمية "
+"افتراضياً عند تحديد حالة التسليم."
 
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__pending
@@ -136,3 +142,11 @@ msgstr "بدأ"
 #: model_terms:ir.ui.view,arch_db:sale_delivery_state.view_order_form_inherit_delivery_state
 msgid "Unforce delivery done"
 msgstr "إلغاء فرض إتمام التسليم"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale delivery State"
+msgstr "حالة تسليم البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Show the delivery state on the sale order"
+msgstr "إظهار حالة التسليم في أمر البيع"

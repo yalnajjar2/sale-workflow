@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_automatic_workflow_job
 #. odoo-python
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
@@ -53,8 +52,11 @@ msgstr "مهمة سير العمل التلقائي للبيع"
 
 #. module: sale_automatic_workflow_job
 #: model:ir.model,name:sale_automatic_workflow_job.model_automatic_workflow_job
-msgid "Scheduler that will play automatically the validation of invoices, pickings..."
-msgstr "المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+msgid ""
+"Scheduler that will play automatically the validation of invoices, "
+"pickings..."
+msgstr ""
+"المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
 
 #. module: sale_automatic_workflow_job
 #. odoo-python
@@ -73,3 +75,7 @@ msgstr "تأكيد الفاتورة %s"
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
 msgid "Validate sales order %s"
 msgstr "تأكيد أمر البيع %s"
+
+#: model:ir.module.module,summary:0
+msgid "Execute sale automatic workflows in queue jobs"
+msgstr "تنفيذ سير عمل البيع التلقائي في مهام قائمة الانتظار"

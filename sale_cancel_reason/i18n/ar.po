@@ -15,11 +15,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_cancel_reason
 #: model_terms:ir.ui.view,arch_db:sale_cancel_reason.sale_order_cancel_wizard_view_form
-msgid "Are you sure you want to cancel this order? This may affect related documents or processes."
-msgstr "هل أنت متأكد من أنك ترغب في إلغاء هذا الطلب؟ قد يؤثر ذلك على المستندات أو العمليات ذات الصلة."
+msgid ""
+"Are you sure you want to cancel this order? This may affect related "
+"documents or processes."
+msgstr ""
+"هل أنت متأكد من أنك ترغب في إلغاء هذا الطلب؟ قد يؤثر ذلك على المستندات أو "
+"العمليات ذات الصلة."
 
 #. module: sale_cancel_reason
 #: model_terms:ir.ui.view,arch_db:sale_cancel_reason.sale_order_cancel_wizard_view_form
@@ -144,3 +147,7 @@ msgstr "أمر البيع"
 #: model:sale.order.cancel.reason,name:sale_cancel_reason.cancel_reason_no_service_needed
 msgid "Service no longer needed"
 msgstr "لم تعد الخدمة مطلوبة"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Cancel Reason"
+msgstr "سبب إلغاء البيع"

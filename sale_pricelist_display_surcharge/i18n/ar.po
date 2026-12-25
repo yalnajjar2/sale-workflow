@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_product_pricelist_item__display_name
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_sale_order_line__display_name
@@ -30,7 +29,8 @@ msgstr "المعرف"
 
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model.fields,help:sale_pricelist_display_surcharge.field_product_pricelist_item__show_surcharge
-msgid "If enabled, when the price is computed will show the customer the surcharge."
+msgid ""
+"If enabled, when the price is computed will show the customer the surcharge."
 msgstr "إذا تم التفعيل، عند حساب السعر سيُعرض للعميل المبلغ الإضافي."
 
 #. module: sale_pricelist_display_surcharge
@@ -47,3 +47,13 @@ msgstr "بند أمر المبيعات"
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_product_pricelist_item__show_surcharge
 msgid "Show Surcharge"
 msgstr "عرض المبلغ الإضافي"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Pricelist Display Surcharge"
+msgstr "عرض الرسوم الإضافية في قائمة أسعار البيع"
+
+#: model:ir.module.module,summary:0
+msgid ""
+"\n"
+"        This module shows to the customer the surcharges if wanted."
+msgstr "تعرض هذه الوحدة الرسوم الإضافية للعميل إذا رُغب في ذلك."

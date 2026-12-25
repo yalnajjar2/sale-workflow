@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_quotation_number
 #: model:ir.model,name:sale_quotation_number.model_res_company
 msgid "Companies"
@@ -44,8 +43,10 @@ msgstr "المعرف"
 #: model:ir.model.fields,help:sale_quotation_number.field_res_company__keep_name_so
 #: model:ir.model.fields,help:sale_quotation_number.field_res_config_settings__keep_name_so
 #: model_terms:ir.ui.view,arch_db:sale_quotation_number.res_config_settings_view_form_quotation_number
-msgid "If this is unchecked, quotations use a different sequence from sale orders"
-msgstr "إذا لم يتم التفعيل، تستخدم عروض الأسعار تسلسلاً مختلفاً عن أوامر البيع"
+msgid ""
+"If this is unchecked, quotations use a different sequence from sale orders"
+msgstr ""
+"إذا لم يتم التفعيل، تستخدم عروض الأسعار تسلسلاً مختلفاً عن أوامر البيع"
 
 #. module: sale_quotation_number
 #: model:ir.model,name:sale_quotation_number.model_sale_order
@@ -57,3 +58,11 @@ msgstr "أمر البيع"
 #: model:ir.model.fields,field_description:sale_quotation_number.field_res_config_settings__keep_name_so
 msgid "Use Same Enumeration"
 msgstr "استخدام الترقيم نفسه"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale Quotation Numeration"
+msgstr "ترقيم عروض أسعار البيع"
+
+#: model:ir.module.module,summary:0
+msgid "Different sequence for sale quotations"
+msgstr "تسلسل مختلف لعروض أسعار البيع"

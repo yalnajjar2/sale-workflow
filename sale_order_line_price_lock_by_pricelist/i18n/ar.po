@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__3_global
 msgid "All products"
@@ -23,8 +22,14 @@ msgstr "كافة المنتجات"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_product_pricelist__lock_product_prices_applied_on
-msgid "Avoid that salesmen change prices based on this scope. Rules applied on base pricelist take into account the items of those pricelists with the rule of the pricelist applied on the sale order"
-msgstr "منع مندوبي المبيعات من تغيير الأسعار بناءً على هذا النطاق. تأخذ القواعد المطبقة على قائمة الأسعار الأساسية في الحسبان بنود قوائم الأسعار تلك مع قاعدة قائمة الأسعار المطبقة على أمر البيع"
+msgid ""
+"Avoid that salesmen change prices based on this scope. Rules applied on base"
+" pricelist take into account the items of those pricelists with the rule of "
+"the pricelist applied on the sale order"
+msgstr ""
+"منع مندوبي المبيعات من تغيير الأسعار بناءً على هذا النطاق. تأخذ القواعد "
+"المطبقة على قائمة الأسعار الأساسية في الحسبان بنود قوائم الأسعار تلك مع "
+"قاعدة قائمة الأسعار المطبقة على أمر البيع"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__display_name
@@ -80,10 +85,26 @@ msgstr "بند أمر المبيعات"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_sale_order_line__origin_pricelist_item_id
-msgid "Technical field to get the base pricelist item that has the origin price calculation"
-msgstr "حقل تقني للحصول على بند قائمة الأسعار الأساسي الذي يحتوي على حساب السعر الأصلي"
+msgid ""
+"Technical field to get the base pricelist item that has the origin price "
+"calculation"
+msgstr ""
+"حقل تقني للحصول على بند قائمة الأسعار الأساسي الذي يحتوي على حساب السعر "
+"الأصلي"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_sale_order_line__price_locked
-msgid "This flag will make the price_unit and discount readonly based on the pricelist locking criterias"
-msgstr "سيجعل هذا العلم سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة الأسعار"
+msgid ""
+"This flag will make the price_unit and discount readonly based on the "
+"pricelist locking criterias"
+msgstr ""
+"سيجعل هذا العلم سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة "
+"الأسعار"
+
+#: model:ir.module.module,shortdesc:0
+msgid "Sale line locking by pricelist"
+msgstr "قفل سطر البيع حسب قائمة الأسعار"
+
+#: model:ir.module.module,summary:0
+msgid "Lock price or discount edition depending on pricelist items"
+msgstr "قفل تحرير السعر أو الخصم حسب بنود قائمة الأسعار"
