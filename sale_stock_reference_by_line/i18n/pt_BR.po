@@ -3,7 +3,7 @@
 # * sale_stock_reference_by_line
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Paulo Ricardo <ti@shoppingescritorio.com.br>, 2017
 msgid ""
 msgstr ""
@@ -12,7 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2017-02-28 03:43+0000\n"
 "PO-Revision-Date: 2017-02-28 03:43+0000\n"
 "Last-Translator: Paulo Ricardo <ti@shoppingescritorio.com.br>, 2017\n"
-"Language-Team: Portuguese (Brazil) (https://www.transifex.com/oca/"
+"Language-Team: 
+"
 "teams/23907/pt_BR/)\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"

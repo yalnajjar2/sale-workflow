@@ -3,23 +3,6 @@
 Sale Triple Discount
 ====================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:b1abceecd86d591375094ee7d92c1d683328fc7dc470b6e1d82580878e6babe6
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module allows to have three discounts on every sale order line.
 
 **Table of contents**
@@ -68,7 +51,6 @@ Unit price: 600.00 ->
 
 Module allows defining additional discount fields and applying them with
 other by adding them to the \_get_multiple_discount_field_names method.
-
 
 Developer
 =========

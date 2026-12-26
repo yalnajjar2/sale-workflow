@@ -36,9 +36,7 @@ msgstr ""
 #. module: sale_triple_discount
 #. odoo-python
 #: code:addons/sale_triple_discount/models/sale_order_line.py:0
-msgid ""
-"Additive discount type is not fully implemented. See "
-"https://github.com/OCA/sale-workflow/issues/3649 "
+msgid "Additive discount type is not fully implemented."
 msgstr ""
 
 #. module: sale_triple_discount

@@ -32,7 +32,7 @@
                     optional="show"
                     groups="sale.group_discount_per_so_line"
                 />
-                <!--            FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+                <!--            FIXME: additive triple discount not implemented yet
                      <field-->
                 <!--                    name="discounting_type"-->
                 <!--                    optional="hide"-->
@@ -62,7 +62,7 @@
                 <div name="discount3" groups="sale.group_discount_per_so_line">
                     <field name="discount3" class="oe_inline" /> %
                 </div>
-                <!--            FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+                <!--            FIXME: additive triple discount not implemented yet
                     <label-->
                 <!--                    for="discounting_type"-->
                 <!--                    groups="sale.group_discount_per_so_line"-->
