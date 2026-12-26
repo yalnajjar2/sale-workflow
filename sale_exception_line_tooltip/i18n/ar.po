@@ -18,7 +18,7 @@ msgstr ""
 #. module: sale_exception_line_tooltip
 #: model:ir.model.fields,field_description:sale_exception_line_tooltip.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_exception_line_tooltip
 #: model:ir.model.fields,field_description:sale_exception_line_tooltip.field_sale_order_line__exceptions_tooltip
@@ -33,7 +33,7 @@ msgstr "المعرف"
 #. module: sale_exception_line_tooltip
 #: model:ir.model.fields,help:sale_exception_line_tooltip.field_sale_order_line__exceptions_tooltip
 msgid "Newline-separated names of the exception rules applying to this line."
-msgstr "أسماء قواعد الاستثناء المنطبقة على هذا السطر، مفصولة بأسطر جديدة."
+msgstr "أسماء قواعد الاستثناء المنطبقة على هذا البند، مفصولة بأسطر جديدة."
 
 #. module: sale_exception_line_tooltip
 #: model:ir.model,name:sale_exception_line_tooltip.model_sale_order_line
@@ -43,9 +43,9 @@ msgstr "بند أمر المبيعات"
 #. module: sale_exception_line_tooltip
 #: model:ir.module.module,shortdesc:base.module_sale_exception_line_tooltip
 msgid "Sale Exception Line Tooltip"
-msgstr "تلميح سطر استثناء البيع"
+msgstr "تلميح بند استثناء البيع"
 
 #. module: sale_exception_line_tooltip
 #: model:ir.module.module,summary:base.module_sale_exception_line_tooltip
 msgid "Shows tooltips on sale order lines that have exceptions"
-msgstr "عرض تلميحات في سطور أمر البيع التي بها استثناءات"
+msgstr "عرض تلميحات في بنود أمر البيع التي بها استثناءات"

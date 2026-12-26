@@ -23,14 +23,14 @@ msgstr "الشركات"
 #. module: sale_confirm_group
 #: model:ir.model,name:sale_confirm_group.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_confirm_group
 #: model:ir.model.fields,field_description:sale_confirm_group.field_res_company__display_name
 #: model:ir.model.fields,field_description:sale_confirm_group.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_confirm_group.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_confirm_group
 #: model:ir.model.fields,field_description:sale_confirm_group.field_res_company__id

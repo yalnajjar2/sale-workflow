@@ -18,7 +18,7 @@ msgstr ""
 #. module: sale_partner_sale_contact_website_sale
 #: model:ir.model.fields,field_description:sale_partner_sale_contact_website_sale.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_partner_sale_contact_website_sale
 #: model:ir.model.fields,field_description:sale_partner_sale_contact_website_sale.field_sale_order__id

@@ -31,12 +31,12 @@ msgstr "المبلغ المراد فوترته"
 #. module: sale_order_invoice_amount
 #: model_terms:ir.ui.view,arch_db:sale_order_invoice_amount.view_order_list_invoiced_amount
 msgid "Amount to invoice"
-msgstr "المبلغ بانتظار الفوترة "
+msgstr "المبلغ بانتظار الفوترة"
 
 #. module: sale_order_invoice_amount
 #: model:ir.model.fields,field_description:sale_order_invoice_amount.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_invoice_amount
 #: model:ir.model.fields,field_description:sale_order_invoice_amount.field_sale_order__id

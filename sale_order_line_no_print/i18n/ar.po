@@ -37,7 +37,7 @@ msgstr "العرض في التقرير"
 #: model:ir.model.fields,field_description:sale_order_line_no_print.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_line_no_print.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_no_print
 #: model:ir.model.fields,field_description:sale_order_line_no_print.field_account_move__id
@@ -50,12 +50,12 @@ msgstr "المعرف"
 #. module: sale_order_line_no_print
 #: model:ir.model,name:sale_order_line_no_print.model_account_move
 msgid "Journal Entry"
-msgstr "قيد اليومية"
+msgstr "قيد دفتر اليومية"
 
 #. module: sale_order_line_no_print
 #: model:ir.model,name:sale_order_line_no_print.model_account_move_line
 msgid "Journal Item"
-msgstr "عنصر اليومية"
+msgstr "بند دفتر اليومية"
 
 #. module: sale_order_line_no_print
 #: model:ir.model,name:sale_order_line_no_print.model_sale_order
@@ -70,9 +70,9 @@ msgstr "بند أمر المبيعات"
 #. module: sale_order_line_no_print
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_no_print
 msgid "Sale order line hidden in report"
-msgstr "إخفاء سطر أمر البيع في التقرير"
+msgstr "إخفاء بند أمر البيع في التقرير"
 
 #. module: sale_order_line_no_print
 #: model:ir.module.module,summary:base.module_sale_order_line_no_print
 msgid "Hide order lines in reports"
-msgstr "إخفاء سطور الطلب في التقارير"
+msgstr "إخفاء بنود الطلب في التقارير"

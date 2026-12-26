@@ -31,7 +31,7 @@ msgstr "العميل"
 #: model:ir.model.fields,field_description:sale_order_line_smartbutton.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_line_smartbutton.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_smartbutton
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_search_view
@@ -62,13 +62,13 @@ msgstr "الطلب"
 #. module: sale_order_line_smartbutton
 #: model:ir.model.fields,field_description:sale_order_line_smartbutton.field_sale_order__order_line_count
 msgid "Order Line Count"
-msgstr "عدد سطور الأمر"
+msgstr "عدد بنود الأمر"
 
 #. module: sale_order_line_smartbutton
 #: model:ir.actions.act_window,name:sale_order_line_smartbutton.sale_order_line_action
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.view_order_form_inherit_smartbutton
 msgid "Order Lines"
-msgstr "بنود الطلب"
+msgstr "بنود أمر البيع"
 
 #. module: sale_order_line_smartbutton
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_search_view
@@ -115,9 +115,9 @@ msgstr "الإجمالي"
 #. module: sale_order_line_smartbutton
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_smartbutton
 msgid "Sale Order Line Smart Button"
-msgstr "الزر الذكي لسطر أمر البيع"
+msgstr "الزر الذكي لبند أمر البيع"
 
 #. module: sale_order_line_smartbutton
 #: model:ir.module.module,summary:base.module_sale_order_line_smartbutton
 msgid "Access, search and edit sale order lines from a smart button"
-msgstr "الوصول إلى سطور أمر البيع والبحث فيها وتحريرها من زر ذكي"
+msgstr "الوصول إلى بنود أمر البيع والبحث فيها وتحريرها من زر ذكي"

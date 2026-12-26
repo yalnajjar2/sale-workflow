@@ -34,7 +34,7 @@ msgstr "جهة الاتصال"
 #. module: sale_wishlist
 #: model:ir.model,website_form_label:sale_wishlist.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_wishlist
 #: model:ir.model.fields.selection,name:sale_wishlist.selection__product_set__typology__set
@@ -45,7 +45,7 @@ msgstr "افتراضي"
 #: model:ir.model.fields,field_description:sale_wishlist.field_product_set__display_name
 #: model:ir.model.fields,field_description:sale_wishlist.field_res_partner__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_wishlist
 #: model:ir.model.fields,field_description:sale_wishlist.field_product_set__id
@@ -67,22 +67,22 @@ msgstr "التصنيف"
 #. module: sale_wishlist
 #: model:ir.model.fields.selection,name:sale_wishlist.selection__product_set__typology__wishlist
 msgid "Wishlist"
-msgstr "قائمة الأمنيات"
+msgstr "قائمة الرغبات"
 
 #. module: sale_wishlist
 #. odoo-python
 #: code:addons/sale_wishlist/models/res_partner.py:0
 msgid "Wishlists"
-msgstr "قوائم الأمنيات"
+msgstr "قوائم الرغبات"
 
 #. module: sale_wishlist
 #: model:ir.module.module,shortdesc:base.module_sale_wishlist
 msgid "Sale Wishlist"
-msgstr "قائمة أمنيات البيع"
+msgstr "قائمة رغبات البيع"
 
 #. module: sale_wishlist
 #: model:ir.module.module,summary:base.module_sale_wishlist
 msgid ""
 "\n"
 "        Handle sale wishlist for partners"
-msgstr "إدارة قائمة أمنيات البيع للشركاء"
+msgstr "إدارة قائمة رغبات البيع للشركاء"

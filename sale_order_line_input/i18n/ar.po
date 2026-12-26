@@ -33,7 +33,7 @@ msgstr "سعر الشركة شامل/غير شامل الضريبة"
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
 msgid "Delivered"
-msgstr "تم التوصيل"
+msgstr "تم التسليم"
 
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
@@ -43,7 +43,7 @@ msgstr "خصم %"
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__force_company_id
@@ -93,7 +93,7 @@ msgstr "حالة الأمر"
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__pricelist_id
 msgid "Price Source Pricelist"
-msgstr "قائمة أسعار مصدر السعر"
+msgstr "قائمة الأسعار مصدر السعر"
 
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
@@ -148,9 +148,9 @@ msgstr "وحدة القياس"
 #. module: sale_order_line_input
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_input
 msgid "Sale Order Line Input"
-msgstr "إدخال سطر أمر البيع"
+msgstr "إدخال بند أمر البيع"
 
 #. module: sale_order_line_input
 #: model:ir.module.module,summary:base.module_sale_order_line_input
 msgid "Search, create or modify directly sale order lines"
-msgstr "البحث في سطور أمر البيع أو إنشاؤها أو تعديلها مباشرة"
+msgstr "البحث في بنود أمر البيع أو إنشاؤها أو تعديلها مباشرة"

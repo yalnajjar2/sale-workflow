@@ -67,17 +67,17 @@ msgstr "التاريخ المخطط"
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__partner_id
 msgid "Delivery Address"
-msgstr "عنوان التوصيل"
+msgstr "عنوان التسليم"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__carrier_id
 msgid "Delivery Method"
-msgstr "طريقة التوصيل"
+msgstr "طريقة التسليم"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_sale_order__has_pending_delivery
 msgid "Delivery Pending"
-msgstr "التسليم معلّق"
+msgstr "بانتظار التسليم"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__name
@@ -93,7 +93,7 @@ msgstr "الوصف"
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_stock_move__display_name
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_stock_reference__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_manual_delivery
 #: model_terms:ir.actions.act_window,help:sale_manual_delivery.action_order_line_delivery_tree
@@ -191,7 +191,7 @@ msgstr "الكمية"
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__qty_procured
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_sale_order_line__qty_procured
 msgid "Quantity Procured"
-msgstr "الكمية الموفَّرة"
+msgstr "الكمية الموفّرة"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_manual_delivery_line__qty_procured

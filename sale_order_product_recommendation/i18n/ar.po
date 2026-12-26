@@ -55,7 +55,7 @@ msgstr "الشركات"
 #. module: sale_order_product_recommendation
 #: model:ir.model,name:sale_order_product_recommendation.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_sale_order_recommendation__months
@@ -115,17 +115,17 @@ msgstr "تم التسليم:"
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__display_name
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Domain applied on sale orders lines to recommend products for sales"
-msgstr "النطاق المطبق على سطور أوامر البيع للتوصية بالمنتجات للمبيعات"
+msgstr "النطاق المطبق على بنود أوامر البيع للتوصية بالمنتجات للمبيعات"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_res_config_settings__sale_line_recommendation_domain
 msgid "Domain applied to find SO lines to propose as recommended products."
-msgstr "النطاق المطبق للعثور على سطور أمر البيع لاقتراحها كمنتجات موصى بها."
+msgstr "النطاق المطبق للعثور على بنود أمر البيع لاقتراحها كمنتجات موصى بها."
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__product_is_favorite
@@ -220,12 +220,12 @@ msgstr "عدد التوصيات"
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__price_unit
 msgid "Price Unit"
-msgstr "وحدة السعر"
+msgstr "سعر الوحدة"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_res_config_settings__default_sale_recommendation_price_origin
 msgid "Price origin"
-msgstr "أصل السعر"
+msgstr "مصدر السعر"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
@@ -237,7 +237,7 @@ msgstr "السعر:"
 #: model:ir.model.fields.selection,name:sale_order_product_recommendation.selection__res_config_settings__default_sale_recommendation_price_origin__pricelist
 #: model:ir.model.fields.selection,name:sale_order_product_recommendation.selection__sale_order_recommendation__sale_recommendation_price_origin__pricelist
 msgid "Pricelist"
-msgstr "قائمه الأسعار"
+msgstr "قائمة الأسعار"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__product_id
@@ -269,12 +269,12 @@ msgstr "اسم المنتج"
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__sale_recommendation_price_origin
 msgid "Product price origin"
-msgstr "أصل سعر المنتج"
+msgstr "مصدر سعر المنتج"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Product recommendation price origin"
-msgstr "أصل سعر توصية المنتج"
+msgstr "مصدر سعر المنتج الموصى به"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__line_ids
@@ -315,7 +315,7 @@ msgstr "بند البيع"
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_res_company__sale_line_recommendation_domain
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_res_config_settings__sale_line_recommendation_domain
 msgid "Sale Line Recommendation Domain"
-msgstr "نطاق توصيات سطر البيع"
+msgstr "نطاق توصيات بند البيع"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__order_id

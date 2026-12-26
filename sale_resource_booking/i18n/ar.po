@@ -79,7 +79,7 @@ msgstr "العميل"
 #: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_booking_confirm__display_name
 #: model:ir.model.fields,field_description:sale_resource_booking.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_resource_booking
 #: model_terms:ir.ui.view,arch_db:sale_resource_booking.sale_order_booking_confirm_view_form
@@ -179,7 +179,7 @@ msgstr "الكمية"
 #. module: sale_resource_booking
 #: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_type_form
 msgid "Quote"
-msgstr "اقتباس"
+msgstr "عرض سعر"
 
 #. module: sale_resource_booking
 #: model:ir.model,name:sale_resource_booking.model_resource_booking
@@ -222,7 +222,7 @@ msgstr "مُنشئ أوامر البيع لأنواع حجز الموارد"
 #. module: sale_resource_booking
 #: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__sale_order_line_id
 msgid "Sale order line"
-msgstr "سطر أمر البيع"
+msgstr "بند أمر البيع"
 
 #. module: sale_resource_booking
 #: model:ir.model.fields,field_description:sale_resource_booking.field_resource_booking__sale_order_state
@@ -237,7 +237,7 @@ msgstr "أمر البيع الذي نشأ عنه هذا الحجز."
 #. module: sale_resource_booking
 #: model_terms:ir.ui.view,arch_db:sale_resource_booking.resource_booking_form
 msgid "Sales"
-msgstr "أمر مبيعات"
+msgstr "المبيعات"
 
 #. module: sale_resource_booking
 #: model:ir.model,name:sale_resource_booking.model_sale_order

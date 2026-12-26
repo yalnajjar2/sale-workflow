@@ -29,7 +29,7 @@ msgstr "أنشئ في"
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line_tag__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line__id
@@ -60,25 +60,25 @@ msgstr "بند أمر المبيعات"
 #. module: sale_order_line_tag
 #: model:ir.model,name:sale_order_line_tag.model_sale_order_line_tag
 msgid "Sales Order Line Tag Model"
-msgstr "نموذج وسوم سطر أمر البيع"
+msgstr "نموذج وسوم بند أمر البيع"
 
 #. module: sale_order_line_tag
 #: model:ir.actions.act_window,name:sale_order_line_tag.sale_order_line_tag_action
 #: model:ir.ui.menu,name:sale_order_line_tag.sale_order_line_tag_action_menu
 msgid "Sales Order Line Tags"
-msgstr "وسوم سطر أمر البيع"
+msgstr "وسوم بند أمر البيع"
 
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line__tag_ids
 msgid "Tags"
-msgstr "علامات التصنيف"
+msgstr "الوسوم"
 
 #. module: sale_order_line_tag
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_tag
 msgid "Sale Order Line Tag"
-msgstr "وسم سطر أمر البيع"
+msgstr "وسم بند أمر البيع"
 
 #. module: sale_order_line_tag
 #: model:ir.module.module,summary:base.module_sale_order_line_tag
 msgid "Add tags to classify sales order line reasons"
-msgstr "إضافة وسوم لتصنيف أسباب سطور أوامر البيع"
+msgstr "إضافة وسوم لتصنيف أسباب بنود أوامر البيع"

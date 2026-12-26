@@ -81,7 +81,7 @@ msgstr "أنشئ في"
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__payment_filter_domain
@@ -129,7 +129,7 @@ msgstr "فوترة الخدمة عند التسليم"
 #. module: sale_automatic_workflow
 #: model:ir.model,name:sale_automatic_workflow.model_account_move
 msgid "Journal Entry"
-msgstr "قيد اليومية"
+msgstr "قيد دفتر اليومية"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_automatic_workflow_job__write_uid
@@ -171,7 +171,7 @@ msgstr "دفتر يومية الدفع"
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__register_payment
 msgid "Register Payment"
-msgstr "تسجيل الدفع "
+msgstr "تسجيل الدفعة"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__payment_filter_id
@@ -220,8 +220,7 @@ msgstr "فريق المبيعات"
 msgid ""
 "Scheduler that will play automatically the validation of invoices, "
 "pickings..."
-msgstr ""
-"المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+msgstr "المجدوِل الذي يعتمد الفواتير وعمليات التسليم تلقائياً..."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__send_order_confirmation_mail
@@ -246,22 +245,22 @@ msgstr "تعيين التحديد بناءً على مرشح بحث:"
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__validate_invoice
 msgid "Validate Invoice"
-msgstr "تأكيد الفاتورة"
+msgstr "اعتماد الفاتورة"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__validate_invoice_filter_id
 msgid "Validate Invoice Filter"
-msgstr "مرشح تأكيد الفاتورة"
+msgstr "مرشح اعتماد الفاتورة"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__validate_invoice_filter_domain
 msgid "Validate Invoice Filter Domain"
-msgstr "نطاق مرشح تأكيد الفاتورة"
+msgstr "نطاق مرشح اعتماد الفاتورة"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__validate_order
 msgid "Validate Order"
-msgstr "تصديق الطلب"
+msgstr "اعتماد أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__warning

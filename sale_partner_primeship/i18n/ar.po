@@ -23,7 +23,7 @@ msgstr "<span class=\"o_stat_text\">عضويات برايم</span>"
 #. module: sale_partner_primeship
 #: model:ir.model.constraint,message:sale_partner_primeship.constraint_sale_primeship_unique_order_line
 msgid "A sale order line can only have one primeship!"
-msgstr "يمكن أن يكون لسطر أمر البيع عضوية برايم واحدة فقط!"
+msgstr "يمكن أن يكون لبند أمر البيع عضوية برايم واحدة فقط!"
 
 #. module: sale_partner_primeship
 #: model:ir.model.fields,field_description:sale_partner_primeship.field_product_product__primeship_activation
@@ -55,7 +55,7 @@ msgstr "جهة الاتصال"
 #. module: sale_partner_primeship
 #: model:ir.model,website_form_label:sale_partner_primeship.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_partner_primeship
 #: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__create_uid
@@ -79,7 +79,7 @@ msgstr "نشطة حالياً"
 #: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_partner_primeship
 #: model:ir.model.fields,field_description:sale_partner_primeship.field_sale_primeship__end_date

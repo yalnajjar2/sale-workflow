@@ -23,13 +23,13 @@ msgstr "جهة الاتصال"
 #. module: sales_team_security
 #: model:ir.model,website_form_label:sales_team_security.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sales_team_security
 #: model:ir.model.fields,field_description:sales_team_security.field_ir_rule__display_name
 #: model:ir.model.fields,field_description:sales_team_security.field_res_partner__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sales_team_security
 #: model:ir.model.fields,field_description:sales_team_security.field_ir_rule__id
@@ -52,7 +52,7 @@ msgstr "مندوب المبيعات"
 #: model:ir.model.fields,help:sales_team_security.field_res_partner__user_id
 #: model:ir.model.fields,help:sales_team_security.field_res_users__user_id
 msgid "The internal user in charge of this contact."
-msgstr "المستخدم الداخلي مسؤول عن هذا العقد."
+msgstr "المستخدم الداخلي المسؤول عن جهة الاتصال هذه."
 
 #. module: sales_team_security
 #: model:res.groups,comment:sales_team_security.group_sale_team_manager

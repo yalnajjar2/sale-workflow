@@ -23,7 +23,7 @@ msgstr "الشركات"
 #. module: sale_line_name_option
 #: model:ir.model,name:sale_line_name_option.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_line_name_option
 #: model:ir.model.fields,field_description:sale_line_name_option.field_product_product__display_name
@@ -31,7 +31,7 @@ msgstr "تهيئة الإعدادات"
 #: model:ir.model.fields,field_description:sale_line_name_option.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_line_name_option.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_line_name_option
 #: model:ir.model.fields,field_description:sale_line_name_option.field_product_product__id
@@ -70,9 +70,9 @@ msgstr "بند أمر المبيعات"
 #. module: sale_line_name_option
 #: model:ir.module.module,shortdesc:base.module_sale_line_name_option
 msgid "Sale Line Name Option"
-msgstr "خيار اسم سطر البيع"
+msgstr "خيار اسم بند البيع"
 
 #. module: sale_line_name_option
 #: model:ir.module.module,summary:base.module_sale_line_name_option
 msgid "Display product description without reference code on sale order lines"
-msgstr "عرض وصف المنتج بدون الرمز المرجعي في سطور أمر البيع"
+msgstr "عرض وصف المنتج بدون الرمز المرجعي في بنود أمر البيع"

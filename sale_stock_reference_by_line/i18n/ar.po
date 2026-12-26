@@ -19,7 +19,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_stock_reference_by_line.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_stock_reference_by_line.field_stock_move__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_stock_reference_by_line
 #: model:ir.model.fields,field_description:sale_stock_reference_by_line.field_sale_order_line__id
@@ -30,7 +30,7 @@ msgstr "المعرف"
 #. module: sale_stock_reference_by_line
 #: model:ir.model.fields,field_description:sale_stock_reference_by_line.field_sale_order_line__stock_reference_id
 msgid "Procurement Reference"
-msgstr "مرجع الشراء"
+msgstr "مرجع التوفير"
 
 #. module: sale_stock_reference_by_line
 #: model:ir.model,name:sale_stock_reference_by_line.model_sale_order_line
@@ -45,7 +45,7 @@ msgstr "حركة المخزون"
 #. module: sale_stock_reference_by_line
 #: model:ir.module.module,shortdesc:base.module_sale_stock_reference_by_line
 msgid "Sale Stock Reference by Line"
-msgstr "مرجع بيع المخزون حسب السطر"
+msgstr "مرجع المخزون حسب بند أمر البيع"
 
 #. module: sale_stock_reference_by_line
 #: model:ir.module.module,summary:base.module_sale_stock_reference_by_line

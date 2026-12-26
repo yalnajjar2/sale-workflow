@@ -35,7 +35,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__display_name
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_product_pricelist__id
@@ -51,7 +51,7 @@ msgstr "قفل السعر عند تطبيق القاعدة على"
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__origin_pricelist_item_id
 msgid "Origin Pricelist Item"
-msgstr "بند قائمة الأسعار الأصلية"
+msgstr "بند قائمة الأسعار الأصلي"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,field_description:sale_order_line_price_lock_by_pricelist.field_sale_order_line__price_locked
@@ -61,7 +61,7 @@ msgstr "السعر مقفل"
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model,name:sale_order_line_price_lock_by_pricelist.model_product_pricelist
 msgid "Pricelist"
-msgstr "قائمه الأسعار"
+msgstr "قائمة الأسعار"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields.selection,name:sale_order_line_price_lock_by_pricelist.selection__product_pricelist__lock_product_prices_applied_on__1_product
@@ -104,7 +104,7 @@ msgstr ""
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_price_lock_by_pricelist
 msgid "Sale line locking by pricelist"
-msgstr "قفل سطر البيع حسب قائمة الأسعار"
+msgstr "قفل بند البيع حسب قائمة الأسعار"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.module.module,summary:base.module_sale_order_line_price_lock_by_pricelist

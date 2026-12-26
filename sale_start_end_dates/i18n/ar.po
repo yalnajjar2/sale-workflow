@@ -40,7 +40,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_report__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order_line__end_date
@@ -62,19 +62,19 @@ msgid ""
 "End Date on the invoice lines that have this product."
 msgstr ""
 "إذا كان هذا الخيار مفعّلاً، سيتعين على المستخدم إدخال تاريخ بدء وتاريخ "
-"انتهاء في سطور الفاتورة التي تحتوي على هذا المنتج."
+"انتهاء في بنود الفاتورة التي تحتوي على هذا المنتج."
 
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
 msgid "Missing End Date for sale order line with Product '%s'."
-msgstr "تاريخ الانتهاء مفقود لسطر أمر البيع الذي يحتوي على المنتج '%s'."
+msgstr "تاريخ الانتهاء مفقود لبند أمر البيع الذي يحتوي على المنتج '%s'."
 
 #. module: sale_start_end_dates
 #. odoo-python
 #: code:addons/sale_start_end_dates/models/sale_order.py:0
 msgid "Missing Start Date for sale order line with Product '%s'."
-msgstr "تاريخ البدء مفقود لسطر أمر البيع الذي يحتوي على المنتج '%s'."
+msgstr "تاريخ البدء مفقود لبند أمر البيع الذي يحتوي على المنتج '%s'."
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order_line__must_have_dates
@@ -99,7 +99,7 @@ msgid ""
 "negative (%(number_of_days)s) ; this is not allowed. The number of days has "
 "been forced to 1."
 msgstr ""
-"في سطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'، عدد الأيام سالب "
+"في بند أمر البيع الذي يحتوي على المنتج '%(product_name)s'، عدد الأيام سالب "
 "(%(number_of_days)s)؛ وهذا غير مسموح به. تم فرض عدد الأيام ليكون 1."
 
 #. module: sale_start_end_dates
@@ -131,7 +131,7 @@ msgid ""
 "(%(end_date)s) for sale order line with product '%(product_name)s'."
 msgstr ""
 "يجب أن يكون تاريخ البدء (%(start_date)s) قبل تاريخ الانتهاء (%(end_date)s) "
-"أو مساوياً له لسطر أمر البيع الذي يحتوي على المنتج '%(product_name)s'."
+"أو مساوياً له لبند أمر البيع الذي يحتوي على المنتج '%(product_name)s'."
 
 #. module: sale_start_end_dates
 #. odoo-python
@@ -147,4 +147,4 @@ msgstr "تاريخا البدء والانتهاء في البيع"
 #. module: sale_start_end_dates
 #: model:ir.module.module,summary:base.module_sale_start_end_dates
 msgid "Adds start date and end date on sale order lines"
-msgstr "تضيف تاريخ البدء وتاريخ الانتهاء في سطور أمر البيع"
+msgstr "تضيف تاريخ البدء وتاريخ الانتهاء في بنود أمر البيع"

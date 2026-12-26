@@ -49,13 +49,13 @@ msgstr "الشركات"
 #. module: sale_delivery_state
 #: model:ir.model,name:sale_delivery_state.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_sale_order__delivery_status
 #: model_terms:ir.ui.view,arch_db:sale_delivery_state.sale_order_view_search_inherit_sale_inherit_delivery_status
 msgid "Delivery Status"
-msgstr "حالة التوصيل"
+msgstr "حالة التسليم"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_res_company__display_name
@@ -63,7 +63,7 @@ msgstr "حالة التوصيل"
 #: model:ir.model.fields,field_description:sale_delivery_state.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_delivery_state.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_sale_order__force_delivery_state
@@ -78,7 +78,7 @@ msgstr "فرض إتمام التسليم"
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__full
 msgid "Fully Delivered"
-msgstr "تم التوصيل بالكامل"
+msgstr "تم التسليم بالكامل"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_res_company__id
@@ -100,12 +100,12 @@ msgstr ""
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__pending
 msgid "Not Delivered"
-msgstr "لم يتم توصيلها"
+msgstr "لم يتم تسليمها"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__partial
 msgid "Partially Delivered"
-msgstr "تم التوصيل جزئياً"
+msgstr "تم التسليم جزئياً"
 
 #. module: sale_delivery_state
 #: model_terms:ir.ui.view,arch_db:sale_delivery_state.sale_order_view_search_inherit_sale_inherit_delivery_status

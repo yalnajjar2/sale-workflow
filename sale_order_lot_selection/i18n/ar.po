@@ -23,7 +23,7 @@ msgstr "الشركات"
 #. module: sale_order_lot_selection
 #: model:ir.model,name:sale_order_lot_selection.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_order_lot_selection
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_res_company__display_name
@@ -33,7 +33,7 @@ msgstr "تهيئة الإعدادات"
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_sale_report__display_name
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_stock_move__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_lot_selection
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_sale_order_line__domain_lot_id
@@ -73,7 +73,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_sale_report__lot_id
 #: model_terms:ir.ui.view,arch_db:sale_order_lot_selection.view_order_product_search
 msgid "Lot"
-msgstr "المجموعة"
+msgstr "الدفعة"
 
 #. module: sale_order_lot_selection
 #: model_terms:ir.ui.view,arch_db:sale_order_lot_selection.view_order_tree_lot
@@ -137,4 +137,4 @@ msgstr "اختيار رقم دفعة أمر البيع"
 #. module: sale_order_lot_selection
 #: model:ir.module.module,summary:base.module_sale_order_lot_selection
 msgid "Select lots on sale order lines"
-msgstr "اختيار الدفعات في سطور أمر البيع"
+msgstr "اختيار الدفعات في بنود أمر البيع"

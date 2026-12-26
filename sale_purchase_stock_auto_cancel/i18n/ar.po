@@ -32,14 +32,14 @@ msgstr "الشركات"
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.model,name:sale_purchase_stock_auto_cancel.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_cancel.field_res_company__display_name
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_cancel.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_cancel.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_cancel.field_res_company__id
@@ -63,7 +63,7 @@ msgstr "إلغاء الشراء"
 #. odoo-python
 #: code:addons/sale_purchase_stock_auto_cancel/tests/test_sale_purchase_stock_auto_cancel.py:0
 msgid "Replenish on Order (MTO)"
-msgstr "تجديد المخزون عند الطلب (الإنتاج حسب الطلب)"
+msgstr "التوفير عند الطلب (MTO)"
 
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.model,name:sale_purchase_stock_auto_cancel.model_sale_order
@@ -84,7 +84,7 @@ msgstr ""
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.module.module,shortdesc:base.module_sale_purchase_stock_auto_cancel
 msgid "Sale purchase stock auto cancel"
-msgstr "الإلغاء التلقائي لبيع وشراء المخزون"
+msgstr "الإلغاء التلقائي لأوامر الشراء والمخزون المرتبطة بالبيع"
 
 #. module: sale_purchase_stock_auto_cancel
 #: model:ir.module.module,summary:base.module_sale_purchase_stock_auto_cancel

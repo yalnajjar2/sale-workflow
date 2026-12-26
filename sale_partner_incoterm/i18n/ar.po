@@ -23,26 +23,26 @@ msgstr "جهة الاتصال"
 #. module: sale_partner_incoterm
 #: model:ir.model,website_form_label:sale_partner_incoterm.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_address_id
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_address_id
 msgid "Default Sale Incoterm Address"
-msgstr "عنوان الإنكوترم الافتراضي للبيع"
+msgstr "عنوان شرط التسليم الدولي الافتراضي للمبيعات"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_id
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_id
 #: model_terms:ir.ui.view,arch_db:sale_partner_incoterm.view_partner_property_form
 msgid "Default Sales Incoterm"
-msgstr "إنكوترم البيع الافتراضي"
+msgstr "شرط التسليم الدولي الافتراضي للمبيعات"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__display_name
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__id
@@ -53,7 +53,7 @@ msgstr "المعرف"
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_sale_order__incoterm_address_id
 msgid "Incoterm Address"
-msgstr "عنوان الإنكوترم"
+msgstr "عنوان شرط التسليم الدولي"
 
 #. module: sale_partner_incoterm
 #: model:ir.model,name:sale_partner_incoterm.model_sale_order
@@ -64,7 +64,7 @@ msgstr "أمر البيع"
 #: model:ir.model.fields,help:sale_partner_incoterm.field_res_partner__sale_incoterm_id
 #: model:ir.model.fields,help:sale_partner_incoterm.field_res_users__sale_incoterm_id
 msgid "The default incoterm for new sales orders for this customer."
-msgstr "الإنكوترم الافتراضي لأوامر البيع الجديدة لهذا العميل."
+msgstr "شرط التسليم الدولي الافتراضي لأوامر البيع الجديدة لهذا العميل."
 
 #. module: sale_partner_incoterm
 #: model:ir.module.module,shortdesc:base.module_sale_partner_incoterm

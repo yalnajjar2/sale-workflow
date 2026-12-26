@@ -19,7 +19,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_product_pricelist_item__display_name
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_product_pricelist_item__id
@@ -36,7 +36,7 @@ msgstr "إذا تم التفعيل، عند حساب السعر سيُعرض ل�
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model,name:sale_pricelist_display_surcharge.model_product_pricelist_item
 msgid "Pricelist Rule"
-msgstr "قاعدة قائمة السعر"
+msgstr "قاعدة قائمة الأسعار"
 
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model,name:sale_pricelist_display_surcharge.model_sale_order_line

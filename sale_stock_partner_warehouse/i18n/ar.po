@@ -23,7 +23,7 @@ msgstr "الشركات"
 #. module: sale_stock_partner_warehouse
 #: model:ir.model,name:sale_stock_partner_warehouse.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_stock_partner_warehouse
 #: model:ir.model,name:sale_stock_partner_warehouse.model_res_partner
@@ -33,7 +33,7 @@ msgstr "جهة الاتصال"
 #. module: sale_stock_partner_warehouse
 #: model:ir.model,website_form_label:sale_stock_partner_warehouse.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_stock_partner_warehouse
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_res_company__display_name
@@ -41,7 +41,7 @@ msgstr "Create a Customer"
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_res_partner__display_name
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_stock_partner_warehouse
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_res_company__id
@@ -75,7 +75,7 @@ msgstr "مستودع البيع"
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_res_company__sale_warehouse_by_partner_shipping
 #: model:ir.model.fields,field_description:sale_stock_partner_warehouse.field_res_config_settings__sale_warehouse_by_partner_shipping
 msgid "Sale Warehouse By Partner Shipping"
-msgstr "مستودع البيع حسب شحن الشريك"
+msgstr "مستودع البيع حسب عنوان شحن الشريك"
 
 #. module: sale_stock_partner_warehouse
 #: model:ir.model,name:sale_stock_partner_warehouse.model_sale_order
@@ -85,7 +85,7 @@ msgstr "أمر البيع"
 #. module: sale_stock_partner_warehouse
 #: model:ir.module.module,shortdesc:base.module_sale_stock_partner_warehouse
 msgid "sale stock partner wharehouse"
-msgstr "مستودع شريك بيع المخزون"
+msgstr "مستودع الشريك لأوامر البيع"
 
 #. module: sale_stock_partner_warehouse
 #: model:ir.module.module,summary:base.module_sale_stock_partner_warehouse

@@ -25,17 +25,17 @@ msgstr "<strong>#</strong>"
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,help:sale_order_line_sequence.field_sale_order_line__visible_sequence
 msgid "Displays the sequence of the line in the sale order."
-msgstr "يعرض تسلسل السطر في أمر البيع."
+msgstr "يعرض تسلسل البند في أمر البيع."
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,help:sale_order_line_sequence.field_sale_order_line__sequence
 msgid "Gives the sequence of this line when displaying the sale order."
-msgstr "يحدد تسلسل هذا السطر عند عرض أمر البيع."
+msgstr "يحدد تسلسل هذا البند عند عرض أمر البيع."
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_account_move_line__id
@@ -47,22 +47,22 @@ msgstr "المعرف"
 #. module: sale_order_line_sequence
 #: model:ir.model,name:sale_order_line_sequence.model_account_move_line
 msgid "Journal Item"
-msgstr "عنصر اليومية"
+msgstr "بند دفتر اليومية"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order_line__visible_sequence
 msgid "Line Number"
-msgstr "رقم السطر"
+msgstr "رقم البند"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order__max_line_sequence
 msgid "Max sequence in lines"
-msgstr "أقصى تسلسل في السطور"
+msgstr "أقصى تسلسل في البنود"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_account_move_line__related_so_sequence
 msgid "SO Line Number"
-msgstr "رقم سطر أمر البيع"
+msgstr "رقم بند أمر البيع"
 
 #. module: sale_order_line_sequence
 #: model:ir.model,name:sale_order_line_sequence.model_sale_order
@@ -82,9 +82,9 @@ msgstr "تسلسل"
 #. module: sale_order_line_sequence
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_sequence
 msgid "Sale Order Line Sequence"
-msgstr "تسلسل سطر أمر البيع"
+msgstr "تسلسل بند أمر البيع"
 
 #. module: sale_order_line_sequence
 #: model:ir.module.module,summary:base.module_sale_order_line_sequence
 msgid "Propagates SO line sequence to invoices and stock picking."
-msgstr "ينشر تسلسل سطر أمر البيع إلى الفواتير وعمليات المخزون."
+msgstr "ينقل تسلسل بند أمر البيع إلى الفواتير وعمليات التسليم."

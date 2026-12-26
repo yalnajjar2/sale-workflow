@@ -44,7 +44,7 @@ msgstr "إضافة مجموعة في أمر البيع"
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.product_set_add_form_view
 msgid "Add set in sale order line"
-msgstr "إضافة مجموعة في سطر أمر البيع"
+msgstr "إضافة مجموعة في بند أمر البيع"
 
 #. module: sale_product_set
 #: model:ir.actions.act_window,name:sale_product_set.act_open_wizard_product_set_add_from_set
@@ -65,7 +65,7 @@ msgstr "إلغاء"
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_product_set
 #: model:ir.model,name:sale_product_set.model_res_partner
@@ -75,7 +75,7 @@ msgstr "جهة الاتصال"
 #. module: sale_product_set
 #: model:ir.model,website_form_label:sale_product_set.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__create_uid
@@ -103,14 +103,14 @@ msgstr "خصم (%)"
 #: model:ir.model.fields,field_description:sale_product_set.field_res_partner__display_name
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_sale_product_set_wizard__skip_existing_products
 msgid ""
 "Enable this to not add new lines for products already included in SO lines."
 msgstr ""
-"فعّل هذا لعدم إضافة سطور جديدة للمنتجات المدرجة بالفعل في سطور أمر البيع."
+"فعّل هذا لعدم إضافة بنود جديدة للمنتجات المدرجة بالفعل في بنود أمر البيع."
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_product_set_line__id
@@ -145,12 +145,12 @@ msgstr "مجموعة منتجات"
 #: model:ir.model,name:sale_product_set.model_product_set_line
 #: model:ir.ui.menu,name:sale_product_set.menu_product_set_line_config
 msgid "Product set line"
-msgstr "سطر مجموعة منتجات"
+msgstr "بند مجموعة منتجات"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__product_set_line_ids
 msgid "Product set lines"
-msgstr "سطور مجموعة منتجات"
+msgstr "بنود مجموعة منتجات"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__quantity

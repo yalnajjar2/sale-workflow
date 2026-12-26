@@ -45,7 +45,7 @@ msgstr "هل أنت متأكد من إزالة خطة الفوترة هذه؟"
 #. module: sale_invoice_plan
 #: model:ir.model.fields,help:sale_invoice_plan.field_sale_order__invoice_plan_process
 msgid "At least one invoice plan line pending to create invoice"
-msgstr "يوجد سطر واحد على الأقل في خطة الفوترة بانتظار إنشاء فاتورة"
+msgstr "يوجد بند واحد على الأقل في خطة الفوترة بانتظار إنشاء فاتورة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_create_invoice_plan
@@ -106,7 +106,7 @@ msgstr "اليوم"
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_make_planned_invoice__display_name
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_invoice_plan
 #. odoo-python
@@ -131,12 +131,12 @@ msgstr "المعرف"
 #. module: sale_invoice_plan
 #: model:ir.model.fields,help:sale_invoice_plan.field_sale_invoice_plan__invoiced
 msgid "If this line already invoiced"
-msgstr "إذا كان هذا السطر قد فُوتر بالفعل"
+msgstr "إذا كان هذا البند قد فُوتر بالفعل"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,help:sale_invoice_plan.field_sale_invoice_plan__to_invoice
 msgid "If this line is ready to create new invoice"
-msgstr "إذا كان هذا السطر جاهزاً لإنشاء فاتورة جديدة"
+msgstr "إذا كان هذا البند جاهزاً لإنشاء فاتورة جديدة"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_invoice_plan__installment
@@ -274,7 +274,7 @@ msgstr "بدون تعديل"
 #. odoo-python
 #: code:addons/sale_invoice_plan/models/sale_invoice_plan.py:0
 msgid "No matched order line for invoice line"
-msgstr "لا يوجد سطر طلب مطابق لسطر الفاتورة"
+msgstr "لا يوجد بند طلب مطابق لبند الفاتورة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_filter
@@ -334,7 +334,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/sale_invoice_plan/models/sale.py:0
 msgid "Please fill percentage for all invoice plan lines"
-msgstr "يرجى ملء النسبة المئوية لجميع سطور خطة الفوترة"
+msgstr "يرجى ملء النسبة المئوية لجميع بنود خطة الفوترة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_filter

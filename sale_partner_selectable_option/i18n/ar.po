@@ -23,13 +23,13 @@ msgstr "جهة الاتصال"
 #. module: sale_partner_selectable_option
 #: model:ir.model,website_form_label:sale_partner_selectable_option.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_partner_selectable_option
 #: model:ir.model.fields,field_description:sale_partner_selectable_option.field_res_partner__display_name
 #: model:ir.model.fields,field_description:sale_partner_selectable_option.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_partner_selectable_option
 #: model:ir.model.fields,field_description:sale_partner_selectable_option.field_res_partner__id

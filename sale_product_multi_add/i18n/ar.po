@@ -47,7 +47,7 @@ msgstr "أنشئ في"
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__display_name
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_product_multi_add
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__id
@@ -112,7 +112,7 @@ msgstr "اختر المنتجات المراد استيرادها"
 #. module: sale_product_multi_add
 #: model_terms:ir.ui.view,arch_db:sale_product_multi_add.view_import_product_to_sale
 msgid "Set quantities"
-msgstr "تعيين الكميات "
+msgstr "تعيين الكميات"
 
 #. module: sale_product_multi_add
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__wizard_id
