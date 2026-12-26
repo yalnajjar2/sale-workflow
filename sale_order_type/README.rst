@@ -3,23 +3,6 @@
 Sale Order Type
 ===============
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:2652a8f472197c1fa3a3c43a98389bfa8ab973ab503f7d5b1d50cb32bf23227c
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a typology for the sales orders. In each different
 type, you can define, invoicing and refunding journal, a warehouse, a
 stock route, a sequence, the shipping policy, the invoicing policy, a
@@ -42,7 +25,6 @@ pricelist. The warning is only visible for companies without a parent
 and when there is a mismatch between the two pricelists.
 
 |Pricelist Conflict Warning Note|
-
 
 **Table of contents**
 
@@ -71,7 +53,6 @@ Usage
 3. When no type is set on the partner and no default is provided in the
    context, the sale order uses the first available type according to
    the sequence configured on sale order types.
-
 
 Developer
 =========
