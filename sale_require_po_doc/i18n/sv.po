@@ -14,7 +14,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
 
 #. module: sale_require_po_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_partner__customer_need_po

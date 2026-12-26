@@ -3,23 +3,6 @@
 Sale purchase stock auto confirm
 ================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:2844a6333bc6402da508850e10dfc96c638f2c381f79db8f89fdbade3f83940e
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a company-level option to automatically confirm
 purchase orders generated from sale orders (by Dropship or MTO rules).
 
@@ -45,7 +28,6 @@ Usage
 - Confirm the sale order.
 
 The generated purchase order must be confirmed automatically.
-
 
 Developer
 =========

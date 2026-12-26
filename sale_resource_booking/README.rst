@@ -3,23 +3,6 @@
 Sell resource bookings
 ======================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:2483156b285513705283140ff6432b1abd3a02aa23881357ae0598fbd95475d4
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module extends the functionality of sale and resource bookings to
 support creating pending resource bookings automatically when confirming
 a sale order and to allow you to generate those sale orders easily from
@@ -80,7 +63,6 @@ When you confirm a quotation that includes some products related to
 resource booking types, you will see a wizard that will help you update
 quickly those bookings' values, and invite requesters to schedule them.
 If you skip it, you can do it later with the bookings just created.
-
 
 Developer
 =========

@@ -3,23 +3,6 @@
 Sale purchase stock auto cancel
 ===============================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:ba9675925dd6ad62e7c8f63c3b09becebe1f784abb626401d28b322ceb6ea9d4
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a company-level option to automatically cancel purchase
 orders generated from sales orders (through Dropship or MTO rules) when
 the corresponding sales order is canceled.
@@ -48,7 +31,6 @@ Usage
 - A new purchase order is created.
 - Cancel the sales order. The purchase order will be canceled
   automatically as well.
-
 
 Developer
 =========
