@@ -86,7 +86,7 @@ msgstr "سياسة فوترة المنتجات"
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_res_company__sale_default_invoice_policy
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_res_config_settings__sale_default_invoice_policy
 msgid "Sale Default Invoice Policy"
-msgstr "سياسة فوترة المبيعات الافتراضية"
+msgstr "سياسة الفوترة الافتراضية للمبيعات"
 
 #. module: sale_invoice_policy
 #: model:ir.model,name:sale_invoice_policy.model_sale_order
@@ -96,7 +96,7 @@ msgstr "أمر البيع"
 #. module: sale_invoice_policy
 #: model:ir.model,name:sale_invoice_policy.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_invoice_policy
 #: model:ir.model.fields,help:sale_invoice_policy.field_res_company__sale_default_invoice_policy
@@ -115,4 +115,4 @@ msgid ""
 "\n"
 "        Sales Management: let the user choose the invoice policy on the\n"
 "        order"
-msgstr "إدارة المبيعات: السماح للمستخدم باختيار سياسة الفوترة في الطلب"
+msgstr "إدارة المبيعات: السماح للمستخدم باختيار سياسة الفوترة في أمر البيع"

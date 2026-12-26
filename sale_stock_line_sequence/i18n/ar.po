@@ -34,7 +34,7 @@ msgid ""
 "Not allowed to change the sequence of moves from the picking, you can do it "
 "from the SO."
 msgstr ""
-"غير مسموح بتغيير تسلسل الحركات من عملية الانتقاء، يمكنك القيام بذلك من أمر "
+"غير مسموح بتغيير تسلسل الحركات من إذن التسليم، يمكنك القيام بذلك من أمر "
 "البيع."
 
 #. module: sale_stock_line_sequence

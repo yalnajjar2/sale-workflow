@@ -168,12 +168,12 @@ msgstr "يجب أن يكون القسط فريداً في خطة الفوترة"
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_create_invoice_plan__interval
 msgid "Interval"
-msgstr "الفترة"
+msgstr "الفاصل الزمني"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_create_invoice_plan__interval_type
 msgid "Interval Type"
-msgstr "نوع الفترة"
+msgstr "نوع الفاصل الزمني"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_invoice_plan__invoiced
@@ -183,7 +183,7 @@ msgstr "تم إنشاء فاتورة"
 #. module: sale_invoice_plan
 #: model:ir.actions.act_window,name:sale_invoice_plan.action_view_sale_make_planned_invoice
 msgid "Invoice Order"
-msgstr "ترتيب الفاتورة"
+msgstr "ترتيب الفوترة"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_order__invoice_plan_ids
@@ -204,12 +204,12 @@ msgstr "المبلغ الإجمالي لخطة الفوترة"
 #. module: sale_invoice_plan
 #: model:ir.model,name:sale_invoice_plan.model_sale_invoice_plan
 msgid "Invoice Planning Detail"
-msgstr "تفاصيل تخطيط الفوترة"
+msgstr "تفاصيل خطة الفوترة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_make_planned_invoice
 msgid "Invoice Sales Order"
-msgstr "فاتورة أمر بيع"
+msgstr "فوترة أمر البيع"
 
 #. module: sale_invoice_plan
 #. odoo-python
@@ -241,19 +241,19 @@ msgstr "القسط الأخير"
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_invoice_plan__write_uid
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_make_planned_invoice__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_create_invoice_plan__write_date
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_invoice_plan__write_date
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_make_planned_invoice__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,help:sale_invoice_plan.field_sale_invoice_plan__last
 msgid "Last installment will create invoice use remaining amount"
-msgstr "سيُنشئ القسط الأخير فاتورة باستخدام المبلغ المتبقي"
+msgstr "سيُنشئ القسط الأخير فاتورة بالمبلغ المتبقي"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields.selection,name:sale_invoice_plan.selection__sale_create_invoice_plan__interval_type__month
@@ -274,12 +274,12 @@ msgstr "بدون تعديل"
 #. odoo-python
 #: code:addons/sale_invoice_plan/models/sale_invoice_plan.py:0
 msgid "No matched order line for invoice line"
-msgstr "لا يوجد بند طلب مطابق لبند الفاتورة"
+msgstr "لا يوجد بند أمر بيع مطابق لبند الفاتورة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_filter
 msgid "Not Invoiced"
-msgstr "غير مفوترة"
+msgstr "غير مفوتر"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_filter
@@ -313,7 +313,7 @@ msgstr "الخطط المعلّقة"
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_order__invoice_plan_total_percent
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_tree_readonly
 msgid "Percent"
-msgstr "بالمئة"
+msgstr "النسبة المئوية"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields,field_description:sale_invoice_plan.field_sale_invoice_plan__plan_date
@@ -334,7 +334,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/sale_invoice_plan/models/sale.py:0
 msgid "Please fill percentage for all invoice plan lines"
-msgstr "يرجى ملء النسبة المئوية لجميع بنود خطة الفوترة"
+msgstr "يرجى إدخال النسبة المئوية لجميع بنود خطة الفوترة"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_invoice_plan_filter
@@ -387,7 +387,7 @@ msgstr "ستُستخدم هذه النسبة لحساب الكمية الجدي�
 #. module: sale_invoice_plan
 #: model_terms:ir.actions.act_window,help:sale_invoice_plan.action_sale_invoice_plan
 msgid "This view show all available invoice plan line for reporting purposes"
-msgstr "يعرض هذا العرض جميع بنود خطة الفوترة المتاحة لأغراض التقارير"
+msgstr "تعرض طريقة العرض هذه جميع بنود خطة الفوترة المتاحة لأغراض التقارير"
 
 #. module: sale_invoice_plan
 #: model_terms:ir.ui.view,arch_db:sale_invoice_plan.view_sale_create_invoice_plan
@@ -428,7 +428,7 @@ msgstr "مع خطط معلّقة"
 #. module: sale_invoice_plan
 #: model:ir.model,name:sale_invoice_plan.model_sale_make_planned_invoice
 msgid "Wizard when create invoice by plan"
-msgstr "معالج عند إنشاء فاتورة حسب الخطة"
+msgstr "معالج إنشاء فاتورة وفق الخطة"
 
 #. module: sale_invoice_plan
 #: model:ir.model.fields.selection,name:sale_invoice_plan.selection__sale_create_invoice_plan__interval_type__year
@@ -449,3 +449,8 @@ msgstr "⇒ إزالة خطة الفوترة"
 #: model:ir.module.module,summary:base.module_sale_invoice_plan
 msgid "Add to sales order, ability to manage future invoice plan"
 msgstr "إضافة إمكانية إدارة خطة فوترة مستقبلية إلى أمر البيع"
+
+#. module: sale_invoice_plan
+#: model:decimal.precision,name:sale_invoice_plan.decimal_price
+msgid "Sales Invoice Plan Percent"
+msgstr "نسبة خطة فوترة المبيعات"

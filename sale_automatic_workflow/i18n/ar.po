@@ -113,8 +113,8 @@ msgid ""
 "If this box is checked, when the first invoice is created The service sale "
 "order lines will be included and will be marked as delivered"
 msgstr ""
-"إذا تم تحديد هذا المربع، فعند إنشاء الفاتورة الأولى ستُدرج بنود أمر بيع "
-"الخدمات وستُعلَّم على أنها مُسلَّمة"
+"إذا تم تحديد هذا المربع، فعند إنشاء الفاتورة الأولى ستُدرج بنود أمر البيع "
+"الخاصة بالخدمات وستُعلَّم على أنها مُسلَّمة"
 
 #. module: sale_automatic_workflow
 #: model_terms:ir.ui.view,arch_db:sale_automatic_workflow.sale_workflow_process_view_form
@@ -135,13 +135,13 @@ msgstr "قيد دفتر اليومية"
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_automatic_workflow_job__write_uid
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_automatic_workflow_job__write_date
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__name
@@ -151,17 +151,17 @@ msgstr "الاسم"
 #. module: sale_automatic_workflow
 #: model_terms:ir.ui.view,arch_db:sale_automatic_workflow.sale_workflow_process_view_form
 msgid "Order Configuration"
-msgstr "إعدادات الطلب"
+msgstr "إعدادات أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__order_filter_id
 msgid "Order Filter"
-msgstr "مرشح الطلب"
+msgstr "مرشح أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__order_filter_domain
 msgid "Order Filter Domain"
-msgstr "نطاق مرشح الطلب"
+msgstr "نطاق مرشح أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__property_payment_journal_id
@@ -176,7 +176,7 @@ msgstr "تسجيل الدفعة"
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__payment_filter_id
 msgid "Register Payment Invoice Filter"
-msgstr "مرشح فاتورة تسجيل الدفع"
+msgstr "مرشح فواتير تسجيل الدفعات"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__sale_done
@@ -198,7 +198,7 @@ msgstr "نطاق مرشح إتمام البيع"
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_account_bank_statement_line__workflow_process_id
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_account_move__workflow_process_id
 msgid "Sale Workflow Process"
-msgstr "عملية سير عمل البيع"
+msgstr "سير عمل المبيعات"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__property_journal_id
@@ -220,22 +220,22 @@ msgstr "فريق المبيعات"
 msgid ""
 "Scheduler that will play automatically the validation of invoices, "
 "pickings..."
-msgstr "المجدوِل الذي يعتمد الفواتير وعمليات التسليم تلقائياً..."
+msgstr "المهمة المجدولة التي تعتمد الفواتير وأذونات التسليم تلقائياً..."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,field_description:sale_automatic_workflow.field_sale_workflow_process__send_order_confirmation_mail
 msgid "Send Order Confirmation Mail"
-msgstr "إرسال بريد تأكيد الطلب"
+msgstr "إرسال بريد تأكيد أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__property_journal_id
 msgid "Set default journal to use on invoice"
-msgstr "تعيين اليومية الافتراضية لاستخدامها في الفاتورة"
+msgstr "تعيين دفتر اليومية الافتراضي لاستخدامه في الفاتورة"
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__property_payment_journal_id
 msgid "Set default journal to use on payment"
-msgstr "تعيين اليومية الافتراضية لاستخدامها في الدفع"
+msgstr "تعيين دفتر اليومية الافتراضي لاستخدامه في الدفع"
 
 #. module: sale_automatic_workflow
 #: model_terms:ir.ui.view,arch_db:sale_automatic_workflow.sale_workflow_process_view_form
@@ -273,13 +273,13 @@ msgid ""
 "When checked, after order confirmation, a confirmation email will be sent "
 "(if not already sent)."
 msgstr ""
-"عند التحديد، بعد تأكيد الطلب، سيُرسل بريد إلكتروني للتأكيد (إن لم يكن قد "
+"عند تفعيل هذا الخيار، بعد تأكيد أمر البيع، سيُرسل بريد تأكيد (إن لم يكن قد "
 "أُرسل بالفعل)."
 
 #. module: sale_automatic_workflow
 #: model:ir.model.fields,help:sale_automatic_workflow.field_sale_workflow_process__invoice_date_is_order_date
 msgid "When checked, the invoice date will be the same than the order's date"
-msgstr "عند التحديد، سيكون تاريخ الفاتورة هو نفسه تاريخ الطلب"
+msgstr "عند تفعيل هذا الخيار، سيكون تاريخ الفاتورة هو نفسه تاريخ أمر البيع"
 
 #. module: sale_automatic_workflow
 #: model_terms:ir.ui.view,arch_db:sale_automatic_workflow.sale_workflow_process_view_form
@@ -295,10 +295,45 @@ msgstr "تحذير سير العمل"
 #. module: sale_automatic_workflow
 #: model:ir.module.module,shortdesc:base.module_sale_automatic_workflow
 msgid "Sale Automatic Workflow"
-msgstr "سير عمل البيع التلقائي"
+msgstr "سير عمل المبيعات التلقائي"
 
 #. module: sale_automatic_workflow
 #: model:ir.module.module,summary:base.module_sale_automatic_workflow
 msgid ""
 "Automate sale order workflows with default values and automatic actions"
 msgstr "أتمتة سير عمل أوامر البيع بقيم افتراضية وإجراءات تلقائية"
+
+#. module: sale_automatic_workflow
+#: model:ir.filters,name:sale_automatic_workflow.automatic_workflow_order_filter
+msgid "Automatic Workflow Order Filter"
+msgstr "مرشح أوامر البيع في سير العمل التلقائي"
+
+#. module: sale_automatic_workflow
+#: model:ir.filters,name:sale_automatic_workflow.automatic_workflow_create_invoice_filter
+msgid "Automatic Workflow Create Invoice Filter"
+msgstr "مرشح إنشاء الفواتير في سير العمل التلقائي"
+
+#. module: sale_automatic_workflow
+#: model:ir.filters,name:sale_automatic_workflow.automatic_workflow_validate_invoice_filter
+msgid "Automatic Workflow Validate Invoice Filter"
+msgstr "مرشح اعتماد الفواتير في سير العمل التلقائي"
+
+#. module: sale_automatic_workflow
+#: model:ir.filters,name:sale_automatic_workflow.automatic_workflow_sale_done_filter
+msgid "Automatic Workflow Sale Done Filter"
+msgstr "مرشح إتمام أوامر البيع في سير العمل التلقائي"
+
+#. module: sale_automatic_workflow
+#: model:ir.filters,name:sale_automatic_workflow.automatic_workflow_payment_filter
+msgid "Automatic Workflow Payment Filter"
+msgstr "مرشح السداد في سير العمل التلقائي"
+
+#. module: sale_automatic_workflow
+#: model:sale.workflow.process,name:sale_automatic_workflow.automatic_validation
+msgid "Automatic"
+msgstr "تلقائي"
+
+#. module: sale_automatic_workflow
+#: model:sale.workflow.process,name:sale_automatic_workflow.manual_validation
+msgid "Manual"
+msgstr "يدوي"

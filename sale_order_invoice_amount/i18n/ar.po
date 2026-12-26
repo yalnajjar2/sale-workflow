@@ -26,12 +26,12 @@ msgstr "المبلغ المفوتر"
 #: code:addons/sale_order_invoice_amount/static/src/xml/tax_totals.xml:0
 #: model_terms:ir.ui.view,arch_db:sale_order_invoice_amount.view_quotation_list_with_onboarding_invoiced_amount
 msgid "Amount to Invoice"
-msgstr "المبلغ المراد فوترته"
+msgstr "المبلغ المطلوب فوترته"
 
 #. module: sale_order_invoice_amount
 #: model_terms:ir.ui.view,arch_db:sale_order_invoice_amount.view_order_list_invoiced_amount
 msgid "Amount to invoice"
-msgstr "المبلغ بانتظار الفوترة"
+msgstr "المبلغ المطلوب فوترته"
 
 #. module: sale_order_invoice_amount
 #: model:ir.model.fields,field_description:sale_order_invoice_amount.field_sale_order__display_name

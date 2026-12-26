@@ -69,7 +69,7 @@ msgstr "سبب حظر التسليم"
 #. module: sale_stock_picking_blocking
 #: model_terms:ir.ui.view,arch_db:sale_stock_picking_blocking.view_sales_order_filter
 msgid "Delivery Blocked Sales"
-msgstr "المبيعات المحظورة التسليم"
+msgstr "أوامر البيع محظورة التسليم"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__description
@@ -97,12 +97,12 @@ msgstr "المعرف"
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__name
@@ -128,7 +128,7 @@ msgstr "إلغاء حظر التسليم في أوامر البيع"
 #: model:ir.actions.act_window,name:sale_stock_picking_blocking.action_sale_stock_picking_blocking_reason
 #: model:ir.model,name:sale_stock_picking_blocking.model_sale_delivery_block_reason
 msgid "Sale Delivery Block Reason"
-msgstr "سبب حظر تسليم البيع"
+msgstr "سبب حظر التسليم"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__sale_order_ids
@@ -143,7 +143,7 @@ msgstr "أمر البيع"
 #. module: sale_stock_picking_blocking
 #: model:ir.model,name:sale_stock_picking_blocking.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,help:sale_stock_picking_blocking.field_res_partner__default_delivery_block
@@ -159,7 +159,7 @@ msgid ""
 "Set a reason to block by default the deliveries in this payment term sales "
 "orders."
 msgstr ""
-"عيّن سبباً لحظر عمليات التسليم افتراضياً في أوامر البيع ذات شرط الدفع هذا."
+"عيّن سبباً لحظر أذونات التسليم افتراضياً في أوامر البيع ذات شروط السداد هذه."
 
 #. module: sale_stock_picking_blocking
 #. odoo-python
@@ -170,9 +170,23 @@ msgstr "لا يمكنك حظر أمر بيع مع تفعيل \"auto_done_setting
 #. module: sale_stock_picking_blocking
 #: model:ir.module.module,shortdesc:base.module_sale_stock_picking_blocking
 msgid "Sale Stock Picking Blocking"
-msgstr "حظر عمليات التسليم لأوامر البيع"
+msgstr "حظر أذونات التسليم لأوامر البيع"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.module.module,summary:base.module_sale_stock_picking_blocking
 msgid "Allow you to block the creation of deliveries from a sale order."
 msgstr "يتيح لك حظر إنشاء عمليات التسليم من أمر البيع."
+
+#. module: sale_stock_picking_blocking
+#: model:sale.delivery.block.reason,name:sale_stock_picking_blocking.pay_before_delivery
+msgid "Pay Before Delivery"
+msgstr "السداد قبل التسليم"
+
+#. module: sale_stock_picking_blocking
+#: model:sale.delivery.block.reason,description:sale_stock_picking_blocking.pay_before_delivery
+msgid ""
+"Used to block the creation of deliveries until the customer pays.\n"
+"Since you are not creating any procurement nor move, no demand will be generated or stock assigned to fulfill this sales order."
+msgstr ""
+"يُستخدم لحظر إنشاء عمليات التسليم حتى يسدّد العميل.\n"
+"وبما أنه لا يتم إنشاء أي توريد أو حركة مخزون، فلن يُولَّد أي طلب ولن يُخصَّص مخزون لتنفيذ أمر البيع هذا."

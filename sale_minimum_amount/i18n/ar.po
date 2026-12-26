@@ -57,3 +57,13 @@ msgstr "أمر البيع"
 #: model:ir.module.module,summary:base.module_sale_minimum_amount
 msgid "Minimum sale order amount per customer"
 msgstr "الحد الأدنى لمبلغ أمر البيع لكل عميل"
+
+#. module: sale_minimum_amount
+#: model:sale.approval.block.reason,name:sale_minimum_amount.minimum_amount_block_reason
+msgid "Minimum Amount per Customer"
+msgstr "الحد الأدنى للمبلغ لكل عميل"
+
+#. module: sale_minimum_amount
+#: model:sale.approval.block.reason,description:sale_minimum_amount.minimum_amount_block_reason
+msgid "Set total minimum amount (before taxes) for a customer."
+msgstr "تعيين إجمالي الحد الأدنى للمبلغ (قبل الضرائب) للعميل."

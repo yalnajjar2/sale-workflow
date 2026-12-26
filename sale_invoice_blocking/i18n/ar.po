@@ -61,12 +61,12 @@ msgstr "أسباب حظر الفوترة"
 #. module: sale_invoice_blocking
 #: model:ir.model.fields,field_description:sale_invoice_blocking.field_invoice_blocking_reason__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_invoice_blocking
 #: model:ir.model.fields,field_description:sale_invoice_blocking.field_invoice_blocking_reason__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_invoice_blocking
 #: model:ir.model.fields,field_description:sale_invoice_blocking.field_invoice_blocking_reason__name
@@ -86,12 +86,12 @@ msgstr "أمر البيع"
 #. module: sale_invoice_blocking
 #: model:ir.model.constraint,message:sale_invoice_blocking.constraint_invoice_blocking_reason_name_uniq
 msgid "You cannot have two invoice blocking reasons with the same name."
-msgstr "لا يمكنك امتلاك سببين لحظر الفوترة بنفس الاسم."
+msgstr "لا يمكن إنشاء سببين لحظر الفوترة بالاسم نفسه."
 
 #. module: sale_invoice_blocking
 #: model:ir.module.module,shortdesc:base.module_sale_invoice_blocking
 msgid "Sale Invoice Blocking"
-msgstr "حظر فاتورة البيع"
+msgstr "حظر الفوترة"
 
 #. module: sale_invoice_blocking
 #: model:ir.module.module,summary:base.module_sale_invoice_blocking

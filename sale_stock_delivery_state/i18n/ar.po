@@ -51,7 +51,7 @@ msgstr "أمر البيع"
 #. module: sale_stock_delivery_state
 #: model:ir.module.module,shortdesc:base.module_sale_stock_delivery_state
 msgid "Sale Stock Delivery State"
-msgstr "حالة تسليم أوامر البيع والمخزون"
+msgstr "حالة التسليم في المبيعات والمخزون"
 
 #. module: sale_stock_delivery_state
 #: model:ir.module.module,summary:base.module_sale_stock_delivery_state

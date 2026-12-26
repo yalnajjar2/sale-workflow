@@ -43,7 +43,7 @@ msgstr "إنشاء عميل"
 #. module: sale_invoice_frequency
 #: model_terms:ir.actions.act_window,help:sale_invoice_frequency.sale_invoice_frequency_action
 msgid "Create a new invoicing frequency record"
-msgstr "إنشاء سجل جديد لتكرار الفوترة"
+msgstr "إنشاء سجل جديد لدورية الفوترة"
 
 #. module: sale_invoice_frequency
 #: model:ir.model.fields,field_description:sale_invoice_frequency.field_sale_invoice_frequency__create_uid
@@ -77,7 +77,7 @@ msgstr "المعرف"
 #. module: sale_invoice_frequency
 #: model_terms:ir.ui.view,arch_db:sale_invoice_frequency.view_sales_order_filter
 msgid "Invoice frequency"
-msgstr "تكرار الفاتورة"
+msgstr "وتيرة الفوترة"
 
 #. module: sale_invoice_frequency
 #: model:ir.actions.act_window,name:sale_invoice_frequency.sale_invoice_frequency_action
@@ -102,17 +102,17 @@ msgstr "تكرار الفوترة لهذا العميل"
 #. module: sale_invoice_frequency
 #: model:ir.model.fields,help:sale_invoice_frequency.field_sale_order__invoice_frequency_id
 msgid "Invoicing frequency for this order"
-msgstr "تكرار الفوترة لهذا الطلب"
+msgstr "تكرار الفوترة لأمر البيع هذا"
 
 #. module: sale_invoice_frequency
 #: model:ir.model.fields,field_description:sale_invoice_frequency.field_sale_invoice_frequency__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_invoice_frequency
 #: model:ir.model.fields,field_description:sale_invoice_frequency.field_sale_invoice_frequency__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_invoice_frequency
 #: model:sale.invoice.frequency,name:sale_invoice_frequency.sale_invoice_frequency_monthly
@@ -149,9 +149,9 @@ msgstr "أسبوعيًا"
 #. module: sale_invoice_frequency
 #: model:ir.module.module,shortdesc:base.module_sale_invoice_frequency
 msgid "Sale Invoice Frequency"
-msgstr "تكرار فاتورة البيع"
+msgstr "دورية الفوترة"
 
 #. module: sale_invoice_frequency
 #: model:ir.module.module,summary:base.module_sale_invoice_frequency
 msgid "Define the invoice frequency for customers"
-msgstr "تعريف تكرار الفوترة للعملاء"
+msgstr "تعريف دورية الفوترة للعملاء"

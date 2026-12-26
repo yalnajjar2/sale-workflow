@@ -81,7 +81,7 @@ msgstr "متغير المنتج"
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model,name:sale_order_line_price_lock_by_pricelist.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.model.fields,help:sale_order_line_price_lock_by_pricelist.field_sale_order_line__origin_pricelist_item_id
@@ -89,7 +89,7 @@ msgid ""
 "Technical field to get the base pricelist item that has the origin price "
 "calculation"
 msgstr ""
-"حقل تقني للحصول على بند قائمة الأسعار الأساسي الذي يحتوي على حساب السعر "
+"حقل تقني للحصول على بند قائمة الأسعار الأساسي الذي استُخدم في حساب السعر "
 "الأصلي"
 
 #. module: sale_order_line_price_lock_by_pricelist
@@ -98,7 +98,7 @@ msgid ""
 "This flag will make the price_unit and discount readonly based on the "
 "pricelist locking criterias"
 msgstr ""
-"سيجعل هذا العلم سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة "
+"سيجعل هذا الخيار سعر الوحدة والخصم للقراءة فقط بناءً على معايير قفل قائمة "
 "الأسعار"
 
 #. module: sale_order_line_price_lock_by_pricelist
@@ -109,4 +109,4 @@ msgstr "قفل بند البيع حسب قائمة الأسعار"
 #. module: sale_order_line_price_lock_by_pricelist
 #: model:ir.module.module,summary:base.module_sale_order_line_price_lock_by_pricelist
 msgid "Lock price or discount edition depending on pricelist items"
-msgstr "قفل تحرير السعر أو الخصم حسب بنود قائمة الأسعار"
+msgstr "قفل تعديل السعر أو الخصم وفق بنود قائمة الأسعار"

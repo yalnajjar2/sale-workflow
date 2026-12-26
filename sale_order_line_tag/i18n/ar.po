@@ -40,12 +40,12 @@ msgstr "المعرف"
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line_tag__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line_tag__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_line_tag
 #: model:ir.model.fields,field_description:sale_order_line_tag.field_sale_order_line_tag__name
@@ -55,7 +55,7 @@ msgstr "الاسم"
 #. module: sale_order_line_tag
 #: model:ir.model,name:sale_order_line_tag.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_tag
 #: model:ir.model,name:sale_order_line_tag.model_sale_order_line_tag

@@ -33,7 +33,7 @@ msgstr "<span>مبلغ الخصم الثابت</span>"
 #. module: sale_fixed_discount
 #: model_terms:ir.ui.view,arch_db:sale_fixed_discount.report_saleorder_document
 msgid "<span>Discount Amount (%)</span>"
-msgstr "<span>مبلغ الخصم (%)</span>"
+msgstr "<span>نسبة الخصم (%)</span>"
 
 #. module: sale_fixed_discount
 #: model:ir.model.fields,field_description:sale_fixed_discount.field_sale_order_line__discount_fixed
@@ -58,7 +58,7 @@ msgstr "المعرف"
 #. module: sale_fixed_discount
 #: model:ir.model,name:sale_fixed_discount.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_fixed_discount
 #. odoo-python

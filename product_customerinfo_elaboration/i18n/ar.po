@@ -39,12 +39,12 @@ msgstr "عمليات التجهيز"
 #. module: product_supplierinfo_for_customer_elaboration
 #: model:ir.model,name:product_supplierinfo_for_customer_elaboration.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: product_customerinfo_elaboration
 #: model:ir.module.module,shortdesc:base.module_product_customerinfo_elaboration
 msgid "Product customer info elaboration"
-msgstr "تجهيز معلومات عميل المنتج"
+msgstr "تجهيز معلومات المنتج لدى العميل"
 
 #. module: product_customerinfo_elaboration
 #: model:ir.module.module,summary:base.module_product_customerinfo_elaboration

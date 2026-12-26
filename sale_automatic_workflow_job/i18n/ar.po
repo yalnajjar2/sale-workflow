@@ -37,7 +37,7 @@ msgstr "المعرف"
 #. odoo-python
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
 msgid "Mark sales order %s as done"
-msgstr "تعليم أمر البيع %s كمنجز"
+msgstr "إنهاء أمر البيع %s"
 
 #. module: sale_automatic_workflow_job
 #: model:ir.model,name:sale_automatic_workflow_job.model_queue_job
@@ -47,20 +47,20 @@ msgstr "مهمة قائمة الانتظار"
 #. module: sale_automatic_workflow_job
 #: model:ir.module.module,shortdesc:base.module_sale_automatic_workflow_job
 msgid "Sale Automatic Workflow Job"
-msgstr "مهمة سير العمل التلقائي للبيع"
+msgstr "مهمة سير عمل المبيعات التلقائي"
 
 #. module: sale_automatic_workflow_job
 #: model:ir.model,name:sale_automatic_workflow_job.model_automatic_workflow_job
 msgid ""
 "Scheduler that will play automatically the validation of invoices, "
 "pickings..."
-msgstr "المجدوِل الذي يعتمد الفواتير وعمليات التسليم تلقائياً..."
+msgstr "المهمة المجدولة التي تعتمد الفواتير وأذونات التسليم تلقائياً..."
 
 #. module: sale_automatic_workflow_job
 #. odoo-python
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
 msgid "Send order %s confirmation mail"
-msgstr "إرسال بريد تأكيد الطلب %s"
+msgstr "إرسال بريد تأكيد أمر البيع %s"
 
 #. module: sale_automatic_workflow_job
 #. odoo-python

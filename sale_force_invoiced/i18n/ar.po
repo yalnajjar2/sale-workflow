@@ -45,7 +45,7 @@ msgstr "أمر البيع"
 #. module: sale_force_invoiced
 #: model:ir.model,name:sale_force_invoiced.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_force_invoiced
 #: model:ir.model.fields,help:sale_force_invoiced.field_sale_order__force_invoiced

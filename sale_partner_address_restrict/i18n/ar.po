@@ -98,7 +98,7 @@ msgstr "نطاق تقييد عنوان الشريك"
 #: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_company__sale_partner_address_restriction
 #: model:ir.model.fields,field_description:sale_partner_address_restrict.field_res_config_settings__sale_partner_address_restriction
 msgid "Sale Partner Address Restriction"
-msgstr "تقييد عنوان شريك البيع"
+msgstr "تقييد عناوين الشريك في المبيعات"
 
 #. module: sale_partner_address_restrict
 #: model:ir.model,name:sale_partner_address_restrict.model_sale_order

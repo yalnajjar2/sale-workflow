@@ -33,7 +33,7 @@ msgstr "أنشئ في"
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_pricelist_item__display_applied_on
 msgid "Display Applied On"
-msgstr "عرض ما تم التطبيق عليه"
+msgstr "إظهار نطاق التطبيق"
 
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_price_category__display_name
@@ -54,12 +54,12 @@ msgstr "المعرف"
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_price_category__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_price_category__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_price_category__name
@@ -90,7 +90,7 @@ msgstr "قائمة الأسعار"
 #: model:ir.model.fields,help:product_price_category.field_product_pricelist_item__applied_on
 #: model:ir.model.fields,help:product_price_category.field_product_pricelist_item__display_applied_on
 msgid "Pricelist Item applicable on selected option"
-msgstr "عنصر قائمة الأسعار القابل للتطبيق على الخيار المحدد"
+msgstr "بند قائمة الأسعار المنطبق على الخيار المحدد"
 
 #. module: product_price_category
 #: model:ir.model,name:product_price_category.model_product_pricelist_item
@@ -113,8 +113,8 @@ msgid ""
 "Specify a product price category if this rule only applies to one price "
 "category. Keep empty otherwise."
 msgstr ""
-"حدّد فئة سعر للمنتج إذا كانت هذه القاعدة تنطبق على فئة سعر واحدة فقط. اتركه "
-"فارغاً بخلاف ذلك."
+"حدّد فئة أسعار المنتج إذا كانت هذه القاعدة تنطبق على فئة أسعار واحدة فقط. "
+"اتركها فارغة بخلاف ذلك."
 
 #. module: product_price_category
 #: model:ir.module.module,summary:base.module_product_price_category

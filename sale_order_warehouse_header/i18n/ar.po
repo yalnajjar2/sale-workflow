@@ -23,7 +23,7 @@ msgstr "المستودع"
 #. module: sale_order_warehouse_header
 #: model:ir.module.module,shortdesc:base.module_sale_order_warehouse_header
 msgid "Sale Order Warehouse Header"
-msgstr "مستودع أمر البيع في الترويسة"
+msgstr "إظهار مستودع أمر البيع في الترويسة"
 
 #. module: sale_order_warehouse_header
 #: model:ir.module.module,summary:base.module_sale_order_warehouse_header

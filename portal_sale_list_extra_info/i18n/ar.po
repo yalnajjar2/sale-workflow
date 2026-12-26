@@ -30,7 +30,7 @@ msgstr "مرجع طلب العميل."
 #. module: portal_sale_list_extra_info
 #: model:ir.module.module,shortdesc:base.module_portal_sale_list_extra_info
 msgid "Portal Sale List Extra Info"
-msgstr "معلومات إضافية في قائمة البيع بالبوابة"
+msgstr "معلومات إضافية في قائمة المبيعات بالبوابة"
 
 #. module: portal_sale_list_extra_info
 #: model:ir.module.module,summary:base.module_portal_sale_list_extra_info

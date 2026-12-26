@@ -35,7 +35,7 @@ msgstr ""
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Add recommended with zero units included"
-msgstr "إضافة الموصى به مع وحدات مضمّنة صفر"
+msgstr "إضافة المنتجات الموصى بها حتى لو كانت الوحدات المضمّنة صفراً"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
@@ -136,7 +136,7 @@ msgstr "المفضلة"
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_res_company__force_zero_units_included
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_res_config_settings__force_zero_units_included
 msgid "Force Zero Units Included"
-msgstr "فرض وحدات مضمّنة صفر"
+msgstr "فرض تضمين صفر وحدة"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
@@ -158,9 +158,8 @@ msgid ""
 "                                 Delivery Address instead of customer on "
 "sale orders                                 recommendation"
 msgstr ""
-"إذا تم تحديد هذا، فسيأخذ في الاعتبار افتراضياً"
-"                                 عنوان التسليم بدلاً من العميل في أوامر "
-"البيع                                 التوصية"
+"إذا حُدّد هذا الخيار، ستعتمد التوصية في أوامر البيع افتراضياً على عنوان "
+"التسليم بدلاً من العميل"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_sale_order_recommendation_line__pricelist_id
@@ -182,13 +181,13 @@ msgstr "مرجع داخلي"
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__write_uid
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__write_date
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation_line__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields.selection,name:sale_order_product_recommendation.selection__res_config_settings__default_sale_recommendation_price_origin__last_sale_price
@@ -210,7 +209,7 @@ msgstr "الاسم"
 #. odoo-python
 #: code:addons/sale_order_product_recommendation/wizards/sale_order_recommendation.py:0
 msgid "Nothing found! Modify your criteria or fill the order manually."
-msgstr "لم يتم العثور على شيء! عدّل معاييرك أو املأ الأمر يدوياً."
+msgstr "لم يتم العثور على شيء! عدّل معاييرك أو أدخل أمر البيع يدوياً."
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__line_amount
@@ -274,7 +273,7 @@ msgstr "مصدر سعر المنتج"
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Product recommendation price origin"
-msgstr "مصدر سعر المنتج الموصى به"
+msgstr "مصدر سعر توصية المنتج"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__line_ids
@@ -336,7 +335,7 @@ msgstr "توصيات أمر البيع"
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid ""
 "Select the origin for display product price in sale orders recommendation"
-msgstr "اختر الأصل لعرض سعر المنتج في توصيات أوامر البيع"
+msgstr "اختر مصدر عرض سعر المنتج في توصيات أوامر البيع"
 
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,help:sale_order_product_recommendation.field_sale_order_recommendation__line_amount

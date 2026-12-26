@@ -48,7 +48,7 @@ msgid ""
 "priority for all the order lines"
 msgstr ""
 "أولوية أمر البيع هذا. سيؤدي تعيين قيمة يدوياً هنا إلى تعيينها كأولوية لجميع "
-"بنود الأمر"
+"بنود أمر البيع"
 
 #. module: sale_order_priority
 #: model:ir.model,name:sale_order_priority.model_sale_order
@@ -58,7 +58,7 @@ msgstr "أمر البيع"
 #. module: sale_order_priority
 #: model:ir.model,name:sale_order_priority.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_priority
 #: model:ir.model,name:sale_order_priority.model_stock_move

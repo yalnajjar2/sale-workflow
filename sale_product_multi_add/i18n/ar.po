@@ -69,13 +69,13 @@ msgstr "العناصر"
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__write_uid
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_product_multi_add
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products__write_date
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_product_multi_add
 #: model:ir.model.fields,field_description:sale_product_multi_add.field_sale_import_products_items__product_id
@@ -135,4 +135,4 @@ msgstr "إضافة منتجات متعددة في البيع"
 msgid ""
 "\n"
 "        Sale Product Multi Add "
-msgstr "إضافة منتجات متعددة إلى البيع"
+msgstr "إضافة منتجات متعددة إلى أمر البيع"

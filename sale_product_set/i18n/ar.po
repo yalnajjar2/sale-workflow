@@ -123,12 +123,12 @@ msgstr "المعرف"
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_sale_product_set_wizard__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_product_set
 #: model_terms:ir.ui.view,arch_db:sale_product_set.res_config_settings_inherit_view
@@ -170,7 +170,7 @@ msgstr "تخطي المنتجات الموجودة"
 #. module: sale_product_set
 #: model:ir.model.fields,field_description:sale_product_set.field_res_config_settings__archive_partner_product_sets
 msgid "Sync product sets active state with partner"
-msgstr "مزامنة حالة نشاط مجموعات المنتجات مع الشريك"
+msgstr "مزامنة حالة تفعيل مجموعات المنتجات مع الشريك"
 
 #. module: sale_product_set
 #: model:ir.model.fields,help:sale_product_set.field_res_config_settings__archive_partner_product_sets

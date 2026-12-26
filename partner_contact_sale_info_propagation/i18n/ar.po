@@ -38,9 +38,9 @@ msgstr "المعرف"
 #. module: partner_contact_sale_info_propagation
 #: model:ir.module.module,shortdesc:base.module_partner_contact_sale_info_propagation
 msgid "Partner contact sale info propagation"
-msgstr "نشر معلومات البيع لجهة اتصال الشريك"
+msgstr "نقل معلومات مبيعات جهة اتصال الشريك تلقائياً"
 
 #. module: partner_contact_sale_info_propagation
 #: model:ir.module.module,summary:base.module_partner_contact_sale_info_propagation
 msgid "Propagate the Salesperson from Company to Contacts"
-msgstr "نشر مندوب المبيعات من الشركة إلى جهات الاتصال"
+msgstr "نقل مندوب المبيعات من الشركة إلى جهات الاتصال تلقائياً"

@@ -98,7 +98,7 @@ msgstr "الاسم المعروض"
 #. module: sale_manual_delivery
 #: model_terms:ir.actions.act_window,help:sale_manual_delivery.action_order_line_delivery_tree
 msgid "Here is a list of each sales order line to be invoiced."
-msgstr "فيما يلي قائمة بكل بند أمر بيع يجب فوترته."
+msgstr "فيما يلي قائمة ببنود أمر البيع المطلوب فوترتها."
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_crm_team__id
@@ -125,23 +125,23 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__write_uid
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__write_date
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_manual_delivery__route_id
 msgid "Leave it blank to use the same route that is in the sale line"
-msgstr "اتركه فارغاً لاستخدام نفس المسار الموجود في بند البيع"
+msgstr "اتركه فارغاً لاستخدام نفس المسار الموجود في بند أمر البيع"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery__line_ids
 msgid "Lines to validate"
-msgstr "بنود للتحقق"
+msgstr "بنود بانتظار الاعتماد"
 
 #. module: sale_manual_delivery
 #: model:ir.model,name:sale_manual_delivery.model_manual_delivery
@@ -175,7 +175,7 @@ msgstr "يرجى اختيار شريك واحد في كل مرة"
 #. module: sale_manual_delivery
 #: model_terms:ir.ui.view,arch_db:sale_manual_delivery.manual_delivery_wizard_form
 msgid "Procured"
-msgstr "تم توفيره"
+msgstr "تم توريده"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__product_id
@@ -191,7 +191,7 @@ msgstr "الكمية"
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_manual_delivery_line__qty_procured
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_sale_order_line__qty_procured
 msgid "Quantity Procured"
-msgstr "الكمية الموفّرة"
+msgstr "الكمية المورّدة"
 
 #. module: sale_manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_manual_delivery_line__qty_procured
@@ -207,7 +207,7 @@ msgstr "الكمية المطلوبة في أمر البيع المرتبط"
 #. module: sale_manual_delivery
 #: model:ir.model.fields,field_description:sale_manual_delivery.field_sale_order_line__qty_to_procure
 msgid "Quantity to Procure"
-msgstr "الكمية المراد توفيرها"
+msgstr "الكمية المراد توريدها"
 
 #. module: sale_manual_delivery
 #: model:ir.model,name:sale_manual_delivery.model_stock_reference
@@ -233,7 +233,7 @@ msgstr "أمر البيع"
 #. module: sale_manual_delivery
 #: model:ir.model,name:sale_manual_delivery.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_manual_delivery
 #: model_terms:ir.ui.view,arch_db:sale_manual_delivery.view_sales_order_undelivered_line_filter
@@ -241,8 +241,8 @@ msgid ""
 "Sales Order Lines that are confirmed, done or in exception state and no "
 "delivery is created to satisfy them"
 msgstr ""
-"بنود أوامر البيع المؤكدة أو المنتهية أو في حالة استثناء ولم يُنشأ تسليم "
-"لتلبيتها"
+"بنود أوامر البيع المؤكدة أو المكتملة أو في حالة استثناء ولم يُنشأ إذن تسليم "
+"لتنفيذها"
 
 #. module: sale_manual_delivery
 #: model:ir.model,name:sale_manual_delivery.model_crm_team
@@ -262,7 +262,7 @@ msgstr "حركة المخزون"
 #. module: sale_manual_delivery
 #: model:ir.model.fields,help:sale_manual_delivery.field_sale_order_line__qty_to_procure
 msgid "There is Pending qty to add to a delivery"
-msgstr "توجد كمية معلّقة لإضافتها إلى تسليم"
+msgstr "توجد كمية متبقية لإضافتها إلى إذن تسليم"
 
 #. module: sale_manual_delivery
 #: model_terms:ir.ui.view,arch_db:sale_manual_delivery.view_sales_order_undelivered_line_filter

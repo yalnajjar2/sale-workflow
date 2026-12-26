@@ -78,7 +78,7 @@ msgstr "أمر البيع"
 #. module: sale_global_discount
 #: model:ir.model,name:sale_global_discount.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_global_discount
 #: model:ir.model,name:sale_global_discount.model_account_tax

@@ -19,7 +19,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale_partner_sale_contact.report_invoice_document
 #: model_terms:ir.ui.view,arch_db:sale_partner_sale_contact.report_saleorder_document
 msgid "<strong>Sale Contact:</strong>"
-msgstr "<strong>جهة اتصال البيع:</strong>"
+msgstr "<strong>جهة اتصال المبيعات:</strong>"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,name:sale_partner_sale_contact.model_res_company
@@ -43,7 +43,8 @@ msgid ""
 "Contact person for this invoice. Only child contacts of the partner can be "
 "selected."
 msgstr ""
-"الشخص المسؤول عن هذه الفاتورة. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+"جهة الاتصال الخاصة بهذه الفاتورة. يمكن اختيار جهات الاتصال الفرعية للشريك "
+"فقط."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,help:sale_partner_sale_contact.field_sale_contact_mixin__sale_contact_partner_id
@@ -52,7 +53,7 @@ msgid ""
 "Contact person for this record. Only child contacts of the partner can be "
 "selected."
 msgstr ""
-"الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+"جهة الاتصال الخاصة بهذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,website_form_label:sale_partner_sale_contact.model_res_partner
@@ -73,12 +74,12 @@ msgstr "الاسم المعروض"
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_company__sale_display_contact_on_reports
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_config_settings__sale_display_contact_on_reports
 msgid "Display sale contact on reports"
-msgstr "عرض جهة اتصال البيع في التقارير"
+msgstr "عرض جهة اتصال المبيعات في التقارير"
 
 #. module: sale_partner_sale_contact
 #: model_terms:ir.ui.view,arch_db:sale_partner_sale_contact.res_config_settings_view_form
 msgid "Display the sale contact on sale orders and invoices PDF reports"
-msgstr "عرض جهة اتصال البيع في تقارير PDF لأوامر البيع والفواتير"
+msgstr "عرض جهة اتصال المبيعات في تقارير PDF لأوامر البيع والفواتير"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_account_move__id
@@ -97,7 +98,8 @@ msgid ""
 "If enabled, the sale contact will be displayed on sale orders and invoices "
 "PDF reports."
 msgstr ""
-"إذا تم التفعيل، ستُعرض جهة اتصال البيع في تقارير PDF لأوامر البيع والفواتير."
+"إذا تم التفعيل، ستُعرض جهة اتصال المبيعات في تقارير PDF لأوامر البيع "
+"والفواتير."
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,name:sale_partner_sale_contact.model_account_move
@@ -110,24 +112,24 @@ msgstr "قيد دفتر اليومية"
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_sale_contact_mixin__sale_contact_partner_id
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_sale_order__sale_contact_partner_id
 msgid "Sale Contact"
-msgstr "جهة اتصال البيع"
+msgstr "جهة اتصال المبيعات"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_partner__sale_contact_invoice_ids
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_users__sale_contact_invoice_ids
 msgid "Sale Contact Invoice"
-msgstr "جهة اتصال البيع للفاتورة"
+msgstr "جهة اتصال المبيعات للفوترة"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,name:sale_partner_sale_contact.model_sale_contact_mixin
 msgid "Sale Contact Mixin"
-msgstr "مزيج جهة اتصال البيع"
+msgstr "مزيج جهة اتصال المبيعات"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_partner__sale_contact_sale_ids
 #: model:ir.model.fields,field_description:sale_partner_sale_contact.field_res_users__sale_contact_sale_ids
 msgid "Sale Contact Sale"
-msgstr "جهة اتصال البيع للبيع"
+msgstr "جهة اتصال المبيعات لأمر البيع"
 
 #. module: sale_partner_sale_contact
 #: model:ir.model,name:sale_partner_sale_contact.model_sale_order
@@ -137,9 +139,9 @@ msgstr "أمر البيع"
 #. module: sale_partner_sale_contact
 #: model:ir.module.module,shortdesc:base.module_sale_partner_sale_contact
 msgid "Sale Partner Sale Contact"
-msgstr "جهة اتصال البيع للشريك"
+msgstr "جهة اتصال المبيعات للشريك"
 
 #. module: sale_partner_sale_contact
 #: model:ir.module.module,summary:base.module_sale_partner_sale_contact
 msgid "Add sale contact person field to quotations, orders, and invoices"
-msgstr "إضافة حقل جهة اتصال البيع إلى عروض الأسعار والطلبات والفواتير"
+msgstr "إضافة حقل جهة اتصال المبيعات إلى عروض الأسعار وأوامر البيع والفواتير"

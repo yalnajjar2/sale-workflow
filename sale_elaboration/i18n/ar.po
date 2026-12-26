@@ -77,7 +77,7 @@ msgstr "عرض ملاحظات التجهيز على أذونات التسليم"
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_res_config_settings__group_elaboration_note_on_picking_operations
 msgid "Display Elaboration notes on Picking Operations"
-msgstr "عرض ملاحظات التجهيز على عمليات الانتقاء"
+msgstr "عرض ملاحظات التجهيز على أذونات التسليم"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_category__display_name
@@ -131,7 +131,7 @@ msgstr "ستظهر ملاحظات التجهيز على إذن التسليم"
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.res_config_settings_view
 msgid "Elaboration notes will appear on the picking operations report"
-msgstr "ستظهر ملاحظات التجهيز على تقرير عمليات الانتقاء"
+msgstr "ستظهر ملاحظات التجهيز على تقرير أذونات التسليم"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_order_form
@@ -197,7 +197,7 @@ msgstr "تضمين ملاحظات التجهيز على إذن التسليم"
 #. module: sale_elaboration
 #: model:res.groups,name:sale_elaboration.group_elaboration_note_on_picking_operations
 msgid "Include elaboration notes on picking operations"
-msgstr "تضمين ملاحظات التجهيز على عمليات الانتقاء"
+msgstr "تضمين ملاحظات التجهيز على أذونات التسليم"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_mixin__is_elaboration
@@ -207,7 +207,7 @@ msgstr "تضمين ملاحظات التجهيز على عمليات الانت�
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__is_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_move_search
 msgid "Is Elaboration"
-msgstr "تجهيز"
+msgstr "هل هو تجهيز؟"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,help:sale_elaboration.field_product_product__elaboration_profile_id
@@ -220,13 +220,13 @@ msgstr "اترك هذا الحقل فارغًا لاستخدام القيمة ا
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__write_uid
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_profile__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__write_date
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_profile__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__name
@@ -264,7 +264,7 @@ msgstr "مزيج تجهيز المنتج"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_stock_move_line
 msgid "Product Moves (Stock Move Line)"
-msgstr "تحركات المنتج (بنود حركة المخزون)"
+msgstr "حركات مخزون المنتج (بنود حركات المخزون)"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_product
@@ -274,7 +274,7 @@ msgstr "متغير المنتج"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_elaboration_profile
 msgid "Product elaboration profiles"
-msgstr "ملفات تجهيز المنتج"
+msgstr "ملفات تعريف تجهيز المنتج"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_elaboration
@@ -320,7 +320,7 @@ msgstr "أمر البيع"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__salesman_id

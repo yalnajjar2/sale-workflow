@@ -38,13 +38,13 @@ msgstr "يُطبق على"
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sales_order_filter
 msgid "Blocked in draft"
-msgstr "عالقة كمسودّة"
+msgstr "محظور في حالة المسودة"
 
 #. module: sale_exception
 #: model:ir.actions.act_window,name:sale_exception.action_sale_exception_confirm
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sale_exception_confirm
 msgid "Blocked in draft due to exceptions"
-msgstr "عالق كمسودة بسبب الاستثناءات"
+msgstr "محظور في حالة المسودة بسبب الاستثناءات"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_sale_exception_confirm
@@ -86,7 +86,7 @@ msgstr "أنشئ في"
 #. module: sale_exception
 #: model:exception.rule,name:sale_exception.exception_partner_sale_warning
 msgid "Customer sale warning"
-msgstr "تحذير بيع العميل"
+msgstr "تحذير عند البيع للعميل"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_exception_rule__display_name
@@ -155,12 +155,12 @@ msgstr "هل الاستثناء خطير"
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_exception_confirm__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_exception
 #: model:ir.model.fields,field_description:sale_exception.field_sale_order__main_exception_id
@@ -229,22 +229,22 @@ msgstr "أمر البيع"
 #. module: sale_exception
 #: model:ir.model,name:sale_exception.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_exception
 #: model:ir.actions.server,name:sale_exception.ir_cron_test_orders_ir_actions_server
 msgid "Test Draft Orders"
-msgstr "أوامر مسودة للاختبار"
+msgstr "مسودات أوامر بيع للاختبار"
 
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.exception_partner_sale_warning
 msgid "The customer has a sale warning in his form"
-msgstr "لدى العميل تحذير بيع في نموذجه"
+msgstr "لدى العميل تحذير مبيعات في سجلّه"
 
 #. module: sale_exception
 #: model:exception.rule,description:sale_exception.exception_product_sale_warning
 msgid "The product has a warning in his form"
-msgstr "لدى المنتج تحذير في نموذجه"
+msgstr "لدى المنتج تحذير في سجلّه"
 
 #. module: sale_exception
 #: model:ir.module.module,shortdesc:base.module_sale_exception

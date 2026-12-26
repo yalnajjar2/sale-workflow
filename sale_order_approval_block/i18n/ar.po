@@ -23,13 +23,13 @@ msgstr "نشط"
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_order__approval_block_id
 msgid "Approval Block Reason"
-msgstr "سبب حظر الموافقة"
+msgstr "سبب حظر الاعتماد"
 
 #. module: sale_order_approval_block
 #: model:exception.rule,name:sale_order_approval_block.so_excep_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_order__approval_blocked
 msgid "Approval Blocked"
-msgstr "الموافقة محظورة"
+msgstr "محظور بانتظار الاعتماد"
 
 #. module: sale_order_approval_block
 #: model_terms:ir.ui.view,arch_db:sale_order_approval_block.sale_approval_block_reason_form_view
@@ -39,7 +39,7 @@ msgstr "مؤرشف"
 #. module: sale_order_approval_block
 #: model_terms:ir.ui.view,arch_db:sale_order_approval_block.view_sale_order_filter
 msgid "Blocked for Approval"
-msgstr "محظور للموافقة"
+msgstr "محظور بانتظار الاعتماد"
 
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_approval_block_reason__create_uid
@@ -73,12 +73,12 @@ msgstr "المعرف"
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_approval_block_reason__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_approval_block_reason__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_approval_block
 #: model:ir.model.fields,field_description:sale_order_approval_block.field_sale_approval_block_reason__name
@@ -89,34 +89,34 @@ msgstr "الاسم"
 #. odoo-python
 #: code:addons/sale_order_approval_block/models/sale_order.py:0
 msgid "Order \"%(order)s\" approval block released."
-msgstr "تم تحرير حظر موافقة الأمر \"%(order)s\"."
+msgstr "تم إلغاء حظر الموافقة على أمر البيع \"%(order)s\"."
 
 #. module: sale_order_approval_block
 #. odoo-python
 #: code:addons/sale_order_approval_block/models/sale_order.py:0
 msgid "Order \"%(order)s\" blocked with reason \"%(reason)s\""
-msgstr "حُظر الأمر \"%(order)s\" لسبب \"%(reason)s\""
+msgstr "حُظر أمر البيع \"%(order)s\" بسبب \"%(reason)s\""
 
 #. module: sale_order_approval_block
 #: model_terms:ir.ui.view,arch_db:sale_order_approval_block.sale_order_form_block_reason
 msgid "Release Approval Block"
-msgstr "تحرير حظر الموافقة"
+msgstr "إلغاء حظر الموافقة"
 
 #. module: sale_order_approval_block
 #: model:res.groups,name:sale_order_approval_block.group_quote_approval_block
 msgid "Release Quote with approval block"
-msgstr "تحرير عرض السعر مع حظر الموافقة"
+msgstr "إلغاء حظر الموافقة عن عرض السعر"
 
 #. module: sale_order_approval_block
 #: model:ir.model,name:sale_order_approval_block.model_sale_approval_block_reason
 msgid "Sale Approval Block Reason"
-msgstr "سبب حظر موافقة البيع"
+msgstr "سبب حظر الموافقة على أمر البيع"
 
 #. module: sale_order_approval_block
 #: model:ir.actions.act_window,name:sale_order_approval_block.action_sale_approval_block_reason
 #: model:ir.ui.menu,name:sale_order_approval_block.menu_sale_approval_block_reason
 msgid "Sale Approval Block Reasons"
-msgstr "أسباب حظر موافقة البيع"
+msgstr "أسباب حظر الموافقة على أمر البيع"
 
 #. module: sale_order_approval_block
 #: model:ir.model,name:sale_order_approval_block.model_sale_exception_confirm
@@ -145,4 +145,4 @@ msgstr "حظر اعتماد أمر البيع"
 #. module: sale_order_approval_block
 #: model:ir.module.module,summary:base.module_sale_order_approval_block
 msgid "Block sale orders with approval reasons"
-msgstr "حظر أوامر البيع بأسباب موافقة"
+msgstr "حظر أوامر البيع لأسباب تتعلق بالاعتماد"
