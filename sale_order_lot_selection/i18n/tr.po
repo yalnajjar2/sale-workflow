@@ -3,7 +3,7 @@
 # * sale_order_lot_selection
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2016
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Ivan BARAYEV <ivanbarayev@hotmail.com>, 2017
 msgid ""
 msgstr ""
@@ -12,13 +12,13 @@ msgstr ""
 "POT-Creation-Date: 2017-01-07 06:07+0000\n"
 "PO-Revision-Date: 2026-02-13 13:09+0000\n"
 "Last-Translator: Betül Öğmen <betulo@eska.biz>\n"
-"Language-Team: Turkish (https://www.transifex.com/oca/teams/23907/tr/)\n"
+"Language-Team: 
+"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 5.15.2\n"
 
 #. module: sale_order_lot_selection
 #: model:ir.model,name:sale_order_lot_selection.model_res_company

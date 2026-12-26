@@ -3,23 +3,6 @@
 Partner contact sale info propagation
 =====================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:d5543f470b86f873a61b5621e990ffbc78794131b52b2b41055c24192c644338
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module propagates the Salesperson from a company to its contacts.
 
 Odoo already puts the *Salesperson* of the parent company on a contact
@@ -62,7 +45,6 @@ Changelog
   field no longer exists in contacts since Odoo 18.0. The sales team of
   a sale order is now derived from its salesperson, so propagating the
   *Salesperson* is enough.
-
 
 Developer
 =========

@@ -14,7 +14,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: tr\n"
 "PO-Revision-Date: 2026-12-16 16:46+0000\n"
-"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_order_secondary_unit
 #: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_unit_price

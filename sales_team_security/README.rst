@@ -3,23 +3,6 @@
 Sales documents permissions by channels (teams)
 ===============================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:4a08750822d6deb64551c37ebf96feb663b5354b3dc26c4d5821fbc8605aee0d
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Production%2FStable-green.png
-    :alt: Production/Stable
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a new "Sale" group called "User: Team Documents Only",
 that includes the proper permissions for showing only the information
 related to that user sale team (having assigned that team/channel or no
@@ -76,7 +59,6 @@ Known issues / Roadmap
 
 - This module modifies the sales security groups hierarchy, so any other
   module doing something similar might conflict with this one.
-
 
 Developer
 =========

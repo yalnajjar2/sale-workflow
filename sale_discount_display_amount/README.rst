@@ -3,23 +3,6 @@
 Sale Discount Display Amount
 ============================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:17c3fd3a939714795ab70bdcb5733813e846fa4116c52b136f23110d80198385
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 In standard Odoo only display the rate of the discount applied, never
 the amount. It could be great to be able to tell the customer how much
 he spares. This is the goal of this addons, it will show on a sale order
@@ -50,7 +33,6 @@ To use this module, you need to:
 2. Set a discount on a line
 3. The value of the discount is dislayed in the total section as well as
    the total without it.
-
 
 Developer
 =========

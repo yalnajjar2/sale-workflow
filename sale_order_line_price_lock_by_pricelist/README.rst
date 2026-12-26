@@ -3,23 +3,6 @@
 Sale line locking by pricelist
 ==============================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:3285af8a1c8d5b85a37c9b48c230fdc9a3d14892ecbf005650044be4f9dad082
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Alpha-red.png
-    :alt: Alpha
-.. |badge2| image:: https://img.shields.io/badge/license-LGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
-    :alt: License: LGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module allows to lock price edition based on the applied pricelist
 rule scope.
 
@@ -73,7 +56,6 @@ as sales manager won't be locked. Then:
 3. Add the product FURN_5555: you'll see that the price unit is locked.
 4. Add another product: the price unit can be edited for that line.
 5. Change the pricelist: now you can edit the price for FURN_5555 again.
-
 
 Developer
 =========

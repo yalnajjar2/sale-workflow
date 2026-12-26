@@ -3,7 +3,7 @@
 # * sale_automatic_workflow
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2016
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Juan González <bifomania@protonmail.com>, 2016
 msgid ""
 msgstr ""
@@ -12,7 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2016-11-29 19:24+0000\n"
 "PO-Revision-Date: 2016-11-29 19:24+0000\n"
 "Last-Translator: Juan González <bifomania@protonmail.com>, 2016\n"
-"Language-Team: Spanish (Mexico) (https://www.transifex.com/oca/teams/23907/"
+"Language-Team: 
+"
 "es_MX/)\n"
 "Language: es_MX\n"
 "MIME-Version: 1.0\n"

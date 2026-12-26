@@ -3,23 +3,6 @@
 Sale Partner Sale Contact on Project
 ====================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:b0cbf6e92de0f8b0961f32c58c7827158aa1ab350139cc0a8d12785912bd25da
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-LGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
-    :alt: License: LGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module extends **Sale Partner Sale Contact** to propagate the sale
 contact field to projects.
 
@@ -68,7 +51,6 @@ automatically:
 
 This behavior only applies when the restriction modules
 (\*_partner_id_company_only) are not installed.
-
 
 Developer
 =========

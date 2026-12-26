@@ -3,23 +3,6 @@
 Sale Order Archive
 ==================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:e714dac523c980fb55910799b1ec60b4fa7c166c213803e8adaafa99f860f688
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 On a system with a high volume of sales, the number of sale orders
 displayed in the list view can become huge. This module allows to
 archive Sale Orders that are in status Locked or Cancelled.
@@ -61,7 +44,6 @@ To unarchive sale orders, you need to:
    restore to Active.
 4. Click on the Action > Unarchive.
 5. The sale order is now active.
-
 
 Developer
 =========

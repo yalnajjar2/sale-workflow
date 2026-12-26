@@ -38,12 +38,8 @@ msgstr "تراكمي"
 #. module: sale_triple_discount
 #. odoo-python
 #: code:addons/sale_triple_discount/models/sale_order_line.py:0
-msgid ""
-"Additive discount type is not fully implemented. See "
-"https://github.com/OCA/sale-workflow/issues/3649 "
-msgstr ""
-"نوع الخصم التراكمي غير منفّذ بالكامل. راجع https://github.com/OCA/sale-"
-"workflow/issues/3649 "
+msgid "Additive discount type is not fully implemented."
+msgstr "نوع الخصم التراكمي غير منفّذ بالكامل. راجع"
 
 #. module: sale_triple_discount
 #: model:ir.model.fields,field_description:sale_triple_discount.field_sale_order_line__discount1

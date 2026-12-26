@@ -48,12 +48,11 @@ class SaleOrderLine(models.Model):
 
     @api.constrains("discounting_type")
     def _discounting_type_additive_not_allowed(self):
-        # FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+        # FIXME: additive triple discount not implemented yet
         if any(rec.discounting_type == "additive" for rec in self):
             raise ValidationError(
                 self.env._(
                     "Additive discount type is not fully implemented."
-                    " See https://github.com/OCA/sale-workflow/issues/3649 "
                 )
             )
 

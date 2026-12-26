@@ -3,23 +3,6 @@
 Sale Partner Sale Contact
 =========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:0aae2d6ce11cca1646ba81755e570e871bb25ce4f74ac92f44b085ae8ad7828f
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-LGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
-    :alt: License: LGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a **Sale Contact** field to quotations, sale orders,
 and invoices.
 
@@ -111,7 +94,6 @@ This behavior only applies when the restriction modules
 on which they are the sale contact in *My Account > Quotations / Sales
 Orders* (read-only), in addition to the documents they can already see
 through the standard portal access rules.
-
 
 Developer
 =========

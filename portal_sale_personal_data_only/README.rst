@@ -3,23 +3,6 @@
 Portal Sale Personal Data Only
 ==============================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:58611a346605daea5b5d6757bd14d4bd450fc857fdb4cc39e79d8b9b6d1d6f80
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 By default, portal users are allowed to see all the sale orders in which
 a member of their organization are followers. That could cause a leaking
 of documents between members and departments and of the organization
@@ -43,7 +26,6 @@ Usage
    descendants should be accessible.
 5. Invoices associated to a partner's sale order will be visible as
    well.
-
 
 Developer
 =========

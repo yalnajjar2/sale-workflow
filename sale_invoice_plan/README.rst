@@ -3,23 +3,6 @@
 Sales Invoice Plan
 ==================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:1b5665750ae608ca326613909faa3461e2a8bd14b7ca03eefdb413dea396db3e
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Production%2FStable-green.png
-    :alt: Production/Stable
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 By standard feature, user can gradually create partial invoices, one by
 one. This module add ability to create invoices based on the predefined
 invoice plan, either all at once, or one by one. The plan support both
@@ -62,7 +45,6 @@ Changelog
 -----------------------
 
 - Start of the history
-
 
 Developer
 =========

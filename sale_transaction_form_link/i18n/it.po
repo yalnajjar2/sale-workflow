@@ -14,7 +14,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6.2\n"
 
 #. module: sale_transaction_form_link
 #: model:ir.model.fields,field_description:sale_transaction_form_link.field_sale_order__payment_transaction_count

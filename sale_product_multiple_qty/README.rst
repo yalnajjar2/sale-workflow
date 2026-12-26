@@ -3,23 +3,6 @@
 Sale Product Multiple Qty
 =========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:ee06e41eadde1c7342003f153839c7c12e8f1bc3be7082747c2ee1b3e4078a68
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 Sales Product Multiple Quantity
 ===============================
 
@@ -76,7 +59,6 @@ If no Sales Multiple is set on the product, no rounding is applied.
 For UoMs based on *Unit(s)*, the proposed quantity is rounded up to an
 integer count of the sale order line UoM. For dimensional UoMs,
 fractional quantities can be proposed.
-
 
 Developer
 =========

@@ -85,7 +85,7 @@ class TestSaleOrder(SaleTripleDiscountCommon):
 
     @skip
     def test_03_sale_order_simple_triple_discount_2(self) -> None:  # pragma: no cover
-        # FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+        # FIXME: additive triple discount not implemented yet
         # set discount_type to additive
         self.so_line1.discount1 = 10.0
         self.so_line1.discount2 = 10.0
@@ -129,7 +129,7 @@ class TestSaleOrder(SaleTripleDiscountCommon):
 
     @skip
     def test_05_sale_order_complex_triple_discount_2(self) -> None:  # pragma: no cover
-        # FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+        # FIXME: additive triple discount not implemented yet
         # additive discount
         self.so_line2.discounting_type = "additive"
         self.so_line1.discount1 = 50.0
@@ -185,7 +185,7 @@ class TestSaleOrder(SaleTripleDiscountCommon):
 
     @skip
     def test_09_discount_0(self) -> None:  # pragma: no cover
-        # FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+        # FIXME: additive triple discount not implemented yet
         self.so_line1.discounting_type = "additive"
         self.so_line1.discount1 = 0.0
         self.so_line1.discount2 = 0.0
@@ -228,7 +228,7 @@ class TestSaleOrder(SaleTripleDiscountCommon):
         self.assertAlmostEqual(self.so_line1.discount3, 0)
 
     def test_12_discounting_type_additive_not_allowed(self) -> None:
-        # FIXME: see https://github.com/OCA/sale-workflow/issues/3649
+        # FIXME: additive triple discount not implemented yet
         with self.assertRaises(ValidationError):
             self.so_line1.discounting_type = "additive"
 

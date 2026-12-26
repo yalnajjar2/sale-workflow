@@ -3,23 +3,6 @@
 Sale Invoice To Partner
 =======================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:e5ea44b641bb27a1f2522ac6426deb268c149a2ee7f9e2532f39bdec2d7172d5
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-LGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
-    :alt: License: LGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module lets you define, on a customer, a separate partner that is
 in charge of receiving and paying its invoices.
 
@@ -51,7 +34,6 @@ Usage
 Create a sales order for the customer. The *Invoice Address* is
 automatically populated with the **Invoice To** partner. It can still be
 changed manually on the order if needed.
-
 
 Developer
 =========

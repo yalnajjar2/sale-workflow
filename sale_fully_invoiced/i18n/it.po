@@ -14,7 +14,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
 
 #. module: sale_fully_invoiced
 #: model:ir.model.fields.selection,name:sale_fully_invoiced.selection__sale_order__invoice_status_validated__to_invoice

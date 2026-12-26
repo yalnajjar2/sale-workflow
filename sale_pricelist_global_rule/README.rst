@@ -3,23 +3,6 @@
 Sale pricelist global rule
 ==========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:948d4bceac33eaa0cf365585ffeb4d6954293a5bf06dbfb23393565b180f7b16
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module allows configured pricelists to be applied to a sales order
 by considering cumulative quantities across all lines.
 
@@ -74,7 +57,6 @@ Known issues / Roadmap
 - Implement automatic application of the pricelist whenever changes are
   made to order lines (such as prices, quantities, etc.) or to the
   pricelist itself, eliminating the need for manual button clicks.
-
 
 Developer
 =========

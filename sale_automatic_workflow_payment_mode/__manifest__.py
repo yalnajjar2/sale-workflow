@@ -8,7 +8,7 @@
     "author": "Yahya alnajjar <y.alnajjar@outlook.sa>",
     "license": "AGPL-3",
     "category": "Sales Management",
-    "depends": ["sale_automatic_workflow", "account_payment_sale"],  # oca/bank-payment
+    "depends": ["sale_automatic_workflow", "account_payment_sale"],
     "data": [
         "views/account_payment_mode_views.xml",
     ],

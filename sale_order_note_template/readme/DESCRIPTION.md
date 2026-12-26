@@ -5,7 +5,6 @@ Users will be able to select *terms and conditions template* to fulfill
 *terms and conditions* likes in mail composer users can configure their
 template using jinja2.
 
-
   is for managing comments not terms, it would probably see as mess for
   users to mixed terms and comments.
   depends on

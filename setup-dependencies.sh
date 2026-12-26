@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Clone the OCA dependency repositories (branch 19.0) next to sale-workflow,
+# Clone the dependency repositories (branch 19.0) next to sale-workflow,
 # exactly as set up in the Codespace on 2026-12-25.
 set -euo pipefail
 
-DEST="$(cd "$(dirname "$0")/.." && pwd)/oca-addons"
+DEST="$(cd "$(dirname "$0")/.." && pwd)/dependency-addons"
 mkdir -p "$DEST"
 
 REPOS=(

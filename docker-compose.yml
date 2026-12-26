@@ -1,5 +1,5 @@
 # sale-workflow — Odoo 19 (prepared 2026-12-25, not yet committed to the repo)
-# Rebuilds the Codespace setup: Odoo 19 + PostgreSQL 16 + OCA dependency addons.
+# Rebuilds the Codespace setup: Odoo 19 + PostgreSQL 16 + dependency addons.
 # Run ./setup-dependencies.sh first, then: docker compose up -d
 services:
   db:
@@ -24,10 +24,10 @@ services:
     volumes:
       - odoo-data:/var/lib/odoo
       - ./:/mnt/extra-addons
-      - ../oca-addons:/mnt/oca-addons
+      - ../dependency-addons:/mnt/dependency-addons
     command: >
       odoo
-      --addons-path=/mnt/extra-addons,/mnt/oca-addons/account-financial-tools,/mnt/oca-addons/account-payment,/mnt/oca-addons/server-ux,/mnt/oca-addons/server-tools,/mnt/oca-addons/product-attribute,/mnt/oca-addons/queue,/mnt/oca-addons/stock-logistics-workflow,/mnt/oca-addons/stock-logistics-warehouse,/mnt/oca-addons/web,/mnt/oca-addons/partner-contact,/mnt/oca-addons/calendar,/mnt/oca-addons/hr,/mnt/oca-addons/contract,/mnt/oca-addons/account-invoicing,/mnt/oca-addons/website,/mnt/oca-addons/brand,/mnt/oca-addons/bank-payment,/mnt/oca-addons/account-closing,/mnt/oca-addons/account-invoice-reporting,/mnt/oca-addons/server-backend,/usr/lib/python3/dist-packages/odoo/addons
+      --addons-path=/mnt/extra-addons,/mnt/dependency-addons/account-financial-tools,/mnt/dependency-addons/account-payment,/mnt/dependency-addons/server-ux,/mnt/dependency-addons/server-tools,/mnt/dependency-addons/product-attribute,/mnt/dependency-addons/queue,/mnt/dependency-addons/stock-logistics-workflow,/mnt/dependency-addons/stock-logistics-warehouse,/mnt/dependency-addons/web,/mnt/dependency-addons/partner-contact,/mnt/dependency-addons/calendar,/mnt/dependency-addons/hr,/mnt/dependency-addons/contract,/mnt/dependency-addons/account-invoicing,/mnt/dependency-addons/website,/mnt/dependency-addons/brand,/mnt/dependency-addons/bank-payment,/mnt/dependency-addons/account-closing,/mnt/dependency-addons/account-invoice-reporting,/mnt/dependency-addons/server-backend,/usr/lib/python3/dist-packages/odoo/addons
       --db-filter=^odoo19_dev$
 
 volumes:

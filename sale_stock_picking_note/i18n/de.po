@@ -14,7 +14,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17\n"
 
 #. module: sale_stock_picking_note
 #: model_terms:ir.ui.view,arch_db:sale_stock_picking_note.report_delivery_document_customer_note

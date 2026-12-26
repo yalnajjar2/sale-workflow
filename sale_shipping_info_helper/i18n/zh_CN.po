@@ -3,7 +3,7 @@
 # * sale_shipping_info_helper
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
@@ -11,14 +11,14 @@ msgstr ""
 "POT-Creation-Date: 2017-11-23 01:51+0000\n"
 "PO-Revision-Date: 2019-10-16 18:32+0000\n"
 "Last-Translator: 黎伟杰 <674416404@qq.com>\n"
-"Language-Team: Chinese (China) (https://www.transifex.com/oca/teams/23907/"
+"Language-Team: 
+"
 "zh_CN/)\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.8\n"
 
 #. module: sale_shipping_info_helper
 #: model:ir.model.fields,field_description:sale_shipping_info_helper.field_sale_order__item_amount_tax

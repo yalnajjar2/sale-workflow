@@ -1,5 +1,5 @@
 [project]
-name = "odoo-addons-oca-sale-workflow"
+name = "odoo-addons-sale-workflow"
 version = "19.0.20261208.3"
 dependencies = [
     "odoo-addon-partner_contact_sale_info_propagation==19.0.*",

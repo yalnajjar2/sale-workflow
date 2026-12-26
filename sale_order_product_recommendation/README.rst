@@ -3,23 +3,6 @@
 Sale Order Product Recommendation
 =================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:365821446784b342ddc94463793d6e1b591f829746ed2c54d38455e8863e9d8e
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module adds a recommended products wizard to current sale order.
 
 It is based on recent delivered products, and allows the salesman to
@@ -93,7 +76,6 @@ To use this module, you need to:
 6. Add products into the opened wizard.
 7. If you don't change quantities, the line will not be updated.
 8. Press *Accept*.
-
 
 Developer
 =========

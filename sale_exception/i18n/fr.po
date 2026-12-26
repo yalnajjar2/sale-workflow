@@ -3,7 +3,7 @@
 # * sale_exception
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2018
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Quentin THEURET <odoo@kerpeo.com>, 2018
 msgid ""
 msgstr ""
@@ -12,13 +12,13 @@ msgstr ""
 "POT-Creation-Date: 2018-01-23 03:41+0000\n"
 "PO-Revision-Date: 2023-05-12 12:47+0000\n"
 "Last-Translator: Hughes Damry <hughes@damry.org>\n"
-"Language-Team: French (https://www.transifex.com/oca/teams/23907/fr/)\n"
+"Language-Team: 
+"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.14.1\n"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form

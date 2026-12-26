@@ -3,23 +3,6 @@
 Sale Quotation Numeration
 =========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:fd71cdf1068049c870a863617f6979caa4c5c88b94c0367878392ead385b341d
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 - Sale Quotation:
 
   - Sale process in draft stage just informing prices and element of
@@ -82,7 +65,6 @@ Configuration
 
 To configure this module you need to go to Sales -> Configuration and
 uncheck 'Use same enumeration for quotations and sale orders'.
-
 
 Developer
 =========

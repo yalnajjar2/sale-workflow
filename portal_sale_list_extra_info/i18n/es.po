@@ -14,7 +14,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
 
 #. module: portal_sale_list_extra_info
 #: model_terms:ir.ui.view,arch_db:portal_sale_list_extra_info.custom_portal_my_orders

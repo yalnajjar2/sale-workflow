@@ -3,23 +3,6 @@
 Sale Order Split Strategy
 =========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:8f842d7c9a612ac32681f32525611e81a6dd5b9700bf676c680a3fa567f8ac6f
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Alpha-red.png
-    :alt: Alpha
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module provides the possibility to define split strategies to be
 applied on sales order for splitting.
 
@@ -51,7 +34,6 @@ The splitting is based on an ir.filter applied on sale.order.line.
 Then on sales order, the Split Strategy field allows to select the
 corresponding strategy. After which a button ``Split`` is available on
 the form to split an order.
-
 
 Developer
 =========
