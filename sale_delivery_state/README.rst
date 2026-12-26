@@ -3,23 +3,6 @@
 Sale delivery State
 ===================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:0b0fbbe9c02ae459cab951115c07606be226fc2253b346e1d5a57590e42ced46
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This odoo module add delivery state on the sale order.
 
 Delivery state is computed based on qty_delivered field on sale order
@@ -62,7 +45,6 @@ Configuration
 Skip Service products for Sale Delivery State checkbox to automatically
 set the field Skip Delivery State in sale order lines to True when the
 line contains a service product.
-
 
 Developer
 =========

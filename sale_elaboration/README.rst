@@ -3,23 +3,6 @@
 Sale Elaboration
 ================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:61849ac77740c0859e783bd5092767561b1a19e9db612578fdd03a5b7a822695
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Production%2FStable-green.png
-    :alt: Production/Stable
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module extends the functionality of sales orders to allow to set an
 elaboration on lines that will add an extra order line with an
 elaboration product linked to it when the delivery order is validated.
@@ -97,7 +80,6 @@ Usage
 7. Print Delivery Slip and Picking Operations.
 8. Go back to the sales order. A new line is created with the product
    linked to the elaboration.
-
 
 Developer
 =========

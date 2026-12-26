@@ -3,7 +3,7 @@
 # * sale_exception
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2018
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # JOSE ALEJANDRO ECHEVERRI VALENCIA <josealejandroeche@gmail.com>, 2018
 msgid ""
 msgstr ""
@@ -13,7 +13,8 @@ msgstr ""
 "PO-Revision-Date: 2018-03-02 10:22+0000\n"
 "Last-Translator: JOSE ALEJANDRO ECHEVERRI VALENCIA <josealejandroeche@gmail."
 "com>, 2018\n"
-"Language-Team: Spanish (Colombia) (https://www.transifex.com/oca/teams/23907/"
+"Language-Team: 
+"
 "es_CO/)\n"
 "Language: es_CO\n"
 "MIME-Version: 1.0\n"

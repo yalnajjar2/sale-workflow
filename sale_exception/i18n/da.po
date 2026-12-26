@@ -3,7 +3,7 @@
 # * sale_exception
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
@@ -11,13 +11,13 @@ msgstr ""
 "POT-Creation-Date: 2017-05-13 01:19+0000\n"
 "PO-Revision-Date: 2026-07-01 14:46+0000\n"
 "Last-Translator: Laura V <laura.valls@forgeflow.com>\n"
-"Language-Team: Danish (https://www.transifex.com/oca/teams/23907/da/)\n"
+"Language-Team: 
+"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
 
 #. module: sale_exception
 #: model_terms:ir.ui.view,arch_db:sale_exception.view_order_form

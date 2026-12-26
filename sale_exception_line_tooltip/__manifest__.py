@@ -9,7 +9,6 @@
     "license": "AGPL-3",
     "category": "Sales",
     "depends": [
-        # OCA/sale-workflow
         "sale_exception",
     ],
     "data": [
