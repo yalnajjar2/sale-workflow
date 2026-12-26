@@ -3,23 +3,6 @@
 Sale Invoice Frequency
 ======================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:322e84a4295cc83cbc01986baa93fc4139941503c97ac8bc8156fbf93fd56308
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module extends the functionality of sales to support group by
 Invoicing frequency and to allow you to choose the right orders to
 invoice based on the frequency defined on the customer. On the partner,
@@ -54,7 +37,6 @@ Known issues / Roadmap
 
 - Add an automation to auto-invoice orders. Now must be done grouping
   orders by invoicing frequency and invoice them manually.
-
 
 Developer
 =========

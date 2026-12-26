@@ -14,7 +14,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: es\n"
 "PO-Revision-Date: 2026-12-02 12:46+0000\n"
-"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_minimum_amount
 #: model:ir.model,name:sale_minimum_amount.model_res_partner
