@@ -128,12 +128,12 @@ msgstr "قيد دفتر اليومية"
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_advance_payment
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_account_voucher_wizard
@@ -158,12 +158,12 @@ msgstr "الطلب"
 #. module: sale_advance_payment
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_account_voucher_wizard
 msgid "Order Currency"
-msgstr "عملة الطلب"
+msgstr "عملة أمر البيع"
 
 #. module: sale_advance_payment
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_account_voucher_wizard
 msgid "Order Due Amount"
-msgstr "المبلغ المستحق للطلب"
+msgstr "المبلغ المستحق على أمر البيع"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields.selection,name:sale_advance_payment.selection__account_voucher_wizard__payment_type__outbound
@@ -174,7 +174,7 @@ msgstr "صادر"
 #. odoo-python
 #: code:addons/sale_advance_payment/wizard/sale_advance_payment_wzd.py:0
 msgid "Outbound amount of advance is greater than the advanced paid amount"
-msgstr "مبلغ الدفعة المقدمة الصادر أكبر من مبلغ الدفعة المقدمة المدفوع"
+msgstr "مبلغ الدفعة المقدمة الصادر أكبر من المبلغ المدفوع مقدماً"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields.selection,name:sale_advance_payment.selection__sale_order__advance_payment_status__paid
@@ -220,7 +220,7 @@ msgstr "الدفعات"
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__payment_ref
 msgid "Ref."
-msgstr "الرقم المرجعي."
+msgstr "المرجع"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_sale_order__amount_residual
@@ -250,7 +250,7 @@ msgstr ""
 #. module: sale_advance_payment
 #: model:ir.module.module,shortdesc:base.module_sale_advance_payment
 msgid "Sale Advance Payment"
-msgstr "الدفعة المقدمة للبيع"
+msgstr "دفعة مقدمة على أمر البيع"
 
 #. module: sale_advance_payment
 #: model:ir.module.module,summary:base.module_sale_advance_payment

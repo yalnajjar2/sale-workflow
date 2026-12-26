@@ -39,12 +39,12 @@ msgstr "رمز المنتج لدى العميل"
 #. module: product_customerinfo_sale
 #: model:ir.model,name:product_customerinfo_sale.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: product_customerinfo_sale
 #: model:ir.module.module,shortdesc:base.module_product_customerinfo_sale
 msgid "Product customer info sale"
-msgstr "بيع معلومات عميل المنتج"
+msgstr "معلومات المنتج لدى العميل - المبيعات"
 
 #. module: product_customerinfo_sale
 #: model:ir.module.module,summary:base.module_product_customerinfo_sale

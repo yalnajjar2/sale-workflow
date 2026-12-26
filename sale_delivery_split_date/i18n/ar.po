@@ -28,7 +28,7 @@ msgstr "المعرف"
 #. module: sale_delivery_split_date
 #: model:ir.model,name:sale_delivery_split_date.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_delivery_split_date
 #: model_terms:ir.ui.view,arch_db:sale_delivery_split_date.view_picking_internal_search
@@ -38,9 +38,9 @@ msgstr "التاريخ المجدول"
 #. module: sale_delivery_split_date
 #: model:ir.module.module,shortdesc:base.module_sale_delivery_split_date
 msgid "Sale Delivery Split Date"
-msgstr "تاريخ تقسيم تسليم البيع"
+msgstr "تاريخ تقسيم التسليم"
 
 #. module: sale_delivery_split_date
 #: model:ir.module.module,summary:base.module_sale_delivery_split_date
 msgid "Sale Deliveries split by date"
-msgstr "تقسيم عمليات تسليم البيع حسب التاريخ"
+msgstr "تقسيم عمليات التسليم حسب التاريخ"

@@ -85,7 +85,7 @@ msgstr "المعرف"
 #. module: sale_triple_discount
 #: model:ir.model.fields.selection,name:sale_triple_discount.selection__sale_order_line__discounting_type__multiplicative
 msgid "Multiplicative"
-msgstr "تضاعفي"
+msgstr "مضاعِف"
 
 #. module: sale_triple_discount
 #. odoo-python
@@ -96,7 +96,7 @@ msgstr "بند أمر البيع %(name)s له نوع خصم غير معروف %
 #. module: sale_triple_discount
 #: model:ir.model,name:sale_triple_discount.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_triple_discount
 #: model:ir.model.fields,help:sale_triple_discount.field_sale_order_line__discounting_type

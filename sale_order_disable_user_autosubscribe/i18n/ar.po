@@ -38,4 +38,4 @@ msgstr "تعطيل الاشتراك التلقائي للمستخدم في أم�
 #. module: sale_order_disable_user_autosubscribe
 #: model:ir.module.module,summary:base.module_sale_order_disable_user_autosubscribe
 msgid "Remove the salesperson from autosubscribed sale followers"
-msgstr "إزالة مندوب المبيعات من متابعي البيع المشتركين تلقائياً"
+msgstr "إزالة مندوب المبيعات من متابعي أمر البيع المشتركين تلقائياً"

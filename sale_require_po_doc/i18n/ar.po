@@ -21,7 +21,7 @@ msgstr ""
 #: model:ir.model.fields,help:sale_require_po_doc.field_sale_order__customer_need_po
 msgid ""
 "A PO number will be required on the Sales Order field for Customer Reference"
-msgstr "سيكون رقم أمر الشراء مطلوباً في حقل أمر البيع لمرجع العميل"
+msgstr "سيُشترط إدخال رقم أمر الشراء في حقل مرجع العميل بأمر البيع"
 
 #. module: sale_require_po_doc
 #: model:ir.model,name:sale_require_po_doc.model_res_company
@@ -48,13 +48,13 @@ msgstr "إنشاء عميل"
 #: model:ir.model.fields,field_description:sale_require_po_doc.field_res_users__customer_need_po
 #: model:ir.model.fields,field_description:sale_require_po_doc.field_sale_order__customer_need_po
 msgid "Customer Requires PO"
-msgstr "العميل يتطلب أمر شراء"
+msgstr "يشترط العميل وجود أمر شراء"
 
 #. module: sale_require_po_doc
 #: model:ir.model.fields,field_description:sale_require_po_doc.field_res_company__customer_need_po_default
 #: model:ir.model.fields,field_description:sale_require_po_doc.field_res_config_settings__customer_need_po_default
 msgid "Default: Customer Requires PO"
-msgstr "الافتراضي: العميل يتطلب أمر شراء"
+msgstr "الافتراضي: يشترط العميل وجود أمر شراء"
 
 #. module: sale_require_po_doc
 #: model:ir.model.fields,help:sale_require_po_doc.field_res_partner__sale_doc

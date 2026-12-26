@@ -79,7 +79,7 @@ msgstr "تاريخ البدء مفقود لبند أمر البيع الذي ي�
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order_line__must_have_dates
 msgid "Must Have Start/End Dates"
-msgstr "يجب أن يحتوي على تاريخي بدء/انتهاء"
+msgstr "يلزم إدخال تاريخي البدء والانتهاء"
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_report__number_of_days
@@ -115,7 +115,7 @@ msgstr "أمر البيع"
 #. module: sale_start_end_dates
 #: model:ir.model,name:sale_start_end_dates.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_start_end_dates
 #: model:ir.model.fields,field_description:sale_start_end_dates.field_sale_order_line__start_date

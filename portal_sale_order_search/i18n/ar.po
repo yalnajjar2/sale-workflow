@@ -31,7 +31,7 @@ msgstr "العميل"
 #. odoo-python
 #: code:addons/portal_sale_order_search/controllers/main.py:0
 msgid "Order Customer Ref"
-msgstr "مرجع العميل للطلب"
+msgstr "مرجع العميل في أمر البيع"
 
 #. module: portal_sale_order_search
 #. odoo-python

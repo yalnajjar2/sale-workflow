@@ -36,7 +36,7 @@ msgstr "الاسم المعروض"
 #. module: sale_order_line_smartbutton
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_search_view
 msgid "Draft/Sent"
-msgstr "مسودة/مُرسل"
+msgstr "مسودة/مُرسلة"
 
 #. module: sale_order_line_smartbutton
 #: model:ir.model.fields,field_description:sale_order_line_smartbutton.field_sale_order__id
@@ -62,7 +62,7 @@ msgstr "الطلب"
 #. module: sale_order_line_smartbutton
 #: model:ir.model.fields,field_description:sale_order_line_smartbutton.field_sale_order__order_line_count
 msgid "Order Line Count"
-msgstr "عدد بنود الأمر"
+msgstr "عدد بنود أمر البيع"
 
 #. module: sale_order_line_smartbutton
 #: model:ir.actions.act_window,name:sale_order_line_smartbutton.sale_order_line_action
@@ -95,7 +95,7 @@ msgstr "أمر البيع"
 #. module: sale_order_line_smartbutton
 #: model:ir.model,name:sale_order_line_smartbutton.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_smartbutton
 #: model_terms:ir.ui.view,arch_db:sale_order_line_smartbutton.sale_order_line_smartbutton_search_view

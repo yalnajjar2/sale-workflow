@@ -74,4 +74,4 @@ msgstr "أذونات مستندات المبيعات حسب القنوات (ال
 #. module: sales_team_security
 #: model:ir.module.module,summary:base.module_sales_team_security
 msgid "New group for seeing only sales channel's documents"
-msgstr "مجموعة جديدة لرؤية مستندات قناة البيع فقط"
+msgstr "مجموعة جديدة لرؤية مستندات فريق المبيعات فقط"

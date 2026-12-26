@@ -65,7 +65,7 @@ msgstr "متغير المنتج"
 #. module: sale_line_name_option
 #: model:ir.model,name:sale_line_name_option.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_line_name_option
 #: model:ir.module.module,shortdesc:base.module_sale_line_name_option

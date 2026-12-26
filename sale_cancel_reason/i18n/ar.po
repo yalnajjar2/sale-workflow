@@ -64,7 +64,7 @@ msgstr "أنشئ في"
 #. module: sale_cancel_reason
 #: model_terms:ir.ui.view,arch_db:sale_cancel_reason.sale_order_cancel_wizard_view_form
 msgid "Discard"
-msgstr "إهمال"
+msgstr "تجاهل"
 
 #. module: sale_cancel_reason
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_mass_cancel_orders__display_name
@@ -85,19 +85,19 @@ msgstr "المعرف"
 #. module: sale_cancel_reason
 #: model:sale.order.cancel.reason,name:sale_cancel_reason.cancel_reason_only_quotation
 msgid "Just for Quotation"
-msgstr "لعرض السعر فقط"
+msgstr "كان مجرد عرض سعر"
 
 #. module: sale_cancel_reason
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_order_cancel_reason__write_uid
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_order_cancel_wizard__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_cancel_reason
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_order_cancel_reason__write_date
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_order_cancel_wizard__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_cancel_reason
 #: model:ir.model.fields,field_description:sale_cancel_reason.field_sale_order_cancel_wizard__order_id
@@ -151,7 +151,7 @@ msgstr "لم تعد الخدمة مطلوبة"
 #. module: sale_cancel_reason
 #: model:ir.module.module,shortdesc:base.module_sale_cancel_reason
 msgid "Sale Cancel Reason"
-msgstr "سبب إلغاء البيع"
+msgstr "سبب إلغاء أمر البيع"
 
 #. module: sale_cancel_reason
 #: model:ir.module.module,summary:base.module_sale_cancel_reason

@@ -61,9 +61,9 @@ msgstr ""
 #. module: sale_partner_shipping_default_partner_invoice
 #: model:ir.module.module,shortdesc:base.module_sale_partner_shipping_default_partner_invoice
 msgid "Sale Partner Shipping Default Partner Invoice"
-msgstr "فوترة الشريك افتراضياً لعنوان شحن الشريك في البيع"
+msgstr "تعيين شريك الفوترة افتراضياً بناءً على شريك الشحن في المبيعات"
 
 #. module: sale_partner_shipping_default_partner_invoice
 #: model:ir.module.module,summary:base.module_sale_partner_shipping_default_partner_invoice
 msgid "Set invoice address based on shipping address for sales orders"
-msgstr "تعيين عنوان الفاتورة بناءً على عنوان الشحن لأوامر البيع"
+msgstr "تعيين عنوان الفوترة بناءً على عنوان الشحن لأوامر البيع"

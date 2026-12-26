@@ -48,17 +48,17 @@ msgstr "المعرف"
 #. module: sale_order_revision
 #: model_terms:ir.ui.view,arch_db:sale_order_revision.view_order_form
 msgid "New Revision of Quotation"
-msgstr "مراجعة جديدة لعرض السعر"
+msgstr "نسخة جديدة من عرض السعر"
 
 #. module: sale_order_revision
 #: model:ir.model.fields,field_description:sale_order_revision.field_sale_order__old_revision_ids
 msgid "Old revisions"
-msgstr "المراجعات القديمة"
+msgstr "النسخ السابقة"
 
 #. module: sale_order_revision
 #: model:ir.model.constraint,message:sale_order_revision.constraint_sale_order_revision_unique
 msgid "Order Reference and revision must be unique per Company."
-msgstr "يجب أن يكون مرجع الأمر والمراجعة فريدين لكل شركة."
+msgstr "يجب أن يكون مرجع أمر البيع ورقم النسخة فريدين لكل شركة."
 
 #. module: sale_order_revision
 #: model:ir.model.fields,field_description:sale_order_revision.field_sale_order__unrevisioned_name
@@ -68,7 +68,7 @@ msgstr "المرجع الأصلي"
 #. module: sale_order_revision
 #: model_terms:ir.ui.view,arch_db:sale_order_revision.view_order_form
 msgid "Prev. revisions"
-msgstr "المراجعات السابقة"
+msgstr "النسخ السابقة"
 
 #. module: sale_order_revision
 #: model:ir.model.fields,field_description:sale_order_revision.field_sale_order__revision_count
@@ -78,7 +78,7 @@ msgstr "عدد الإصدارات السابقة"
 #. module: sale_order_revision
 #: model:ir.model.fields,field_description:sale_order_revision.field_sale_order__revision_number
 msgid "Revision"
-msgstr "المراجعة"
+msgstr "النسخة المعدّلة"
 
 #. module: sale_order_revision
 #: model:ir.model,name:sale_order_revision.model_sale_order
@@ -88,7 +88,7 @@ msgstr "أمر البيع"
 #. module: sale_order_revision
 #: model:ir.module.module,shortdesc:base.module_sale_order_revision
 msgid "Sale order revisions"
-msgstr "مراجعات أمر البيع"
+msgstr "إصدارات أمر البيع المعدّلة"
 
 #. module: sale_order_revision
 #: model:ir.module.module,summary:base.module_sale_order_revision

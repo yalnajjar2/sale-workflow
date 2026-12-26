@@ -101,19 +101,19 @@ msgstr "تضمين بنود عروض الأسعار في سجل المبيعات
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history__write_uid
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history_line__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_line_price_history
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history__write_date
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history_line__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_line_price_history
 #. odoo-python
 #: code:addons/sale_order_line_price_history/wizards/sale_order_line_price_history.py:0
 msgid "Not found historical sale order line for this action!"
-msgstr "لم يُعثر على بند أمر بيع تاريخي لهذا الإجراء!"
+msgstr "لم يُعثر على بند أمر بيع سابق لهذا الإجراء!"
 
 #. module: sale_order_line_price_history
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history_line__sale_order_date_order
@@ -123,7 +123,7 @@ msgstr "تاريخ أمر البيع"
 #. module: sale_order_line_price_history
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history_line__order_id
 msgid "Order Reference"
-msgstr "مرجع الطلب"
+msgstr "مرجع أمر البيع"
 
 #. module: sale_order_line_price_history
 #. odoo-javascript
@@ -177,7 +177,7 @@ msgstr "بند سجل أسعار بند أمر البيع"
 #. module: sale_order_line_price_history
 #: model:ir.model,name:sale_order_line_price_history.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_price_history
 #. odoo-javascript
@@ -198,7 +198,7 @@ msgstr "سعر الوحدة"
 #. module: sale_order_line_price_history
 #: model:ir.model.fields,field_description:sale_order_line_price_history.field_sale_order_line_price_history_line__history_sale_order_line_id
 msgid "history sale order line"
-msgstr "بند أمر بيع تاريخي"
+msgstr "سجل بند أمر البيع"
 
 #. module: sale_order_line_price_history
 #: model:ir.module.module,summary:base.module_sale_order_line_price_history

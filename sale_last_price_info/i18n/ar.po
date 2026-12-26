@@ -69,7 +69,7 @@ msgstr "المبيعات"
 #. module: sale_last_price_info
 #: model:ir.model,name:sale_last_price_info.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_last_price_info
 #: model:ir.module.module,shortdesc:base.module_sale_last_price_info

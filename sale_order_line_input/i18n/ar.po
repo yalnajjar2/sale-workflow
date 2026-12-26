@@ -23,12 +23,12 @@ msgstr "مبلغ"
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__company_price_amount
 msgid "Company Price Amount"
-msgstr "مبلغ سعر الشركة"
+msgstr "السعر بعملة الشركة"
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__company_price_tax_incl_excl
 msgid "Company Price Tax Incl Excl"
-msgstr "سعر الشركة شامل/غير شامل الضريبة"
+msgstr "السعر بعملة الشركة شاملاً/غير شامل الضريبة"
 
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
@@ -48,7 +48,7 @@ msgstr "الاسم المعروض"
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__force_company_id
 msgid "Forced company"
-msgstr "الشركة المفروضة"
+msgstr "الشركة المحددة قسراً"
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__id
@@ -88,12 +88,12 @@ msgstr "الطلب"
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_filter
 msgid "Order State"
-msgstr "حالة الأمر"
+msgstr "حالة أمر البيع"
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,field_description:sale_order_line_input.field_sale_order_line__pricelist_id
 msgid "Price Source Pricelist"
-msgstr "قائمة الأسعار مصدر السعر"
+msgstr "مصدر السعر: قائمة الأسعار"
 
 #. module: sale_order_line_input
 #: model_terms:ir.ui.view,arch_db:sale_order_line_input.view_sales_order_line_input_tree
@@ -108,7 +108,7 @@ msgstr "متغير المنتج"
 #. module: sale_order_line_input
 #: model:ir.model,name:sale_order_line_input.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_input
 #: model:ir.actions.act_window,name:sale_order_line_input.action_sales_order_line_input
@@ -121,7 +121,8 @@ msgstr "بنود أوامر البيع"
 msgid ""
 "Technical field to force company or get it from env user if order don't "
 "exist."
-msgstr "حقل تقني لفرض الشركة أو أخذها من مستخدم البيئة إذا لم يوجد الأمر."
+msgstr ""
+"حقل تقني لفرض الشركة أو أخذها من مستخدم بيئة العمل إذا لم يوجد أمر البيع."
 
 #. module: sale_order_line_input
 #: model:ir.model.fields,help:sale_order_line_input.field_sale_order_line__pricelist_id

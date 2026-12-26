@@ -52,12 +52,12 @@ msgstr "المعرف"
 #. module: sale_order_line_description
 #: model:ir.model,name:sale_order_line_description.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_description
 #: model:res.groups,name:sale_order_line_description.group_use_product_description_per_so_line
 msgid "Use only product sale description on order lines"
-msgstr "استخدام وصف بيع المنتج فقط في بنود الأمر"
+msgstr "استخدام وصف مبيعات المنتج فقط في بنود أمر البيع"
 
 #. module: sale_order_line_description
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_description

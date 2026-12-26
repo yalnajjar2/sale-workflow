@@ -56,7 +56,7 @@ msgstr "المعرف"
 #. module: sale_partner_delay
 #: model:ir.model,name:sale_partner_delay.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_partner_delay
 #: model_terms:ir.ui.view,arch_db:sale_partner_delay.view_partner_form

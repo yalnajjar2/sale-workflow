@@ -27,7 +27,7 @@ msgstr ""
 #. module: sale_order_report_without_price
 #: model:ir.actions.report,name:sale_order_report_without_price.action_report_saleorder_without_price
 msgid "Quotation / Order Without Price"
-msgstr "عرض السعر / الأمر بدون سعر"
+msgstr "عرض السعر / أمر البيع بدون أسعار"
 
 #. module: sale_order_report_without_price
 #: model:ir.module.module,shortdesc:base.module_sale_order_report_without_price

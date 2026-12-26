@@ -29,7 +29,7 @@ msgstr "<strong>الإجمالي دون خصم</strong>"
 #: model:ir.model.fields,help:sale_discount_display_amount.field_res_config_settings__display_discount_with_tax
 #: model:ir.model.fields,help:sale_discount_display_amount.field_sale_order__display_discount_with_tax
 msgid "Check this field to show the Discount with TAX"
-msgstr "حدّد هذا الحقل لإظهار الخصم مع الضريبة"
+msgstr "فعّل هذا الخيار لإظهار الخصم مع الضريبة"
 
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_res_company
@@ -84,18 +84,18 @@ msgstr "OFF = يُظهر الخصم دون الضريبة<br/>ON = يُظهر ا
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__price_subtotal_no_discount
 msgid "Price Subtotal No Discount"
-msgstr "المجموع الفرعي للسعر دون خصم"
+msgstr "المبلغ الفرعي دون خصم"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_sale_order__price_total_no_discount
 msgid "Price Total No Discount"
-msgstr "إجمالي السعر دون خصم"
+msgstr "المبلغ الإجمالي دون خصم"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_company__report_total_without_discount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_config_settings__report_total_without_discount
 msgid "Report Total Without Discount"
-msgstr "الإجمالي دون خصم في التقرير"
+msgstr "إجمالي التقرير دون خصم"
 
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_sale_order
@@ -105,7 +105,7 @@ msgstr "أمر البيع"
 #. module: sale_discount_display_amount
 #: model:ir.model,name:sale_discount_display_amount.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_discount_display_amount
 #: model:ir.model.fields,field_description:sale_discount_display_amount.field_res_company__display_discount_with_tax

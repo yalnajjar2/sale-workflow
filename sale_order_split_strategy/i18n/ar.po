@@ -22,14 +22,15 @@ msgid ""
 "Cannot split order %(order_name)s according to its strategy because there "
 "are no matching lines"
 msgstr ""
-"لا يمكن تقسيم الأمر %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد بنود "
+"لا يمكن تقسيم أمر البيع %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد بنود "
 "مطابقة"
 
 #. module: sale_order_split_strategy
 #. odoo-python
 #: code:addons/sale_order_split_strategy/models/sale_order.py:0
 msgid "Cannot split orders %(order_names)s without any split strategy defined"
-msgstr "لا يمكن تقسيم الأوامر %(order_names)s دون تحديد أي استراتيجية تقسيم"
+msgstr ""
+"لا يمكن تقسيم أوامر البيع %(order_names)s دون تحديد أي استراتيجية تقسيم"
 
 #. module: sale_order_split_strategy
 #: model:ir.model,name:sale_order_split_strategy.model_res_company
@@ -72,7 +73,7 @@ msgstr "الاسم المعروض"
 #. module: sale_order_split_strategy
 #: model:ir.model.fields.selection,name:sale_order_split_strategy.selection__res_company__sale_order_split_strategy_errors__do_nothing
 msgid "Do nothing"
-msgstr "لا إجراء"
+msgstr "بدون إجراء"
 
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.res_config_settings_view_form_sale_exception
@@ -90,17 +91,17 @@ msgstr "المعرف"
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__line_filter_id
 msgid "Line Filter"
-msgstr "عامل تصفية البنود"
+msgstr "مرشح البنود"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__name
@@ -110,7 +111,7 @@ msgstr "الاسم"
 #. module: sale_order_split_strategy
 #: model:ir.model,name:sale_order_split_strategy.model_sale_order_split_strategy
 msgid "Order split strategy"
-msgstr "استراتيجية تقسيم الأمر"
+msgstr "استراتيجية تقسيم أمر البيع"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields.selection,name:sale_order_split_strategy.selection__res_company__sale_order_split_strategy_errors__post_message
@@ -120,7 +121,7 @@ msgstr "نشر رسالة"
 #. module: sale_order_split_strategy
 #: model:ir.model.fields.selection,name:sale_order_split_strategy.selection__res_company__sale_order_split_strategy_errors__raise_errors
 msgid "Raise errors"
-msgstr "إظهار الأخطاء"
+msgstr "إثارة الأخطاء"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__remove_empty_sections_after_split

@@ -49,7 +49,7 @@ msgstr "مضاعف المبيعات"
 #. module: sale_product_multiple_qty
 #: model:ir.model,name:sale_product_multiple_qty.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_product_multiple_qty
 #: model_terms:ir.ui.view,arch_db:sale_product_multiple_qty.product_template_form_view
@@ -62,12 +62,13 @@ msgstr "وحدة القياس المستخدمة لتعريف كميات الب�
 msgid ""
 "When set, sale order quantities are rounded up to an multiple number of this"
 " unit."
-msgstr "عند التعيين، تُقرَّب كميات أمر البيع لأعلى إلى عدد مضاعف لهذه الوحدة."
+msgstr ""
+"عند التعيين، تُقرَّب كميات أمر البيع لأعلى إلى أقرب مضاعف لهذه الوحدة."
 
 #. module: sale_product_multiple_qty
 #: model:ir.module.module,shortdesc:base.module_sale_product_multiple_qty
 msgid "Sale Product Multiple Qty"
-msgstr "كمية متعددة لمنتج البيع"
+msgstr "مضاعفات كمية منتج البيع"
 
 #. module: sale_product_multiple_qty
 #: model:ir.module.module,summary:base.module_sale_product_multiple_qty

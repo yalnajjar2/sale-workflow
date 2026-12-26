@@ -90,7 +90,7 @@ msgstr "أمر البيع"
 #. module: sale_order_requested_delivery
 #: model:ir.model,name:sale_order_requested_delivery.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_requested_delivery
 #. odoo-python

@@ -100,7 +100,7 @@ msgstr ""
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__pending
 msgid "Not Delivered"
-msgstr "لم يتم تسليمها"
+msgstr "لم يُسلَّم"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__partial
@@ -120,7 +120,7 @@ msgstr "أمر البيع"
 #. module: sale_delivery_state
 #: model:ir.model,name:sale_delivery_state.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_sale_order_line__skip_sale_delivery_state
@@ -131,12 +131,12 @@ msgstr "تخطي حالة التسليم"
 #: model:ir.model.fields,field_description:sale_delivery_state.field_res_company__skip_service_sale_delivery_state
 #: model:ir.model.fields,field_description:sale_delivery_state.field_res_config_settings__skip_service_sale_delivery_state
 msgid "Skip Service products for Sale Delivery State"
-msgstr "تخطي منتجات الخدمات لحالة تسليم البيع"
+msgstr "تخطي منتجات الخدمة عند حساب حالة التسليم"
 
 #. module: sale_delivery_state
 #: model:ir.model.fields.selection,name:sale_delivery_state.selection__sale_order__delivery_status__started
 msgid "Started"
-msgstr "بدأ"
+msgstr "بدأ التسليم"
 
 #. module: sale_delivery_state
 #: model_terms:ir.ui.view,arch_db:sale_delivery_state.view_order_form_inherit_delivery_state
@@ -146,7 +146,7 @@ msgstr "إلغاء فرض إتمام التسليم"
 #. module: sale_delivery_state
 #: model:ir.module.module,shortdesc:base.module_sale_delivery_state
 msgid "Sale delivery State"
-msgstr "حالة تسليم البيع"
+msgstr "حالة التسليم"
 
 #. module: sale_delivery_state
 #: model:ir.module.module,summary:base.module_sale_delivery_state

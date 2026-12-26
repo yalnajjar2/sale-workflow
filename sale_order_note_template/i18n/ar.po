@@ -45,12 +45,12 @@ msgstr "المعرف"
 #. module: sale_order_note_template
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__write_uid
 msgid "Last Updated by"
-msgstr "آخر تحديث بواسطة"
+msgstr "آخر من حدّث"
 
 #. module: sale_order_note_template
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__write_date
 msgid "Last Updated on"
-msgstr "آخر تحديث في"
+msgstr "تاريخ آخر تحديث"
 
 #. module: sale_order_note_template
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__name

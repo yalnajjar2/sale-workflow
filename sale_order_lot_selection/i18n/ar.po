@@ -45,7 +45,7 @@ msgstr "نطاق الدفعة"
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_res_config_settings__sale_order_lot_selection_exclude_pending_orders
 #: model_terms:ir.ui.view,arch_db:sale_order_lot_selection.res_config_settings_view_form
 msgid "Exclude pending orders from the lot selection"
-msgstr "استبعاد الأوامر المعلقة من اختيار الدفعة"
+msgstr "استبعاد أوامر البيع قيد الانتظار من اختيار الدفعة"
 
 #. module: sale_order_lot_selection
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_res_company__id
@@ -66,7 +66,7 @@ msgid ""
 "sales orders will be excluded"
 msgstr ""
 "إذا تم تحديد مربع الاختيار هذا، فسيتم استبعاد الأرقام التسلسلية التي يمكن "
-"اختيارها مع أوامر بيع معلقة"
+"اختيارها مع أوامر البيع المعلّقة"
 
 #. module: sale_order_lot_selection
 #: model:ir.model.fields,field_description:sale_order_lot_selection.field_sale_order_line__lot_id
@@ -98,7 +98,7 @@ msgstr "أمر البيع"
 #. module: sale_order_lot_selection
 #: model:ir.model,name:sale_order_lot_selection.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_lot_selection
 #: model:ir.model,name:sale_order_lot_selection.model_stock_move

@@ -32,12 +32,12 @@ msgid ""
 "or manual override."
 msgstr ""
 "يشير إلى مصدر سعر الوحدة: قاعدة قائمة الأسعار، أو السعر الأساسي للمنتج، أو "
-"تجاوز يدوي."
+"إدخال يدوي."
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields.selection,name:sale_order_line_price_source.selection__sale_order_line__price_source__manual
 msgid "Manual Override"
-msgstr "تجاوز يدوي"
+msgstr "إدخال يدوي"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,field_description:sale_order_line_price_source.field_sale_order_line__price_source
@@ -47,12 +47,12 @@ msgstr "مصدر السعر"
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,field_description:sale_order_line_price_source.field_sale_order_line__pricelist_id
 msgid "Price Source Pricelist"
-msgstr "قائمة الأسعار مصدر السعر"
+msgstr "مصدر السعر: قائمة الأسعار"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,field_description:sale_order_line_price_source.field_sale_order_line__price_source_pricelist_item_id
 msgid "Price Source Pricelist Item"
-msgstr "بند قائمة الأسعار مصدر السعر"
+msgstr "مصدر السعر: بند قائمة الأسعار"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields.selection,name:sale_order_line_price_source.selection__sale_order_line__price_source__pricelist
@@ -67,7 +67,7 @@ msgstr "سعر بيع المنتج"
 #. module: sale_order_line_price_source
 #: model:ir.model,name:sale_order_line_price_source.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_price_source
 #: model:ir.model.fields,help:sale_order_line_price_source.field_sale_order_line__price_source_pricelist_item_id

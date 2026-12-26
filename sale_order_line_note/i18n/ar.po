@@ -29,12 +29,12 @@ msgstr "المعرف"
 #: model:ir.model.fields,field_description:sale_order_line_note.field_sale_order_line__note
 #: model_terms:ir.ui.view,arch_db:sale_order_line_note.sale_order_view_form
 msgid "Note"
-msgstr "الملاحظات"
+msgstr "ملاحظة"
 
 #. module: sale_order_line_note
 #: model:ir.model,name:sale_order_line_note.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_note
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_note

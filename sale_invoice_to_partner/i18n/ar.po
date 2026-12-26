@@ -54,7 +54,7 @@ msgstr "المعرف"
 #: model:ir.model.fields,field_description:sale_invoice_to_partner.field_res_partner__invoice_to_partner_id
 #: model:ir.model.fields,field_description:sale_invoice_to_partner.field_res_users__invoice_to_partner_id
 msgid "Invoice To"
-msgstr "الفوترة إلى"
+msgstr "جهة الفوترة"
 
 #. module: sale_invoice_to_partner
 #: model:ir.model,name:sale_invoice_to_partner.model_sale_order
@@ -64,7 +64,7 @@ msgstr "أمر البيع"
 #. module: sale_invoice_to_partner
 #: model:ir.module.module,shortdesc:base.module_sale_invoice_to_partner
 msgid "Sale Invoice To Partner"
-msgstr "فاتورة البيع إلى شريك"
+msgstr "إصدار فاتورة البيع لشريك"
 
 #. module: sale_invoice_to_partner
 #: model:ir.module.module,summary:base.module_sale_invoice_to_partner
@@ -72,5 +72,5 @@ msgid ""
 "Set on a customer a separate partner in charge of receiving and paying its "
 "invoices, used as the invoice address on sales orders."
 msgstr ""
-"تعيين شريك منفصل للعميل مسؤول عن استلام فواتيره ودفعها، يُستخدم عنواناً "
-"للفاتورة في أوامر البيع."
+"تعيين شريك منفصل عن العميل مسؤول عن استلام فواتيره وسدادها، يُستخدم عنواناً "
+"للفوترة في أوامر البيع."

@@ -31,7 +31,7 @@ msgstr "المعرف"
 #: model:ir.model.fields,help:sale_pricelist_display_surcharge.field_product_pricelist_item__show_surcharge
 msgid ""
 "If enabled, when the price is computed will show the customer the surcharge."
-msgstr "إذا تم التفعيل، عند حساب السعر سيُعرض للعميل المبلغ الإضافي."
+msgstr "إذا تم التفعيل، عند حساب السعر سيُعرض للعميل الرسم الإضافي."
 
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model,name:sale_pricelist_display_surcharge.model_product_pricelist_item
@@ -41,7 +41,7 @@ msgstr "قاعدة قائمة الأسعار"
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model,name:sale_pricelist_display_surcharge.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_pricelist_display_surcharge
 #: model:ir.model.fields,field_description:sale_pricelist_display_surcharge.field_product_pricelist_item__show_surcharge

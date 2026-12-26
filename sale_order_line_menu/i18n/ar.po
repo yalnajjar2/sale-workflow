@@ -79,17 +79,17 @@ msgstr "بنود أمر البيع"
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.sale_order_line_tree
 msgid "Price Subtotal"
-msgstr "المجموع الفرعي للسعر"
+msgstr "المبلغ الفرعي"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.sale_order_line_tree
 msgid "Price Tax"
-msgstr "ضريبة السعر"
+msgstr "مبلغ الضريبة"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.sale_order_line_tree
 msgid "Price Total"
-msgstr "إجمالي السعر"
+msgstr "المبلغ الإجمالي"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
@@ -109,7 +109,7 @@ msgstr "أمر البيع"
 #. module: sale_order_line_menu
 #: model:ir.model,name:sale_order_line_menu.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
@@ -119,7 +119,7 @@ msgstr "بانتظار الفوترة"
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
 msgid "Upselling Opportunity"
-msgstr "فرصة بيع إضافي"
+msgstr "فرصة بيع إضافية"
 
 #. module: sale_order_line_menu
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_menu

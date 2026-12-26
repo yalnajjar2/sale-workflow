@@ -65,7 +65,7 @@ msgstr "أمر البيع"
 #. module: sale_order_line_no_print
 #: model:ir.model,name:sale_order_line_no_print.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_no_print
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_no_print
@@ -75,4 +75,4 @@ msgstr "إخفاء بند أمر البيع في التقرير"
 #. module: sale_order_line_no_print
 #: model:ir.module.module,summary:base.module_sale_order_line_no_print
 msgid "Hide order lines in reports"
-msgstr "إخفاء بنود الطلب في التقارير"
+msgstr "إخفاء بنود أمر البيع في التقارير"

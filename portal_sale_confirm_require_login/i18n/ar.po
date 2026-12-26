@@ -60,7 +60,7 @@ msgid ""
 "If enabled, public users must log in before they can access quotations or "
 "orders from portal links."
 msgstr ""
-"إذا تم التفعيل، يجب على المستخدمين العموميين تسجيل الدخول قبل أن يتمكنوا من "
+"إذا تم التفعيل، يجب على المستخدمين العامين تسجيل الدخول قبل أن يتمكنوا من "
 "الوصول إلى عروض الأسعار أو الطلبات من روابط البوابة."
 
 #. module: portal_sale_confirm_require_login

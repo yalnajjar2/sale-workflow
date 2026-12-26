@@ -57,7 +57,7 @@ msgstr "رقم البند"
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order__max_line_sequence
 msgid "Max sequence in lines"
-msgstr "أقصى تسلسل في البنود"
+msgstr "أعلى رقم تسلسلي في البنود"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_account_move_line__related_so_sequence
@@ -72,7 +72,7 @@ msgstr "أمر البيع"
 #. module: sale_order_line_sequence
 #: model:ir.model,name:sale_order_line_sequence.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_order_line_sequence
 #: model:ir.model.fields,field_description:sale_order_line_sequence.field_sale_order_line__sequence
@@ -87,4 +87,4 @@ msgstr "تسلسل بند أمر البيع"
 #. module: sale_order_line_sequence
 #: model:ir.module.module,summary:base.module_sale_order_line_sequence
 msgid "Propagates SO line sequence to invoices and stock picking."
-msgstr "ينقل تسلسل بند أمر البيع إلى الفواتير وعمليات التسليم."
+msgstr "ينقل تسلسل بند أمر البيع إلى الفواتير وإذن التسليم."

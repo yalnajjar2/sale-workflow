@@ -26,7 +26,7 @@ msgid ""
 "Contact person for this record. Only child contacts of the partner can be "
 "selected."
 msgstr ""
-"الشخص المسؤول عن هذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
+"جهة الاتصال الخاصة بهذا السجل. يمكن اختيار جهات الاتصال الفرعية للشريك فقط."
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model,website_form_label:sale_partner_sale_contact_on_project.model_res_partner
@@ -55,25 +55,25 @@ msgstr "المشروع"
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_project_project__sale_contact_partner_id
 msgid "Sale Contact"
-msgstr "جهة اتصال البيع"
+msgstr "جهة اتصال المبيعات"
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_partner__sale_contact_project_ids
 #: model:ir.model.fields,field_description:sale_partner_sale_contact_on_project.field_res_users__sale_contact_project_ids
 msgid "Sale Contact Project"
-msgstr "جهة اتصال البيع للمشروع"
+msgstr "جهة اتصال المبيعات للمشروع"
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.model,name:sale_partner_sale_contact_on_project.model_sale_order_line
 msgid "Sales Order Line"
-msgstr "بند أمر المبيعات"
+msgstr "بند أمر البيع"
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.module.module,shortdesc:base.module_sale_partner_sale_contact_on_project
 msgid "Sale Partner Sale Contact on Project"
-msgstr "جهة اتصال البيع للشريك في المشروع"
+msgstr "جهة اتصال المبيعات للشريك في المشروع"
 
 #. module: sale_partner_sale_contact_on_project
 #: model:ir.module.module,summary:base.module_sale_partner_sale_contact_on_project
 msgid "Propagate sale contact from sale orders to projects"
-msgstr "نشر جهة اتصال البيع من أوامر البيع إلى المشاريع"
+msgstr "نقل جهة اتصال المبيعات من أوامر البيع إلى المشاريع تلقائياً"

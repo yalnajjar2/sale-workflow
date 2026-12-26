@@ -18,7 +18,7 @@ msgstr ""
 #. module: sale_fully_invoiced
 #: model:ir.model.fields.selection,name:sale_fully_invoiced.selection__sale_order__invoice_status_validated__to_invoice
 msgid "Can be Invoiced"
-msgstr "يمكن فوترته"
+msgstr "قابل للفوترة"
 
 #. module: sale_fully_invoiced
 #: model:ir.model.fields,field_description:sale_fully_invoiced.field_sale_order__display_name
@@ -53,7 +53,7 @@ msgstr "لا توجد مبالغ لفوترتها"
 #. module: sale_fully_invoiced
 #: model:ir.model.fields,field_description:sale_fully_invoiced.field_sale_order__invoice_status_validated
 msgid "Posted Invoice Status"
-msgstr "حالة الفاتورة المرحّلة"
+msgstr "حالة ترحيل الفاتورة"
 
 #. module: sale_fully_invoiced
 #: model_terms:ir.ui.view,arch_db:sale_fully_invoiced.fully_invoice_delivered_filters_view_fully_invoice_validated_search

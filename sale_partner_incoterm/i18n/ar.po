@@ -29,14 +29,14 @@ msgstr "إنشاء عميل"
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_address_id
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_address_id
 msgid "Default Sale Incoterm Address"
-msgstr "عنوان شرط التسليم الدولي الافتراضي للمبيعات"
+msgstr "عنوان شرط التجارة الدولي الافتراضي للمبيعات"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__sale_incoterm_id
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_users__sale_incoterm_id
 #: model_terms:ir.ui.view,arch_db:sale_partner_incoterm.view_partner_property_form
 msgid "Default Sales Incoterm"
-msgstr "شرط التسليم الدولي الافتراضي للمبيعات"
+msgstr "شرط التجارة الدولي الافتراضي للمبيعات"
 
 #. module: sale_partner_incoterm
 #: model:ir.model.fields,field_description:sale_partner_incoterm.field_res_partner__display_name
@@ -69,7 +69,7 @@ msgstr "شرط التسليم الدولي الافتراضي لأوامر ال�
 #. module: sale_partner_incoterm
 #: model:ir.module.module,shortdesc:base.module_sale_partner_incoterm
 msgid "Default sales incoterm per partner"
-msgstr "شرط التسليم التجاري الافتراضي للمبيعات لكل شريك"
+msgstr "شرط التجارة الدولي الافتراضي للمبيعات لكل شريك"
 
 #. module: sale_partner_incoterm
 #: model:ir.module.module,summary:base.module_sale_partner_incoterm
