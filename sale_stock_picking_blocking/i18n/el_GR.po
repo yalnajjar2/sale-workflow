@@ -3,7 +3,7 @@
 # * sale_stock_picking_blocking
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Kostas Goutoudis <goutoudis@gmail.com>, 2017
 msgid ""
 msgstr ""
@@ -12,7 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2017-05-31 04:21+0000\n"
 "PO-Revision-Date: 2017-05-31 04:21+0000\n"
 "Last-Translator: Kostas Goutoudis <goutoudis@gmail.com>, 2017\n"
-"Language-Team: Greek (Greece) (https://www.transifex.com/oca/teams/23907/"
+"Language-Team: 
+"
 "el_GR/)\n"
 "Language: el_GR\n"
 "MIME-Version: 1.0\n"

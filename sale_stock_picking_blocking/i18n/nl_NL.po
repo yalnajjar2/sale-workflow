@@ -3,7 +3,7 @@
 # * sale_stock_picking_blocking
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Peter Hageman <hageman.p@gmail.com>, 2017
 msgid ""
 msgstr ""
@@ -12,7 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2017-09-02 13:18+0000\n"
 "PO-Revision-Date: 2017-09-02 13:18+0000\n"
 "Last-Translator: Peter Hageman <hageman.p@gmail.com>, 2017\n"
-"Language-Team: Dutch (Netherlands) (https://www.transifex.com/oca/teams/"
+"Language-Team: 
+"
 "23907/nl_NL/)\n"
 "Language: nl_NL\n"
 "MIME-Version: 1.0\n"

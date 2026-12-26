@@ -3,7 +3,7 @@
 # * sale_stock_picking_blocking
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2017
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 # Marc Tormo i Bochaca <mtbochaca@gmail.com>, 2017
 msgid ""
 msgstr ""
@@ -12,7 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2017-05-31 04:21+0000\n"
 "PO-Revision-Date: 2017-05-31 04:21+0000\n"
 "Last-Translator: Marc Tormo i Bochaca <mtbochaca@gmail.com>, 2017\n"
-"Language-Team: Catalan (https://www.transifex.com/oca/teams/23907/ca/)\n"
+"Language-Team: 
+"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

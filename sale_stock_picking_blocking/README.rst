@@ -3,23 +3,6 @@
 Sale Stock Picking Blocking
 ===========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:d7dece0713476b87dad62a1516ad7f0fcab0c081e93cfb6b9fca1a2997382c0c
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module extends the functionality of sales to allow you to block the
 creation of deliveries from a sales order and give a reason.
 
@@ -64,7 +47,6 @@ To use this module, you need to:
 2. Confirm Sale (No delivery would be created).
 3. Release Delivery Block when it is time to create the deliveries for
    the sales order.
-
 
 Developer
 =========
