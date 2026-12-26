@@ -3,23 +3,6 @@
 Sale Order Line Delivery State
 ==============================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:c9fe1bae6bf7cc2ebace6af339bc00d46b662fb8d8072d4ea1672363ef5020d2
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This odoo module add delivery state on the sale order line. It is based
 on the module sale_delivery_state, which adds the field at sale order
 level.
@@ -43,7 +26,6 @@ of the delivery state.
 
 .. contents::
    :local:
-
 
 Developer
 =========

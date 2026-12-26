@@ -3,23 +3,6 @@
 Sale Order Manual Lock
 ======================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:8809c998e982be6a818483d3eaf753a5bce765f3b706d62fd9540ebb6a9e1603
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 Sale Order Manual Lock
 ----------------------
 
@@ -43,7 +26,6 @@ To use this feature:
 - To unlock a locked sales order, click the Unlock button.
 - Both actions work independently of the automatic sale order locking
   setting.
-
 
 Developer
 =========
