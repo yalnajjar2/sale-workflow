@@ -32,13 +32,13 @@ msgstr "الشركات"
 #. module: sale_invoice_policy
 #: model:ir.model,name:sale_invoice_policy.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_invoice_policy
 #: model:ir.model.fields.selection,name:sale_invoice_policy.selection__res_company__sale_default_invoice_policy__delivery
 #: model:ir.model.fields.selection,name:sale_invoice_policy.selection__sale_order__invoice_policy__delivery
 msgid "Delivered quantities"
-msgstr "الكميات التي تم توصيلها"
+msgstr "الكميات التي تم تسليمها"
 
 #. module: sale_invoice_policy
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_res_company__display_name
@@ -46,7 +46,7 @@ msgstr "الكميات التي تم توصيلها"
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_invoice_policy
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_res_company__id
@@ -59,7 +59,7 @@ msgstr "المعرف"
 #. module: sale_invoice_policy
 #: model:ir.model.fields,field_description:sale_invoice_policy.field_sale_order__invoice_policy
 msgid "Invoice Policy"
-msgstr "سياسة الفاتورة"
+msgstr "سياسة الفوترة"
 
 #. module: sale_invoice_policy
 #: model:ir.model.fields,help:sale_invoice_policy.field_sale_order__invoice_policy

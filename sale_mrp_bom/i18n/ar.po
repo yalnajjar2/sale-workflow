@@ -36,7 +36,7 @@ msgstr "قائمة المواد"
 #: model:ir.model.fields,field_description:sale_mrp_bom.field_stock_move__display_name
 #: model:ir.model.fields,field_description:sale_mrp_bom.field_stock_rule__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_mrp_bom
 #: model:ir.model.fields,field_description:sale_mrp_bom.field_mrp_bom__id
@@ -70,9 +70,9 @@ msgstr "قاعدة المخزون"
 #. module: sale_mrp_bom
 #: model:ir.module.module,shortdesc:base.module_sale_mrp_bom
 msgid "Sale MRP BOM"
-msgstr "قائمة مواد التصنيع للبيع"
+msgstr "قائمة مواد التجهيز للبيع"
 
 #. module: sale_mrp_bom
 #: model:ir.module.module,summary:base.module_sale_mrp_bom
 msgid "Allows define a BOM in the sales lines."
-msgstr "يسمح بتعريف قائمة مكونات في سطور البيع."
+msgstr "يسمح بتعريف قائمة المواد في بنود البيع."

@@ -42,7 +42,7 @@ msgstr "جهة الاتصال"
 #. module: sale_stock_picking_note
 #: model:ir.model,website_form_label:sale_stock_picking_note.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_stock_picking_note
 #: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__customer_note
@@ -54,7 +54,7 @@ msgstr "تعليقات العميل"
 #: model:ir.model.fields,field_description:sale_stock_picking_note.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_stock_picking_note.field_stock_picking__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_stock_picking_note
 #: model:ir.model.fields,field_description:sale_stock_picking_note.field_res_partner__id
@@ -124,9 +124,9 @@ msgstr "تحويل"
 #. module: sale_stock_picking_note
 #: model:ir.module.module,shortdesc:base.module_sale_stock_picking_note
 msgid "Sale Stock Picking Note"
-msgstr "ملاحظة انتقاء بيع المخزون"
+msgstr "ملاحظة عملية التسليم لأمر البيع"
 
 #. module: sale_stock_picking_note
 #: model:ir.module.module,summary:base.module_sale_stock_picking_note
 msgid "Add picking note in sale and purchase order"
-msgstr "إضافة ملاحظة الاستلام في أمر البيع وأمر الشراء"
+msgstr "إضافة ملاحظة التسليم في أمري البيع والشراء"

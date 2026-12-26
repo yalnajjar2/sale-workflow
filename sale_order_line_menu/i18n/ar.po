@@ -37,7 +37,7 @@ msgstr "التاريخ"
 #. module: sale_order_line_menu
 #: model:ir.model.fields,field_description:sale_order_line_menu.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
@@ -67,14 +67,14 @@ msgstr "لا توجد مبالغ لفوترتها"
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
 msgid "Order Date"
-msgstr "تاريخ الطلب"
+msgstr "تاريخ أمر البيع"
 
 #. module: sale_order_line_menu
 #: model:ir.actions.act_window,name:sale_order_line_menu.action_orders_lines
 #: model:ir.ui.menu,name:sale_order_line_menu.sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sale_order_line_pivot
 msgid "Order Lines"
-msgstr "بنود الطلب"
+msgstr "بنود أمر البيع"
 
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.sale_order_line_tree
@@ -119,14 +119,14 @@ msgstr "بانتظار الفوترة"
 #. module: sale_order_line_menu
 #: model_terms:ir.ui.view,arch_db:sale_order_line_menu.view_sales_order_line_filter
 msgid "Upselling Opportunity"
-msgstr "فرصة الارتقاء بالصفقة"
+msgstr "فرصة بيع إضافي"
 
 #. module: sale_order_line_menu
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_menu
 msgid "Sale Order Line Menu"
-msgstr "قائمة سطر أمر البيع"
+msgstr "قائمة بند أمر البيع"
 
 #. module: sale_order_line_menu
 #: model:ir.module.module,summary:base.module_sale_order_line_menu
 msgid "Adds a Sale Order Lines Menu"
-msgstr "تضيف قائمة لسطور أمر البيع"
+msgstr "تضيف قائمة لبنود أمر البيع"

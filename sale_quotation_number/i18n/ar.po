@@ -23,14 +23,14 @@ msgstr "الشركات"
 #. module: sale_quotation_number
 #: model:ir.model,name:sale_quotation_number.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_quotation_number
 #: model:ir.model.fields,field_description:sale_quotation_number.field_res_company__display_name
 #: model:ir.model.fields,field_description:sale_quotation_number.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_quotation_number.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_quotation_number
 #: model:ir.model.fields,field_description:sale_quotation_number.field_res_company__id

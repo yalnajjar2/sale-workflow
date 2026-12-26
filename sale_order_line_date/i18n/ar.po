@@ -23,13 +23,13 @@ msgstr "تاريخ الالتزام"
 #. module: sale_order_line_date
 #: model:ir.model.fields,field_description:sale_order_line_date.field_sale_order_line__commitment_date
 msgid "Delivery Date"
-msgstr "تاريخ التوصيل"
+msgstr "تاريخ التسليم"
 
 #. module: sale_order_line_date
 #: model:ir.model.fields,field_description:sale_order_line_date.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_line_date.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_line_date
 #: model:ir.model.fields,field_description:sale_order_line_date.field_sale_order__id
@@ -50,9 +50,9 @@ msgstr "بند أمر المبيعات"
 #. module: sale_order_line_date
 #: model:ir.module.module,shortdesc:base.module_sale_order_line_date
 msgid "Sale Order Line Date"
-msgstr "تاريخ سطر أمر البيع"
+msgstr "تاريخ بند أمر البيع"
 
 #. module: sale_order_line_date
 #: model:ir.module.module,summary:base.module_sale_order_line_date
 msgid "Adds a commitment date to each sale order line."
-msgstr "تضيف تاريخ التزام إلى كل سطر من سطور أمر البيع."
+msgstr "تضيف تاريخ التزام إلى كل بند من بنود أمر البيع."

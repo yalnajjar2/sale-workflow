@@ -23,7 +23,7 @@ msgstr "يمكن فوترته"
 #. module: sale_fully_invoiced
 #: model:ir.model.fields,field_description:sale_fully_invoiced.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_fully_invoiced
 #: model:ir.model.fields.selection,name:sale_fully_invoiced.selection__sale_order__invoice_status_validated__invoiced

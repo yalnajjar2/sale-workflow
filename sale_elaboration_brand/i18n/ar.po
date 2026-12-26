@@ -23,7 +23,7 @@ msgstr "العلامة التجارية"
 #. module: sale_elaboration_brand
 #: model:ir.model.fields,field_description:sale_elaboration_brand.field_stock_move__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_elaboration_brand
 #: model:ir.model.fields,field_description:sale_elaboration_brand.field_stock_move__id
@@ -48,4 +48,4 @@ msgstr "العلامة التجارية للمنتج في تقرير التجه�
 #. module: sale_elaboration_brand
 #: model:ir.module.module,summary:base.module_sale_elaboration_brand
 msgid "Show product brand in sale elaboration report"
-msgstr "إظهار العلامة التجارية للمنتج في تقرير تفصيل البيع"
+msgstr "إظهار العلامة التجارية للمنتج في تقرير تجهيز البيع"

@@ -44,7 +44,7 @@ msgstr "المبلغ غير شامل الضريبة قبل الخصومات"
 #: model:ir.model.fields,field_description:sale_global_discount.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_global_discount.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_global_discount
 #: model:ir.model.fields,field_description:sale_global_discount.field_account_tax__id
@@ -94,12 +94,12 @@ msgstr "إجمالي الخصومات الشاملة"
 #. odoo-python
 #: code:addons/sale_global_discount/models/sale_order.py:0
 msgid "With global discounts, taxes in lines are required."
-msgstr "مع الخصومات الشاملة، الضرائب في السطور مطلوبة."
+msgstr "مع الخصومات الشاملة، الضرائب في البنود مطلوبة."
 
 #. module: sale_global_discount
 #: model:ir.module.module,shortdesc:base.module_sale_global_discount
 msgid "Sale Global Discount"
-msgstr "الخصم الإجمالي للبيع"
+msgstr "الخصم الشامل على البيع"
 
 #. module: sale_global_discount
 #: model:ir.module.module,summary:base.module_sale_global_discount

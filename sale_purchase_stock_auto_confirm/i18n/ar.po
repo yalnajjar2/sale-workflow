@@ -21,8 +21,8 @@ msgid ""
 "Automatically validate purchase orders created from sales orders using MTO "
 "or Dropship rules."
 msgstr ""
-"التحقق تلقائياً من أوامر الشراء المنشأة من أوامر البيع باستخدام قواعد MTO أو"
-" الشحن المباشر."
+"اعتماد أوامر الشراء المنشأة من أوامر البيع بقواعد التوفير عند الطلب أو الشحن"
+" المباشر تلقائياً."
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model,name:sale_purchase_stock_auto_confirm.model_res_company
@@ -32,14 +32,14 @@ msgstr "الشركات"
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model,name:sale_purchase_stock_auto_confirm.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_confirm.field_res_company__display_name
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_confirm.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_confirm.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model.fields,field_description:sale_purchase_stock_auto_confirm.field_res_company__id
@@ -63,7 +63,7 @@ msgstr "مخزون الشراء"
 #. odoo-python
 #: code:addons/sale_purchase_stock_auto_confirm/tests/test_sale_purchase_stock_auto_confirm.py:0
 msgid "Replenish on Order (MTO)"
-msgstr "تجديد المخزون عند الطلب (الإنتاج حسب الطلب)"
+msgstr "التوفير عند الطلب (MTO)"
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.model,name:sale_purchase_stock_auto_confirm.model_sale_order
@@ -77,13 +77,13 @@ msgid ""
 "When a purchase order is created from a sales order using the MTO or "
 "Dropship rule for this company, it will be automatically validated."
 msgstr ""
-"عند إنشاء أمر شراء من أمر بيع باستخدام قاعدة MTO أو الشحن المباشر لهذه "
-"الشركة، سيتم التحقق منه تلقائياً."
+"عند إنشاء أمر شراء من أمر بيع بقاعدة التوفير عند الطلب أو الشحن المباشر لهذه"
+" الشركة، سيُعتمد تلقائياً."
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.module.module,shortdesc:base.module_sale_purchase_stock_auto_confirm
 msgid "Sale purchase stock auto confirm"
-msgstr "التأكيد التلقائي لبيع وشراء المخزون"
+msgstr "التأكيد التلقائي لأوامر الشراء والمخزون المرتبطة بالبيع"
 
 #. module: sale_purchase_stock_auto_confirm
 #: model:ir.module.module,summary:base.module_sale_purchase_stock_auto_confirm

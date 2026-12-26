@@ -18,7 +18,7 @@ msgstr ""
 #. module: sale_advance_payment
 #: model:ir.model,name:sale_advance_payment.model_account_voucher_wizard
 msgid "Account Voucher Wizard"
-msgstr "معالج قسيمة الحساب"
+msgstr "معالج السندات المحاسبية"
 
 #. module: sale_advance_payment
 #: model:ir.actions.act_window,name:sale_advance_payment.action_view_account_voucher_wizard
@@ -39,7 +39,7 @@ msgstr "المبلغ الإجمالي"
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__amount_advance
 msgid "Amount advanced"
-msgstr "المبلغ المُقدَّم"
+msgstr "المبلغ المُسدَّد مقدماً"
 
 #. module: sale_advance_payment
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_account_voucher_wizard
@@ -89,7 +89,7 @@ msgstr "التاريخ"
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__display_name
 #: model:ir.model.fields,field_description:sale_advance_payment.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_move__id
@@ -102,7 +102,7 @@ msgstr "المعرف"
 #. module: sale_advance_payment
 #: model:ir.model.fields.selection,name:sale_advance_payment.selection__account_voucher_wizard__payment_type__inbound
 msgid "Inbound"
-msgstr "واردة"
+msgstr "وارد"
 
 #. module: sale_advance_payment
 #. odoo-python
@@ -118,12 +118,12 @@ msgstr "دفتر اليومية"
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__journal_currency_id
 msgid "Journal Currency"
-msgstr "عملة اليومية"
+msgstr "عملة دفتر اليومية"
 
 #. module: sale_advance_payment
 #: model:ir.model,name:sale_advance_payment.model_account_move
 msgid "Journal Entry"
-msgstr "قيد اليومية"
+msgstr "قيد دفتر اليومية"
 
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_voucher_wizard__write_uid
@@ -168,7 +168,7 @@ msgstr "المبلغ المستحق للطلب"
 #. module: sale_advance_payment
 #: model:ir.model.fields.selection,name:sale_advance_payment.selection__account_voucher_wizard__payment_type__outbound
 msgid "Outbound"
-msgstr "صادرة"
+msgstr "صادر"
 
 #. module: sale_advance_payment
 #. odoo-python
@@ -190,7 +190,7 @@ msgstr "مسدد جزئياً"
 #: model:ir.model.fields,field_description:sale_advance_payment.field_sale_order__account_payment_ids
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_order_form
 msgid "Pay sale advanced"
-msgstr "دفع مقدم البيع"
+msgstr "سداد الدفعة المقدمة للبيع"
 
 #. module: sale_advance_payment
 #: model_terms:ir.ui.view,arch_db:sale_advance_payment.view_account_voucher_wizard
@@ -230,7 +230,7 @@ msgstr "المبلغ المتبقي"
 #. module: sale_advance_payment
 #: model:ir.model.fields,field_description:sale_advance_payment.field_account_payment__sale_id
 msgid "Sale"
-msgstr "أمر مبيعات"
+msgstr "المبيعات"
 
 #. module: sale_advance_payment
 #: model:ir.model,name:sale_advance_payment.model_sale_order

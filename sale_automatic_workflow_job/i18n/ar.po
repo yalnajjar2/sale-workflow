@@ -25,7 +25,7 @@ msgstr "إنشاء فواتير لأمر البيع %s"
 #: model:ir.model.fields,field_description:sale_automatic_workflow_job.field_automatic_workflow_job__display_name
 #: model:ir.model.fields,field_description:sale_automatic_workflow_job.field_queue_job__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_automatic_workflow_job
 #: model:ir.model.fields,field_description:sale_automatic_workflow_job.field_automatic_workflow_job__id
@@ -54,8 +54,7 @@ msgstr "مهمة سير العمل التلقائي للبيع"
 msgid ""
 "Scheduler that will play automatically the validation of invoices, "
 "pickings..."
-msgstr ""
-"المجدوِل الذي سيقوم تلقائياً بالتحقق من صحة الفواتير وعمليات الانتقاء..."
+msgstr "المجدوِل الذي يعتمد الفواتير وعمليات التسليم تلقائياً..."
 
 #. module: sale_automatic_workflow_job
 #. odoo-python
@@ -67,13 +66,13 @@ msgstr "إرسال بريد تأكيد الطلب %s"
 #. odoo-python
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
 msgid "Validate invoice %s"
-msgstr "تأكيد الفاتورة %s"
+msgstr "اعتماد الفاتورة %s"
 
 #. module: sale_automatic_workflow_job
 #. odoo-python
 #: code:addons/sale_automatic_workflow_job/models/automatic_workflow_job.py:0
 msgid "Validate sales order %s"
-msgstr "تأكيد أمر البيع %s"
+msgstr "اعتماد أمر البيع %s"
 
 #. module: sale_automatic_workflow_job
 #: model:ir.module.module,summary:base.module_sale_automatic_workflow_job

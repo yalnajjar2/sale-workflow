@@ -41,7 +41,7 @@ msgstr "يجب أن يكون الرمز فريداً!"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__create_uid
@@ -72,12 +72,12 @@ msgstr "التاريخ"
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_res_config_settings__group_elaboration_note_on_delivery_slip
 msgid "Display Elaboration notes on Delivery Slips"
-msgstr "عرض ملاحظات التصنيع على أذونات التسليم"
+msgstr "عرض ملاحظات التجهيز على أذونات التسليم"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_res_config_settings__group_elaboration_note_on_picking_operations
 msgid "Display Elaboration notes on Picking Operations"
-msgstr "عرض ملاحظات التصنيع على عمليات الانتقاء"
+msgstr "عرض ملاحظات التجهيز على عمليات الانتقاء"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_category__display_name
@@ -94,18 +94,18 @@ msgstr "عرض ملاحظات التصنيع على عمليات الانتقا�
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_picking__display_name
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_rule__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_sale_order_line__elaboration_price_unit
 msgid "Elab. Price"
-msgstr "سعر التصنيع"
+msgstr "سعر التجهيز"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.elaboration_view_search
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_move_search
 msgid "Elaboration"
-msgstr "التفصيل"
+msgstr "التجهيز"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_mixin__elaboration_note
@@ -113,7 +113,7 @@ msgstr "التفصيل"
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__elaboration_note
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move_line__elaboration_note
 msgid "Elaboration Note"
-msgstr "ملاحظة التفصيل"
+msgstr "ملاحظة التجهيز"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_category__elaboration_profile_id
@@ -121,22 +121,22 @@ msgstr "ملاحظة التفصيل"
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_template__elaboration_profile_id
 #: model:ir.model.fields,field_description:sale_elaboration.field_sale_order_line__elaboration_profile_id
 msgid "Elaboration Profile"
-msgstr "ملف التصنيع"
+msgstr "ملف التجهيز"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.res_config_settings_view
 msgid "Elaboration notes will appear on the delivery slip"
-msgstr "ستظهر ملاحظات التصنيع على إذن التسليم"
+msgstr "ستظهر ملاحظات التجهيز على إذن التسليم"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.res_config_settings_view
 msgid "Elaboration notes will appear on the picking operations report"
-msgstr "ستظهر ملاحظات التصنيع على تقرير عمليات الانتقاء"
+msgstr "ستظهر ملاحظات التجهيز على تقرير عمليات الانتقاء"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_order_form
 msgid "Elaboration price:"
-msgstr "سعر التصنيع:"
+msgstr "سعر التجهيز:"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_mixin__elaboration_ids
@@ -151,19 +151,19 @@ msgstr "سعر التصنيع:"
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.sale_order_line_view_form_readonly
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_order_form
 msgid "Elaborations"
-msgstr "التفاصيل"
+msgstr "عمليات التجهيز"
 
 #. module: sale_elaboration
 #: model:ir.actions.act_window,name:sale_elaboration.stock_move_elaboration_report_action
 #: model:ir.ui.menu,name:sale_elaboration.menu_sale_stock_move_elaboration_report
 #: model:ir.ui.menu,name:sale_elaboration.menu_stock_sale_stock_move_elaboration_report
 msgid "Elaborations Report"
-msgstr "تقرير التصنيع"
+msgstr "تقرير التجهيز"
 
 #. module: sale_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.elaboration_view_search
 msgid "Elaborations Search"
-msgstr "بحث التصنيع"
+msgstr "بحث التجهيز"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_category__id
@@ -187,17 +187,17 @@ msgstr "المعرف"
 msgid ""
 "If unchecked, it will allow you to hide the product elaborations without "
 "removing it."
-msgstr "إذا لم يتم التحديد، سيسمح لك بإخفاء تصنيع المنتج دون إزالته."
+msgstr "إذا لم يتم التحديد، سيسمح لك بإخفاء تجهيز المنتج دون إزالته."
 
 #. module: sale_elaboration
 #: model:res.groups,name:sale_elaboration.group_elaboration_note_on_delivery_slip
 msgid "Include elaboration notes on delivery slip"
-msgstr "تضمين ملاحظات التصنيع على إذن التسليم"
+msgstr "تضمين ملاحظات التجهيز على إذن التسليم"
 
 #. module: sale_elaboration
 #: model:res.groups,name:sale_elaboration.group_elaboration_note_on_picking_operations
 msgid "Include elaboration notes on picking operations"
-msgstr "تضمين ملاحظات التصنيع على عمليات الانتقاء"
+msgstr "تضمين ملاحظات التجهيز على عمليات الانتقاء"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration_mixin__is_elaboration
@@ -207,7 +207,7 @@ msgstr "تضمين ملاحظات التصنيع على عمليات الانت�
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__is_elaboration
 #: model_terms:ir.ui.view,arch_db:sale_elaboration.view_move_search
 msgid "Is Elaboration"
-msgstr "هل هو تصنيع"
+msgstr "تجهيز"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,help:sale_elaboration.field_product_product__elaboration_profile_id
@@ -242,7 +242,7 @@ msgstr "يجب أن يكون الاسم فريداً!"
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__order_date
 msgid "Order Date"
-msgstr "تاريخ الطلب"
+msgstr "تاريخ أمر البيع"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_template
@@ -259,7 +259,7 @@ msgstr "فئة المنتج"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_elaboration_mixin
 msgid "Product Elaboration Mixin"
-msgstr "مزيج تصنيع المنتج"
+msgstr "مزيج تجهيز المنتج"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_stock_move_line
@@ -274,12 +274,12 @@ msgstr "متغير المنتج"
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_elaboration_profile
 msgid "Product elaboration profiles"
-msgstr "ملفات تصنيع المنتج"
+msgstr "ملفات تجهيز المنتج"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_product_elaboration
 msgid "Product elaborations"
-msgstr "تصنيع المنتجات"
+msgstr "تجهيز المنتجات"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__profile_ids
@@ -294,23 +294,23 @@ msgstr "المسار"
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_product_elaboration__route_ids
 msgid "Routes"
-msgstr "المسارات "
+msgstr "المسارات"
 
 #. module: sale_elaboration
 #: model:ir.model.fields,field_description:sale_elaboration.field_stock_move__sale_id
 msgid "Sale"
-msgstr "أمر مبيعات"
+msgstr "المبيعات"
 
 #. module: sale_elaboration
 #: model:ir.module.module,shortdesc:base.module_sale_elaboration
 msgid "Sale Elaboration"
-msgstr "تصنيع المبيعات"
+msgstr "تجهيز منتجات البيع"
 
 #. module: sale_elaboration
 #: model:ir.actions.act_window,name:sale_elaboration.sale_elaboration_profile_action
 #: model:ir.ui.menu,name:sale_elaboration.menu_sale_elaboration_profile
 msgid "Sale Elaboration Profiles"
-msgstr "ملفات تصنيع المبيعات"
+msgstr "ملفات تجهيز منتجات البيع"
 
 #. module: sale_elaboration
 #: model:ir.model,name:sale_elaboration.model_sale_order
@@ -356,4 +356,4 @@ msgstr "تحويل"
 #. module: sale_elaboration
 #: model:ir.module.module,summary:base.module_sale_elaboration
 msgid "Set an elaboration for any sale line"
-msgstr "تعيين تفصيل لأي سطر بيع"
+msgstr "تعيين تجهيز لأي بند بيع"

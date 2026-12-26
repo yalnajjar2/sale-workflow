@@ -29,7 +29,7 @@ msgstr "جهة الاتصال"
 #. module: sale_order_general_discount
 #: model:ir.model,website_form_label:sale_order_general_discount.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_order_general_discount
 #: model_terms:ir.ui.view,arch_db:sale_order_general_discount.view_partner_form
@@ -49,7 +49,7 @@ msgstr "خصم (%)"
 #: model:ir.model.fields,field_description:sale_order_general_discount.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_general_discount.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_general_discount
 #: model_terms:ir.ui.view,arch_db:sale_order_general_discount.product_normal_form_view

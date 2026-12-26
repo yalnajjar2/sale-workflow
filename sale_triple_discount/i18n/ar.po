@@ -74,7 +74,7 @@ msgstr "نوع الخصم"
 #: model:ir.model.fields,field_description:sale_triple_discount.field_sale_order_discount__display_name
 #: model:ir.model.fields,field_description:sale_triple_discount.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_triple_discount
 #: model:ir.model.fields,field_description:sale_triple_discount.field_sale_order_discount__id
@@ -91,7 +91,7 @@ msgstr "تضاعفي"
 #. odoo-python
 #: code:addons/sale_triple_discount/models/sale_order_line.py:0
 msgid "Sale order line %(name)s has unknown discounting type %(disc_type)s"
-msgstr "سطر أمر البيع %(name)s له نوع خصم غير معروف %(disc_type)s"
+msgstr "بند أمر البيع %(name)s له نوع خصم غير معروف %(disc_type)s"
 
 #. module: sale_triple_discount
 #: model:ir.model,name:sale_triple_discount.model_sale_order_line
@@ -125,4 +125,4 @@ msgstr "الخصم الثلاثي في البيع"
 #. module: sale_triple_discount
 #: model:ir.module.module,summary:base.module_sale_triple_discount
 msgid "Manage triple discount on sale order lines"
-msgstr "إدارة الخصم الثلاثي في سطور أمر البيع"
+msgstr "إدارة الخصم الثلاثي في بنود أمر البيع"

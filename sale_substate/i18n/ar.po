@@ -121,7 +121,7 @@ msgstr "نوع الحالة الفرعية الأساسية"
 #: model:ir.model.fields,field_description:sale_substate.field_base_substate_type__display_name
 #: model:ir.model.fields,field_description:sale_substate.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_substate
 #: model:ir.model.fields,field_description:sale_substate.field_base_substate_type__id
@@ -148,7 +148,7 @@ msgstr "استلام {{object.name}}"
 #. module: sale_substate
 #: model:target.state.value,name:sale_substate.target_state_value_sale
 msgid "Sale"
-msgstr "أمر مبيعات"
+msgstr "المبيعات"
 
 #. module: sale_substate
 #: model:ir.model.fields.selection,name:sale_substate.selection__base_substate_type__model__sale_order

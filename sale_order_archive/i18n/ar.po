@@ -29,7 +29,7 @@ msgstr "مؤرشف"
 #. module: sale_order_archive
 #: model:ir.model.fields,field_description:sale_order_archive.field_sale_order__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_archive
 #: model:ir.model.fields,field_description:sale_order_archive.field_sale_order__id

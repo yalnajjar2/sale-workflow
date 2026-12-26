@@ -49,7 +49,7 @@ msgstr "الوصف"
 #: model:ir.model.fields,field_description:sale_order_tag.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_tag.field_sale_order_tag__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_tag
 #: model:ir.model.fields,field_description:sale_order_tag.field_sale_order__id
@@ -101,7 +101,7 @@ msgstr "تسلسل"
 #. module: sale_order_tag
 #: model:ir.model.constraint,message:sale_order_tag.constraint_sale_order_tag_name_uniq
 msgid "Tag name already exists!"
-msgstr "اسم علامة التصنيف مستخدم بالفعل!"
+msgstr "اسم الوسم مستخدم بالفعل!"
 
 #. module: sale_order_tag
 #: model_terms:ir.ui.view,arch_db:sale_order_tag.sale_order_tag_view_form

@@ -22,7 +22,7 @@ msgid ""
 "Cannot split order %(order_name)s according to its strategy because there "
 "are no matching lines"
 msgstr ""
-"لا يمكن تقسيم الأمر %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد سطور "
+"لا يمكن تقسيم الأمر %(order_name)s وفقاً لاستراتيجيته لأنه لا توجد بنود "
 "مطابقة"
 
 #. module: sale_order_split_strategy
@@ -39,7 +39,7 @@ msgstr "الشركات"
 #. module: sale_order_split_strategy
 #: model:ir.model,name:sale_order_split_strategy.model_res_config_settings
 msgid "Config Settings"
-msgstr "تهيئة الإعدادات"
+msgstr "إعدادات التهيئة"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__copy_notes
@@ -67,12 +67,12 @@ msgstr "أنشئ في"
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields.selection,name:sale_order_split_strategy.selection__res_company__sale_order_split_strategy_errors__do_nothing
 msgid "Do nothing"
-msgstr "عدم فعل شيء"
+msgstr "لا إجراء"
 
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.res_config_settings_view_form_sale_exception
@@ -100,7 +100,7 @@ msgstr "آخر تحديث في"
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__line_filter_id
 msgid "Line Filter"
-msgstr "عامل تصفية السطور"
+msgstr "عامل تصفية البنود"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__name
@@ -120,7 +120,7 @@ msgstr "نشر رسالة"
 #. module: sale_order_split_strategy
 #: model:ir.model.fields.selection,name:sale_order_split_strategy.selection__res_company__sale_order_split_strategy_errors__raise_errors
 msgid "Raise errors"
-msgstr "إثارة الأخطاء"
+msgstr "إظهار الأخطاء"
 
 #. module: sale_order_split_strategy
 #: model:ir.model.fields,field_description:sale_order_split_strategy.field_sale_order_split_strategy__remove_empty_sections_after_split
@@ -169,12 +169,12 @@ msgstr "الاستراتيجية التي ستُستخدم لتقسيم أمر �
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.split_to
 msgid "This sale order had some of its lines split to"
-msgstr "تم تقسيم بعض سطور أمر البيع هذا إلى"
+msgstr "تم تقسيم بعض بنود أمر البيع هذا إلى"
 
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.split_from
 msgid "This sale order was created after splitting lines from"
-msgstr "تم إنشاء أمر البيع هذا بعد تقسيم سطور من"
+msgstr "تم إنشاء أمر البيع هذا بعد تقسيم بنود من"
 
 #. module: sale_order_split_strategy
 #. odoo-python
@@ -184,7 +184,7 @@ msgid ""
 "would not be any lines left on this order."
 msgstr ""
 "لم يتم تقسيم أمر البيع هذا باستخدام الاستراتيجية %(strategy)s لأنه لن تبقى "
-"أي سطور في هذا الأمر."
+"أي بنود في هذا الأمر."
 
 #. module: sale_order_split_strategy
 #: model_terms:ir.ui.view,arch_db:sale_order_split_strategy.split_from

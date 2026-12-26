@@ -41,7 +41,7 @@ msgstr "جهة الاتصال"
 #. module: sale_stock_picking_blocking
 #: model:ir.model,website_form_label:sale_stock_picking_blocking.model_res_partner
 msgid "Create a Customer"
-msgstr "Create a Customer"
+msgstr "إنشاء عميل"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_delivery_block_reason__create_uid
@@ -83,7 +83,7 @@ msgstr "الوصف"
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_sale_order_line__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.model.fields,field_description:sale_stock_picking_blocking.field_account_payment_term__id
@@ -170,7 +170,7 @@ msgstr "لا يمكنك حظر أمر بيع مع تفعيل \"auto_done_setting
 #. module: sale_stock_picking_blocking
 #: model:ir.module.module,shortdesc:base.module_sale_stock_picking_blocking
 msgid "Sale Stock Picking Blocking"
-msgstr "حظر انتقاء بيع المخزون"
+msgstr "حظر عمليات التسليم لأوامر البيع"
 
 #. module: sale_stock_picking_blocking
 #: model:ir.module.module,summary:base.module_sale_stock_picking_blocking

@@ -20,7 +20,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_order_priority.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_order_priority.field_stock_move__display_name
 msgid "Display Name"
-msgstr "اسم العرض"
+msgstr "الاسم المعروض"
 
 #. module: sale_order_priority
 #: model:ir.model.fields,field_description:sale_order_priority.field_sale_order__id
@@ -48,7 +48,7 @@ msgid ""
 "priority for all the order lines"
 msgstr ""
 "أولوية أمر البيع هذا. سيؤدي تعيين قيمة يدوياً هنا إلى تعيينها كأولوية لجميع "
-"سطور الأمر"
+"بنود الأمر"
 
 #. module: sale_order_priority
 #: model:ir.model,name:sale_order_priority.model_sale_order
