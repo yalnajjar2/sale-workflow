@@ -3,23 +3,6 @@
 Portal Sale Confirm Require Login
 =================================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:c201f6e06b6f52386b9b97245949be78877e28d59accb43fd37ef783a807f785
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 This module enforces authentication when accessing quotations or sale
 orders from the portal, optionally depending on the module
 configuration, and requires the partner information to be completed
@@ -66,7 +49,6 @@ Usage
 6. Once authentication and partner information requirements are
    satisfied, the standard Odoo confirmation, signature, and payment
    flow proceeds normally.
-
 
 Developer
 =========

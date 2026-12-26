@@ -3,23 +3,6 @@
 Product customer info sale
 ==========================
 
-.. 
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! changes will be overwritten.                   !!
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-   !! source digest: sha256:6b71214fed1ceeb369fcd7561dcdce51a7658f095a5a2f9d8a66b4377c1c6dba
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
-    :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
-    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-.. image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :alt: Translate me on Weblate
-
-|badge1| |badge2|
-
 Based on product_customerinfo, this module loads in every sale order the
 customer code defined in the product and allows use the product codes
 and product name configured in each products in sale orders.
@@ -60,13 +43,11 @@ To use this module, you need:
 
 |image5|
 
-
 Known issues / Roadmap
 ======================
 
 - Putting a minimum qty in a pricelist rule means the system will use
   the option 'list price' instead of any option you chose.
-
 
 Developer
 =========

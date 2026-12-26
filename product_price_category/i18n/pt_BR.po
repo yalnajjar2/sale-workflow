@@ -3,7 +3,7 @@
 # * product_price_category
 #
 # Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2018
+# Yahya alnajjar <y.alnajjar@outlook.sa>
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
@@ -12,14 +12,14 @@ msgstr ""
 "PO-Revision-Date: 2024-09-20 20:06+0000\n"
 "Last-Translator: Rodrigo Sottomaior Macedo "
 "<sottomaiormacedotec@sottomaiormacedo.tech>\n"
-"Language-Team: Portuguese (Brazil) (https://www.transifex.com/oca/teams/"
+"Language-Team: 
+"
 "23907/pt_BR/)\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6.2\n"
 
 #. module: product_price_category
 #: model:ir.model.fields,field_description:product_price_category.field_product_pricelist_item__applied_on

@@ -1,6 +1,3 @@
-.. image:: https://img.shields.io/badge/licence-AGPL--3-blue.svg
-   :target: http://www.gnu.org/licenses/agpl
-   :alt: License: AGPL-3
 
 ======================
 Product Price Category
@@ -19,14 +16,11 @@ Then you have to choose on which price category should it be applied.
 
 .. image:: static/pricelist_price_category.png
 
-
 Product price category can be modified in product form -> General Information.
 
 .. image:: static/product_price_category.png
 
-
    :alt: Try me on Runbot
-
 
 Developer
 =========
