@@ -57,3 +57,18 @@ for manifest in \
     echo "patched excludes: $manifest"
   fi
 done
+
+# Arabic translations for dependency modules that ship without ar.po
+# (secondary unit of measure fields shown in sale/stock screens).
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+for pair in \
+  "product-attribute/product_secondary_unit" \
+  "stock-logistics-warehouse/stock_secondary_unit"; do
+  module="${pair##*/}"
+  src="$SCRIPT_DIR/i18n_dependencies/$module/ar.po"
+  dst="$DEST/$pair/i18n/ar.po"
+  if [ -f "$src" ] && [ -d "$(dirname "$dst")" ]; then
+    cp "$src" "$dst"
+    echo "installed Arabic translation: $dst"
+  fi
+done
