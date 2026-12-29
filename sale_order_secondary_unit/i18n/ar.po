@@ -95,7 +95,7 @@ msgstr "بند أمر البيع"
 #. module: sale_order_secondary_unit
 #: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_id
 msgid "Second unit"
-msgstr "الوحدة الثانية"
+msgstr "الوحدة الثانوية"
 
 #. module: sale_order_secondary_unit
 #: model:ir.model.fields,field_description:sale_order_secondary_unit.field_sale_order_line__secondary_uom_qty
